@@ -2,10 +2,10 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "运行方言歌册",
+      "name": "运行VerseTongue",
       "type": "node-terminal",
       "request": "launch",
-      "command": "npm run dev",
+      "command": "python3 -u .vscode/preview.py --open",
       "cwd": "${workspaceFolder}"
     }
   ]

@@ -1,0 +1,37 @@
+{
+  "name": "VerseTongue",
+  "profiles": {
+    "default": {
+      "label": "方言歌册",
+      "services": [
+        {
+          "command": [
+            "npm",
+            "run",
+            "dev",
+            "--",
+            "--hostname",
+            "127.0.0.1",
+            "--port",
+            "8815"
+          ],
+          "port": 8815,
+          "cwd": ".",
+          "env": {}
+        }
+      ],
+      "urls": [
+        "http://127.0.0.1:8815/"
+      ],
+      "requires": [
+        "node_modules",
+        "package.json"
+      ],
+      "prepare": [],
+      "checks": [
+        "http://127.0.0.1:8815/"
+      ],
+      "install": "在 . 目录运行 npm ci 安装项目依赖。"
+    }
+  }
+}

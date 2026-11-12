@@ -159,7 +159,6 @@
 }
 
 .detail {
-  --lyric-scale: 1;
   width: 100%;
   padding: clamp(24px, 3.2vw, 46px);
 }
@@ -233,15 +232,16 @@
 .tokenLine {
   display: flex;
   align-items: start;
-  gap: calc(9px * var(--lyric-scale));
-  min-width: max-content;
+  gap: 18px 9px;
+  min-width: 0;
+  flex-wrap: wrap;
 }
 
 .tokenCell {
   display: grid;
-  grid-template-rows: calc(31px * var(--lyric-scale)) calc(24px * var(--lyric-scale)) calc(23px * var(--lyric-scale));
+  grid-template-rows: 31px 24px 23px;
   justify-items: center;
-  min-width: calc(36px * var(--lyric-scale));
+  min-width: 36px;
 }
 
 .tokenCell span {
@@ -252,7 +252,7 @@
 .tokenLyric {
   color: var(--ink);
   font-family: DengXian, "等线", "PingFang TC", "PingFang SC", "Microsoft YaHei", sans-serif;
-  font-size: calc(21px * var(--lyric-scale));
+  font-size: 21px;
   font-weight: 600;
   font-synthesis: none;
   line-height: 1.2;
@@ -260,32 +260,44 @@
 
 .tokenPhonetic {
   color: var(--orange);
-  font: 600 calc(12px * var(--lyric-scale))/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  font: 600 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 .tokenNear {
   color: #587169;
-  font-size: calc(13px * var(--lyric-scale));
+  font-size: 14px;
   line-height: 1.4;
 }
 
 .tokenCell.punctuation {
-  min-width: calc(18px * var(--lyric-scale));
-  margin-left: calc(-8px * var(--lyric-scale));
-  margin-right: calc(-8px * var(--lyric-scale));
+  min-width: 18px;
+  margin-left: -8px;
+  margin-right: -8px;
 }
 
+/* Keep each lyric / pronunciation / approximation together when a line wraps. */
+.backToCatalog { display: none; }
+.detail:focus { outline: none; }
+@media (max-width: 900px) {
+  .workspace { grid-template-columns: minmax(0, 1fr); }
+  .isBrowsing .detail, .isReading .catalog { display: none; }
+  .backToCatalog { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; margin-bottom: 20px; border: 1px solid var(--line); border-radius: 8px; color: var(--green); background: #fffdf8; font: inherit; cursor: pointer; }
+  .detail { scroll-margin-top: 12px; }
+}
 @media (max-width: 560px) {
   .workspace { width: calc(100% - 24px); margin-inline: 12px; }
   .detail { padding: 22px 16px; }
-  .alignedBlock { padding: 16px 16px 14px 90px; }
-  .alignedBlock > small { top: 20px; left: 52px; }
-  .singerTag { top: 17px; left: 12px; width: 26px; height: 26px; }
-  .tokenLine { gap: calc(7px * var(--lyric-scale)); }
-  .tokenCell { grid-template-rows: calc(29px * var(--lyric-scale)) calc(22px * var(--lyric-scale)) calc(21px * var(--lyric-scale)); min-width: calc(33px * var(--lyric-scale)); }
-  .tokenLyric { font-size: calc(19px * var(--lyric-scale)); }
-  .tokenPhonetic { font-size: calc(11px * var(--lyric-scale)); }
-  .tokenNear { font-size: calc(12px * var(--lyric-scale)); }
-  .detailHead { flex-direction: row; align-items: center; }
-  .albumCover { width: 84px; }
+  .alignedBlock { padding: 38px 0 18px; }
+  .alignedBlock > small { top: 10px; left: 0; }
+  .singerTag { top: 4px; left: 32px; width: 26px; height: 26px; }
+  .tokenLine { gap: 18px 8px; }
+  .tokenCell { grid-template-rows: 29px 23px 23px; min-width: 33px; }
+  .tokenLyric { font-size: 20px; }
+  .tokenPhonetic, .tokenNear { font-size: 14px; }
+  .detailHead { flex-direction: row; align-items: center; gap: 12px; }
+  .detailHead h2 { font-size: 30px; overflow-wrap: anywhere; }
+  .albumCover { width: 76px; }
+  .letterIndex { flex-wrap: wrap; }
 }
+
+.readingSettings{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:16px 0}.readingSettings label{display:flex;align-items:center;gap:8px}.readingSettings select,.corrections select,.corrections input{font:inherit;min-height:38px;padding:6px;border:1px solid var(--line);background:#fffdf8;color:var(--ink);border-radius:6px;max-width:100%}.readingHelp,.corrections{border-block:1px solid var(--line);padding:14px 0;margin:16px 0;line-height:1.7}.readingHelp summary,.corrections summary{cursor:pointer;color:var(--green);font-weight:600}.readingHelp p{max-width:70ch}.corrections form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.corrections label{display:grid;gap:6px;min-width:0}.corrections button{padding:10px 16px;border:1px solid var(--line);border-radius:6px;background:var(--green);color:white;font:inherit;cursor:pointer}.corrections button:disabled{opacity:.5;cursor:default}.tokenCell{grid-template-rows:auto auto auto;row-gap:5px}.tokenLyric{font-size:calc(21px * var(--reading-scale,1))}.tokenPhonetic,.tokenNear{font-size:calc(14px * var(--reading-scale,1))}.hidePhonetic .tokenPhonetic,.hideNear .tokenNear{display:none}.hidePhonetic .tokenCell,.hideNear .tokenCell{grid-template-rows:auto auto}.hidePhonetic.hideNear .tokenCell{grid-template-rows:auto}@media(max-width:560px){.tokenLyric{font-size:calc(20px * var(--reading-scale,1))}.corrections form{grid-template-columns:1fr}}
