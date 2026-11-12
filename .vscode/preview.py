@@ -55,6 +55,16 @@ def check(profile):
         cmd=service['command'][0]
         if cmd!='{python}' and not shutil.which(cmd): raise RuntimeError('未找到 '+cmd+'，请先安装并重新打开 VS Code。')
 
+def wechat_failure(returncode, output):
+    # DevTools 2.02 can print a failed open (code 10) and still exit with 0.
+    if '需要重新登录' in output or 'please login' in output.lower():
+        return '微信开发者工具登录已失效，请在工具中扫码重新登录，再运行预览任务。'
+    if 'service port disabled' in output.lower() or '服务端口已关闭' in output:
+        return '微信开发者工具服务端口未开启，请在设置 → 安全设置中开启后重试。'
+    if returncode or '[error]' in output.lower() or '✖' in output:
+        return '开发者工具未能打开项目，请检查上方错误和工具内的提示。'
+    return None
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--profile', default='default')
@@ -71,11 +81,19 @@ def main():
         cli=Path('/Applications/wechatwebdevtools.app/Contents/MacOS/cli')
         if not cli.exists(): raise RuntimeError('请先安装微信开发者工具。小程序需要原生工具预览。')
         print('正在打开微信开发者工具。首次使用需登录，并在设置 → 安全设置中启用服务端口。',flush=True)
-        result=subprocess.run([str(cli),'open','--project',str(ROOT/profile.get('project','.'))])
-        if result.returncode:
-            print('未能通过 CLI 打开项目。请在微信开发者工具导入：'+str(ROOT/profile.get('project','.')),flush=True)
-        else: print('已发送打开请求；编译、登录及真机效果以开发者工具为准。',flush=True)
-        return result.returncode
+        try:
+            result=subprocess.run([str(cli),'open','--project',str(ROOT/profile.get('project','.'))],capture_output=True,text=True,errors='replace',timeout=90)
+        except subprocess.TimeoutExpired:
+            print('开发者工具未在 90 秒内完成打开请求，请检查工具中的登录或确认弹窗。',flush=True)
+            return 1
+        output=result.stdout+result.stderr
+        print(output, end='' if output.endswith('\n') else '\n', flush=True)
+        failure=wechat_failure(result.returncode, output)
+        if failure:
+            print(failure,flush=True)
+            return 1
+        print('已发送打开请求；编译与真机效果以开发者工具为准。',flush=True)
+        return 0
     ports=[s['port'] for s in profile['services']]
     for port in ports:
         with socket.socket() as s:
