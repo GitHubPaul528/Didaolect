@@ -1,6 +1,8 @@
 'use client';
+import Image from 'next/image';
+import { AlbumHeader } from './AlbumHeader';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { filterSongs, selectSong, checkedPreferences } from '../lib/catalog.mjs';
+import { artistNames, filterSongs, selectSong, checkedPreferences } from '../lib/catalog.mjs';
 import type { CatalogIndexEntry, Lang, LyricLine, PublicSong, Singer } from './catalog-data/types';
 import { ReadingHelp, Corrections } from './ReadingTools';
 
@@ -51,7 +53,11 @@ export default function Home() {
     const counts = new Map<string, number>();
     songs
       .filter(s => lang === '全部' || s.language === lang)
-      .forEach(s => counts.set(s.artist, (counts.get(s.artist) ?? 0) + 1));
+      .forEach(song => {
+        for (const name of artistNames(song.artist)) {
+          counts.set(name, (counts.get(name) ?? 0) + 1);
+        }
+      });
     return [...counts]
       .map(([name, count]) => ({ name, count }))
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'zh-CN'));
@@ -140,8 +146,7 @@ export default function Home() {
     const next = artist === name ? null : name;
     setArtist(next);
     if (next) {
-      const first = songs
-        .filter(s => (lang === '全部' || s.language === lang) && s.artist === next)
+      const first = filterSongs(songs, { lang, q, artist: next })
         .sort((a, b) => a.initial.localeCompare(b.initial))[0];
       if (first) setId(first.id);
     }
@@ -151,19 +156,30 @@ export default function Home() {
     <main>
       <header className="topbar">
         <a className="brand" href="#library">
-          <b>道</b>Didaolect
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M4 17v6m8-13v20m8-26v32m8-24v16m8-11v6" />
+          </svg>
+          地道 <span>Didaolect</span>
         </a>
-        <p>地道 · 粤语与闽南语发音索引</p>
+        <p>粤语与闽南语歌曲发音索引</p>
       </header>
       <section className={`workspace ${reading ? 'isReading' : 'isBrowsing'}`} id="library">
-        <aside className="catalog">
-          <label>
-            搜索歌名或歌手
-            <input value={q} onChange={e => setQ(e.target.value)} placeholder="例如：陈奕迅" />
+        <aside className="catalog" aria-label="歌曲目录">
+          <div className="catalogHeading">
+            <h1>曲库</h1>
+            {catalogStatus === 'ready' && <span role="status">{filtered.length} 首歌曲</span>}
+          </div>
+          <label className="searchBox">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
+            </svg>
+            <input type="search" value={q} onChange={e => setQ(e.target.value)}
+              aria-label="搜索歌名或歌手" placeholder="搜索歌名或歌手" />
           </label>
-          <div className="filters">
+          <div className="filters" role="group" aria-label="语言">
             {(['全部', '粤语', '闽南语'] as const).map(x => (
               <button
+                aria-pressed={lang === x}
                 className={lang === x ? 'active' : ''}
                 onClick={() => {
                   setLang(x);
@@ -175,22 +191,22 @@ export default function Home() {
               </button>
             ))}
           </div>
-          <div className="artistTags" aria-label="按收录歌曲数排列的歌手">
-            {rankedArtists.map((item, index) => (
+          <div className="artistTags" role="group" aria-label="按收录歌曲数排列的歌手">
+            {rankedArtists.map(item => (
               <button
+                aria-pressed={artist === item.name}
                 className={artist === item.name ? 'active' : ''}
                 onClick={() => chooseArtist(item.name)}
                 key={item.name}
               >
-                <b>{index + 1}</b>
                 {item.name}
-                <small>{item.count}</small>
+                {item.count > 1 && <small>{item.count}</small>}
               </button>
             ))}
           </div>
           {!!letters.length && (
             <nav className="letterIndex" aria-label="按歌名首字母索引">
-              <span>A–Z</span>
+              <span>首字母</span>
               {letters.map(letter => (
                 <a href={`#song-group-${letter}`} key={letter}>
                   {letter}
@@ -209,6 +225,7 @@ export default function Home() {
                     .filter(s => s.initial === letter)
                     .map(s => (
                       <button
+                        aria-current={selectedId === s.id ? 'true' : undefined}
                         className={`songCard ${selectedId === s.id ? 'selected' : ''}`}
                         onClick={() => {
                           setId(s.id);
@@ -216,14 +233,12 @@ export default function Home() {
                         }}
                         key={s.id}
                       >
-                        <span className="songTitleLine">
-                          <i>{s.language}</i>
+                        <Image src={s.cover} width={44} height={44} unoptimized alt="" />
+                        <span className="songInfo">
                           <strong>{s.title}</strong>
+                          <span title={s.album}>{s.artist} · {s.year}</span>
                         </span>
-                        <span>
-                          {s.artist} · {s.year}
-                          {s.album && ` · ${s.album}`}
-                        </span>
+                        <span className="language">{s.language}</span>
                       </button>
                     ))}
                 </section>
@@ -253,60 +268,43 @@ export default function Home() {
             <p role="status">正在加载歌曲内容…</p>
           ) : selectedEntry ? (
             <>
-              <div className="detailHead">
-                <div className="detailTitle">
-                  <span className="eyebrow">
-                    {selectedEntry.language} · {selectedEntry.system}
-                  </span>
-                  <h2>{selectedEntry.title}</h2>
-                  <p>
-                    {selectedEntry.artist} · {selectedEntry.year} · {selectedEntry.album}
-                  </p>
+              <AlbumHeader key={selectedEntry.cover} song={selectedEntry} />
+              <div className="toolbar">
+                <div className="readingSettings">
+                  <label>
+                    字号
+                    <select
+                      value={prefs.scale}
+                      onChange={e => changePrefs({ ...prefs, scale: Number(e.target.value) })}
+                    >
+                      <option value={1}>标准</option>
+                      <option value={1.15}>较大</option>
+                      <option value={1.3}>最大</option>
+                    </select>
+                  </label>
+                  <label>
+                    <input
+                      type="checkbox"
+                      checked={prefs.phonetic}
+                      onChange={e => changePrefs({ ...prefs, phonetic: e.target.checked })}
+                    />
+                    标准注音
+                  </label>
+                  <label>
+                    <input
+                      type="checkbox"
+                      checked={prefs.near}
+                      onChange={e => changePrefs({ ...prefs, near: e.target.checked })}
+                    />
+                    普通话近音
+                  </label>
                 </div>
-                <img
-                  className="albumCover"
-                  src={selectedEntry.cover}
-                  alt={`${selectedEntry.artist}《${selectedEntry.album}》专辑封面`}
-                  onError={event => {
-                    event.currentTarget.onerror = null;
-                    event.currentTarget.src = '/favicon.svg';
-                  }}
-                />
-              </div>
-              <div className="readingSettings">
-                <label>
-                  字号
-                  <select
-                    value={prefs.scale}
-                    onChange={e => changePrefs({ ...prefs, scale: Number(e.target.value) })}
-                  >
-                    <option value={1}>标准</option>
-                    <option value={1.15}>较大</option>
-                    <option value={1.3}>最大</option>
-                  </select>
-                </label>
-                <label>
-                  <input
-                    type="checkbox"
-                    checked={prefs.phonetic}
-                    onChange={e => changePrefs({ ...prefs, phonetic: e.target.checked })}
-                  />
-                  注音
-                </label>
-                <label>
-                  <input
-                    type="checkbox"
-                    checked={prefs.near}
-                    onChange={e => changePrefs({ ...prefs, near: e.target.checked })}
-                  />
-                  近音
-                </label>
+                {activeSong && <ReadingHelp song={activeSong} />}
               </div>
               {prefError && <p role="status">{prefError}</p>}
               {songError && <p role="status">{songError}</p>}
               {activeSong ? (
                 <>
-                  <ReadingHelp song={activeSong} />
                   {activeSong.lines.map(normalizeLyricLine).map((line, n) => (
                     <section className="lyricBlock alignedBlock" key={line.id}>
                       {line.singer && <span className={`singerTag singer-${line.singer}`}>{line.singer}</span>}

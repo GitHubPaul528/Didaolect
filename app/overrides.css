@@ -1,303 +1,281 @@
-.workspace {
-  width: calc(100% - 32px);
-  margin-top: 20px;
-  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+.topbar, .workspace {
+  max-width: 1520px;
+  margin: auto;
+  --side: clamp(326px, 27vw, 390px);
+  --gutter: clamp(24px, 3.4vw, 58px);
 }
-
-.catalog,
-.detail,
-.songList,
-.songGroup,
-.songCard {
-  min-width: 0;
-}
-
-.filters {
-  margin-bottom: 12px;
-}
-
-.artistTags {
-  max-height: 60px;
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--paper);
   display: flex;
-  flex-wrap: wrap;
-  align-content: flex-start;
-  gap: 6px;
-  margin-bottom: 16px;
-  overflow: hidden;
-}
-
-.artistTags button {
-  height: 27px;
-  padding: 0 9px;
-  display: inline-flex;
+  height: var(--bar);
   align-items: center;
-  gap: 6px;
-  border: 1px solid var(--line);
-  border-radius: 99px;
-  color: #465c56;
-  background: #fffdf8;
-  font-size: 12px;
-  cursor: pointer;
-}
-
-.artistTags button:hover,
-.artistTags button.active {
-  color: white;
-  border-color: var(--green);
-  background: var(--green);
-}
-
-.artistTags b {
-  color: var(--orange);
-  font-size: 10px;
-}
-
-.artistTags button.active b,
-.artistTags button:hover b {
-  color: #ffd5c2;
-}
-
-.artistTags small {
-  min-width: 16px;
-  height: 16px;
-  display: grid;
-  place-items: center;
-  border-radius: 99px;
-  color: var(--muted);
-  background: #eee9df;
-  font-size: 10px;
-}
-
-.artistTags button.active small,
-.artistTags button:hover small {
-  color: var(--green);
-  background: white;
-}
-
-.letterIndex {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  margin-bottom: 18px;
-  padding-bottom: 14px;
+  justify-content: space-between;
+  padding: 0 2.3%;
   border-bottom: 1px solid var(--line);
 }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 23px;
+  font-weight: 850;
+}
+.brand svg { color: #d63643; width: 34px; stroke-width: 5; }
+.brand span { font-size: 20px; letter-spacing: -.035em; }
+.topbar p { color: var(--muted); font-size: 13px; letter-spacing: .08em; }
+.workspace { display: grid; grid-template-columns: var(--side) minmax(0,1fr); }
 
-.letterIndex span {
-  margin-right: auto;
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .12em;
+/* Keep results scrollable independently of both the filters and the lyrics. */
+.catalog {
+  position: sticky;
+  top: var(--bar);
+  align-self: start;
+  height: calc(100dvh - var(--bar));
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px 22px 0;
+  border-right: 1px solid var(--line);
+  background: #f8f6f5;
+  overflow: auto;
+  scrollbar-width: thin;
 }
 
-.letterIndex a {
-  width: 26px;
-  height: 26px;
-  display: grid;
-  place-items: center;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  color: var(--green);
-  background: #fffdf8;
-  font-size: 12px;
-  font-weight: 800;
-  text-decoration: none;
+.catalogHeading, .searchBox, .songCard, .filters, .artistTags, .letterIndex {
+  display: flex;
+  align-items: center;
 }
-
-.letterIndex a:hover,
-.letterIndex a:focus-visible {
-  color: white;
-  background: var(--green);
-  outline: none;
-}
-
-.songGroup {
-  display: grid;
+.catalogHeading { justify-content: space-between; }
+.catalogHeading h1 { font-size: 21px; font-weight: 750; }
+.catalogHeading span, .letterIndex span { color: var(--muted); font-size: 13px; }
+.searchBox {
+  flex: none;
   gap: 10px;
-  scroll-margin-top: 20px;
+  background: white;
+  padding: 0 13px;
+  border: 1px solid #d9d3d2;
+  border-radius: 10px;
 }
-
-.songGroup + .songGroup {
-  margin-top: 8px;
+.searchBox svg { width: 19px; stroke-width: 2; color: var(--muted); }
+.searchBox input { flex: 1; min-width: 0; height: 43px; outline: none; font-size: 16px; }
+.searchBox input::placeholder { color: var(--muted); font-size: 14px; }
+.searchBox:focus-within { border-color: var(--accent); box-shadow: 0 0 0 2px var(--wash); }
+.filters { background: #ece9e8; border-radius: 9px; padding: 3px; }
+.filters button { flex: 1; line-height: 32px; font-size: 14px; border-radius: 7px; }
+.filters .active { background: var(--ink); color: white; font-weight: 600; }
+.artistTags, .letterIndex { flex-wrap: wrap; flex: none; }
+.artistTags {
+  gap: 6px;
+  max-height: 104px;
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 4px;
+  margin: -4px;
 }
-
-.songGroupLetter {
-  padding: 2px 8px 0;
-  color: var(--orange);
-  font-size: 12px;
-  letter-spacing: .1em;
+.artistTags button {
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 7px;
+  background: white;
+  border: 1px solid #e2dddc;
 }
-
-.songCard {
-  padding-block: 14px;
-  gap: 7px;
-}
-
-.songTitleLine {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--ink) !important;
-}
-
-.songTitleLine i {
-  flex: none;
-}
-
-.songTitleLine strong {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  line-height: 1.2;
-  white-space: nowrap;
-}
-
-.songCard > span:last-child {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.detail {
-  width: 100%;
-  padding: clamp(24px, 3.2vw, 46px);
-}
-
-.detailHead {
-  align-items: center;
-  padding-bottom: 24px;
-}
-
-.detailTitle {
-  min-width: 0;
-}
-
-.detailTitle p {
+.artistTags small { margin-left: 6px; }
+.artistTags .active { background: var(--accent); color: white; border-color: transparent; }
+.letterIndex { gap: 2px; padding-top: 10px; border-top: 1px solid var(--line); }
+.letterIndex span { margin-right: 6px; }
+.letterIndex a {
+  text-align: center;
+  width: 29px;
+  line-height: 28px;
   font-size: 14px;
+  font-weight: 650;
+  border-radius: 5px;
 }
-
-.albumCover {
-  width: clamp(96px, 11vw, 142px);
-  aspect-ratio: 1;
-  flex: none;
-  object-fit: cover;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  box-shadow: 0 10px 30px #322c1f20;
+.songList {
+  flex: 1 0 120px;
+  overflow: auto;
+  scrollbar-width: thin;
+  margin: -6px -12px 0;
+  padding: 4px 6px 16px;
 }
-
-.detailHead h2 {
-  font-size: clamp(34px, 3.8vw, 50px);
-}
-
-.detailHead + .alignedBlock {
-  margin-top: 18px;
-}
-
-.alignedBlock {
-  width: 100%;
-  min-width: 0;
-  overflow: hidden;
-  padding: 18px 20px 16px 104px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-}
-
-.alignedBlock > small {
-  top: 22px;
-  left: 62px;
-}
-
-.singerTag {
-  position: absolute;
-  top: 20px;
-  left: 18px;
-  width: 28px;
-  height: 28px;
-  display: grid;
-  place-items: center;
-  border: 1px solid #d7cfc0;
-  border-radius: 50%;
-  color: var(--green);
-  background: #f7f1e5;
-  font-size: 12px;
-  font-weight: 800;
-}
-
-.singer-女 { color: #a44865; background: #faedf1; border-color: #edc8d4; }
-.singer-男 { color: #2f627d; background: #edf4f7; border-color: #c8dce6; }
-.singer-合 { color: #73552d; background: #f8f0dd; border-color: #e4d1a4; }
-
-.tokenLine {
+.songGroupLetter {
   display: flex;
-  align-items: start;
-  gap: 18px 9px;
-  min-width: 0;
-  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 10px;
+  font-size: 13px;
+  color: var(--accent);
+}
+.songGroupLetter::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+.songCard {
+  width: 100%;
+  padding: 9px 10px;
+  gap: 12px;
+  text-align: left;
+  border-radius: 9px;
+}
+.songCard img { flex: none; height: 44px; object-fit: cover; border-radius: 5px; }
+.songInfo { flex: 1; display: grid; gap: 2px; }
+.songInfo strong { font-size: 16px; }
+.songInfo span, .language { font-size: 13px; color: var(--muted); }
+.songCard.selected { background: var(--wash); }
+.selected strong, .selected .language { color: var(--accent); }
+@media (hover:hover) {
+  .songCard:not(.selected):hover, .filters button:not(.active):hover,
+  .artistTags button:not(.active):hover, .letterIndex a:hover { background: #eee1df; }
+  summary:hover, .letterIndex a:hover { color: var(--accent); }
 }
 
+/* Album and reading controls */
+.detail { padding: 28px var(--gutter) 80px; outline: none; }
+.backToCatalog { display: none; }
+.detailHead {
+  --cover-tone: #958c88;
+  --cover: clamp(132px, 11.2vw, 168px);
+  display: flex;
+  align-items: center;
+  gap: clamp(22px, 2.3vw, 40px);
+  padding: 14px 18px;
+  border-radius: 15px;
+  background: #eeeae7;
+  background: linear-gradient(112deg,
+    color-mix(in srgb, var(--cover-tone) 35%, white),
+    color-mix(in srgb, var(--cover-tone) 13%, white) 48%,
+    color-mix(in srgb, var(--cover-tone) 23%, white));
+}
+.albumCover {
+  flex: none;
+  width: var(--cover);
+  height: var(--cover);
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 5px 13px #211f2226;
+}
+.detailTitle { min-width: 0; }
+.detailTitle h2 {
+  font-size: clamp(32px, 3vw, 46px);
+  line-height: 1.16;
+  font-weight: 700;
+  letter-spacing: .015em;
+  text-wrap: balance;
+}
+.artistName { font-size: 17px; font-weight: 550; margin-top: 7px; }
+.albumMeta { font-size: 14px; color: #413d41; margin-top: 1px; }
+.notation { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 13px; }
+.notation span {
+  padding: 3px 9px;
+  background: #ffffff96;
+  color: #393539;
+  font-size: 12px;
+  font-weight: 550;
+  border-radius: 5px;
+}
+.toolbar, .readingSettings, .readingSettings label { display: flex; align-items: center; }
+.toolbar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 17px 0;
+  font-size: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.readingSettings { gap: 22px; flex-wrap: wrap; }
+.readingSettings label { gap: 7px; cursor: pointer; min-height: 34px; }
+.readingSettings input { width: 16px; height: 16px; }
+select, .corrections input {
+  background: white;
+  padding: 6px 9px;
+  border: 1px solid #d6d0ce;
+  border-radius: 7px;
+}
+summary { color: var(--muted); padding: 7px 0; }
+.readingHelp[open] { width: 100%; }
+details p { margin: 8px 0; max-width: 42em; line-height: 1.8; }
+.detail a, .backToCatalog { color: var(--accent); }
+.detail a { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Each column wraps as a whole, including when one reading is hidden. */
+.lyricBlock {
+  display: grid;
+  grid-template-columns: 42px minmax(0,1fr);
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.lyricBlock small, .singerTag { grid-area: 1 / 1; justify-self: center; align-self: start; }
+.lyricBlock small { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; margin-top: 5px; }
+.singerTag { margin-top: 27px; font-size: 12px; color: var(--accent); }
+.singer-男 { color: #315481; }
+.singer-合 { color: #65418a; }
+.lyricBlock:has(.singerTag) { min-height: 84px; }
+.tokenLine {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px .45em;
+  font-size: calc(14px * var(--reading-scale));
+}
 .tokenCell {
   display: grid;
-  grid-template-rows: 31px 24px 23px;
-  justify-items: center;
-  min-width: 36px;
+  text-align: center;
+  align-content: start;
+  gap: 4px;
+  min-width: 3.85em;
+  line-height: 1.35;
 }
+.tokenCell.punctuation { min-width: 1em; }
+.tokenLyric { font-size: calc(22px * var(--reading-scale)); font-weight: 600; }
+.tokenPhonetic { color: var(--accent); font: 550 1em/1.35 ui-monospace, Menlo, monospace; }
+.tokenNear { color: var(--muted); }
+.hidePhonetic .tokenPhonetic, .hideNear .tokenNear { display: none; }
+footer, .detail > p, .songList p { padding: 24px 0; }
+.corrections form { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin: 14px 0; }
+.corrections label { display: grid; gap: 6px; grid-template-columns: minmax(0,1fr); }
+.corrections button { border-radius: 8px; padding: 10px 16px; }
+.corrections button:enabled { background: var(--ink); color: white; }
 
-.tokenCell span {
-  display: block;
-  white-space: nowrap;
+@media (min-width: 901px), (max-width: 600px) {
+  .songGroup { position: relative; padding-left: 23px; }
+  .songGroupLetter { position: absolute; left: 1px; top: 21px; padding: 0; }
+  .songGroupLetter::after { display: none; }
 }
-
-.tokenLyric {
-  color: var(--ink);
-  font-family: DengXian, "等线", "PingFang TC", "PingFang SC", "Microsoft YaHei", sans-serif;
-  font-size: 21px;
-  font-weight: 600;
-  font-synthesis: none;
-  line-height: 1.2;
-}
-
-.tokenPhonetic {
-  color: var(--orange);
-  font: 600 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
-}
-
-.tokenNear {
-  color: #587169;
-  font-size: 14px;
-  line-height: 1.4;
-}
-
-.tokenCell.punctuation {
-  min-width: 18px;
-  margin-left: -8px;
-  margin-right: -8px;
-}
-
-/* Keep each lyric / pronunciation / approximation together when a line wraps. */
-.backToCatalog { display: none; }
-.detail:focus { outline: none; }
 @media (max-width: 900px) {
-  .workspace { grid-template-columns: minmax(0, 1fr); }
+  :root { --bar: 60px; }
+  .topbar { position: static; padding: 0 16px; }
+  .workspace { display: block; }
   .isBrowsing .detail, .isReading .catalog { display: none; }
-  .backToCatalog { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; margin-bottom: 20px; border: 1px solid var(--line); border-radius: 8px; color: var(--green); background: #fffdf8; font: inherit; cursor: pointer; }
-  .detail { scroll-margin-top: 12px; }
+  .catalog { position: static; border: 0; padding: 18px 5% 0; }
+  .detail { padding-top: 0; }
+  .backToCatalog { display: block; padding: 14px 0; }
+  .songGroup { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .songGroupLetter { grid-column: 1 / -1; }
 }
-@media (max-width: 560px) {
-  .workspace { width: calc(100% - 24px); margin-inline: 12px; }
-  .detail { padding: 22px 16px; }
-  .alignedBlock { padding: 38px 0 18px; }
-  .alignedBlock > small { top: 10px; left: 0; }
-  .singerTag { top: 4px; left: 32px; width: 26px; height: 26px; }
-  .tokenLine { gap: 18px 8px; }
-  .tokenCell { grid-template-rows: 29px 23px 23px; min-width: 33px; }
-  .tokenLyric { font-size: 20px; }
-  .tokenPhonetic, .tokenNear { font-size: 14px; }
-  .detailHead { flex-direction: row; align-items: center; gap: 12px; }
-  .detailHead h2 { font-size: 30px; overflow-wrap: anywhere; }
-  .albumCover { width: 76px; }
-  .letterIndex { flex-wrap: wrap; }
+@media (max-width: 600px) {
+  .brand { font-size: 19px; gap: 6px; }
+  .brand svg { width: 27px; }
+  .brand span { font-size: 16px; }
+  .topbar p { font-size: 11px; letter-spacing: 0; }
+  .workspace { --gutter: 14px; }
+  .songGroupLetter { grid-column: auto; }
+  .songGroup, .corrections form { grid-template-columns: minmax(0,1fr); }
+  .detailHead { --cover: clamp(88px, 26vw, 122px); border-radius: 12px; padding: 12px; gap: 14px; }
+  .detailTitle h2 { font-size: 24px; }
+  .artistName { font-size: 14px; margin-top: 4px; }
+  .albumMeta { font-size: 12px; }
+  .notation { margin-top: 7px; gap: 4px; }
+  .notation span { padding: 2px 6px; }
+  .toolbar { font-size: 13px; padding: 12px 0 6px; gap: 2px; }
+  .readingSettings { width: 100%; gap: 6px; justify-content: space-between; }
+  .readingSettings label { gap: 4px; }
+  .lyricBlock { grid-template-columns: 24px minmax(0,1fr); padding: 14px 0; }
+  .lyricBlock small { justify-self: start; }
+  .tokenLine { display: block; text-wrap: balance; line-height: 0; }
+  .tokenCell { display: inline-grid; vertical-align: top; min-width: 3em; margin: 6px .15em; gap: 2px; }
+  .tokenLyric { font-size: calc(20px * var(--reading-scale)); }
 }
-
-.readingSettings{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:16px 0}.readingSettings label{display:flex;align-items:center;gap:8px}.readingSettings select,.corrections select,.corrections input{font:inherit;min-height:38px;padding:6px;border:1px solid var(--line);background:#fffdf8;color:var(--ink);border-radius:6px;max-width:100%}.readingHelp,.corrections{border-block:1px solid var(--line);padding:14px 0;margin:16px 0;line-height:1.7}.readingHelp summary,.corrections summary{cursor:pointer;color:var(--green);font-weight:600}.readingHelp p{max-width:70ch}.corrections form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.corrections label{display:grid;gap:6px;min-width:0}.corrections button{padding:10px 16px;border:1px solid var(--line);border-radius:6px;background:var(--green);color:white;font:inherit;cursor:pointer}.corrections button:disabled{opacity:.5;cursor:default}.tokenCell{grid-template-rows:auto auto auto;row-gap:5px}.tokenLyric{font-size:calc(21px * var(--reading-scale,1))}.tokenPhonetic,.tokenNear{font-size:calc(14px * var(--reading-scale,1))}.hidePhonetic .tokenPhonetic,.hideNear .tokenNear{display:none}.hidePhonetic .tokenCell,.hideNear .tokenCell{grid-template-rows:auto auto}.hidePhonetic.hideNear .tokenCell{grid-template-rows:auto}@media(max-width:560px){.tokenLyric{font-size:calc(20px * var(--reading-scale,1))}.corrections form{grid-template-columns:1fr}}
+@media (min-width: 901px) {
+  html { scroll-padding-top: var(--bar); }
+}
