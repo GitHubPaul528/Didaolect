@@ -1,9 +1,10 @@
-import { readFileSync, statSync } from 'node:fs';
+import { statSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadSongsFromDataDir } from './catalog-io.mjs';
 
 const projectRoot = fileURLToPath(new URL('..', import.meta.url));
-const songs = JSON.parse(readFileSync(join(projectRoot, 'data/songs.json'), 'utf8'));
+const songs = loadSongsFromDataDir(join(projectRoot, 'data'));
 const supported = new Set(['.jpg', '.jpeg', '.png', '.webp', '.svg']);
 const failures = [];
 

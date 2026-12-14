@@ -1,5 +1,5 @@
-import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {filterSongs,selectSong,checkedPreferences} from '../lib/catalog.mjs';import {reviewProposal,validatePublication} from '../scripts/editorial.mjs';
-const songs=JSON.parse(fs.readFileSync(new URL('../data/songs.json',import.meta.url)));
+import test from 'node:test';import assert from 'node:assert/strict';import {fileURLToPath} from 'node:url';import {filterSongs,selectSong,checkedPreferences} from '../lib/catalog.mjs';import {loadSongsFromDataDir} from '../scripts/catalog-io.mjs';import {reviewProposal,validatePublication} from '../scripts/editorial.mjs';
+const songs=loadSongsFromDataDir(fileURLToPath(new URL('../data',import.meta.url)));
 test('繁简体歌名及歌手检索',()=>{for(const [a,b] of [['灰色轨迹','灰色軌跡'],['家后','家後'],['陈奕迅','陳奕迅'],['刘德华','劉德華'],['爱情限时批','愛情限時批'],['遥远的她','遙遠的她']]){assert.ok(filterSongs(songs,{q:a}).length);assert.deepEqual(filterSongs(songs,{q:a}),filterSongs(songs,{q:b}));}});
 test('详情只来自当前筛选；零结果没有旧歌',()=>{const list=filterSongs(songs,{lang:'粤语'});assert.equal(selectSong(list,'happy').language,'粤语');assert.equal(selectSong([],songs[0].id),null)});
 test('偏好校验',()=>{assert.deepEqual(checkedPreferences({scale:0,near:false}),{scale:1,near:false,phonetic:true});assert.equal(checkedPreferences({scale:1.3}).scale,1.3)});

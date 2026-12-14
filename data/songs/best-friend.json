@@ -1,0 +1,3273 @@
+{
+  "id": "best-friend",
+  "title": "最佳损友",
+  "artist": "陈奕迅",
+  "language": "粤语",
+  "system": "粤拼 Jyutping",
+  "version": "录音室版",
+  "album": "Life Continues...",
+  "cover": "/covers/life-continues.jpg",
+  "year": 2006,
+  "source": "官方艺人频道 / 环球音乐",
+  "url": "https://www.youtube.com/watch?v=0fcKEN4_QoM",
+  "note": "歌词由用户提供；粤拼按录音室版语境标注。",
+  "lines": [
+    {
+      "tokens": [
+        {
+          "text": "朋",
+          "phonetic": "pang4",
+          "near": "旁",
+          "id": "best-friend-l001-t001"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l001-t002"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l001-t003"
+        },
+        {
+          "text": "当",
+          "phonetic": "dong3",
+          "near": "当",
+          "id": "best-friend-l001-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l001-t005"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "best-friend-l001-t006"
+        },
+        {
+          "text": "秒",
+          "phonetic": "miu5",
+          "near": "妙",
+          "id": "best-friend-l001-t007"
+        },
+        {
+          "text": "朋",
+          "phonetic": "pang4",
+          "near": "旁",
+          "id": "best-friend-l001-t008"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l001-t009"
+        }
+      ],
+      "id": "best-friend-l001"
+    },
+    {
+      "tokens": [
+        {
+          "text": "朋",
+          "phonetic": "pang4",
+          "near": "旁",
+          "id": "best-friend-l002-t001"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l002-t002"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l002-t003"
+        },
+        {
+          "text": "当",
+          "phonetic": "dong3",
+          "near": "当",
+          "id": "best-friend-l002-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l002-t005"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "best-friend-l002-t006"
+        },
+        {
+          "text": "世",
+          "phonetic": "sai3",
+          "near": "塞",
+          "id": "best-friend-l002-t007"
+        },
+        {
+          "text": "朋",
+          "phonetic": "pang4",
+          "near": "旁",
+          "id": "best-friend-l002-t008"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l002-t009"
+        }
+      ],
+      "id": "best-friend-l002"
+    },
+    {
+      "tokens": [
+        {
+          "text": "奇",
+          "phonetic": "kei4",
+          "near": "剋",
+          "id": "best-friend-l003-t001"
+        },
+        {
+          "text": "怪",
+          "phonetic": "gwaai3",
+          "near": "乖",
+          "id": "best-friend-l003-t002"
+        },
+        {
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "best-friend-l003-t003"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "best-friend-l003-t004"
+        },
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "best-friend-l003-t005"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l003-t006"
+        },
+        {
+          "text": "堪",
+          "phonetic": "ham1",
+          "near": "憨",
+          "id": "best-friend-l003-t007"
+        },
+        {
+          "text": "回",
+          "phonetic": "wui4",
+          "near": "回",
+          "id": "best-friend-l003-t008"
+        },
+        {
+          "text": "首",
+          "phonetic": "sau2",
+          "near": "手",
+          "id": "best-friend-l003-t009"
+        }
+      ],
+      "id": "best-friend-l003"
+    },
+    {
+      "tokens": [
+        {
+          "text": "怀",
+          "phonetic": "waai4",
+          "near": "歪",
+          "id": "best-friend-l004-t001"
+        },
+        {
+          "text": "缅",
+          "phonetic": "min5",
+          "near": "棉",
+          "id": "best-friend-l004-t002"
+        },
+        {
+          "text": "时",
+          "phonetic": "si4",
+          "near": "时",
+          "id": "best-friend-l004-t003"
+        },
+        {
+          "text": "时",
+          "phonetic": "si4",
+          "near": "时",
+          "id": "best-friend-l004-t004"
+        },
+        {
+          "text": "其",
+          "phonetic": "kei4",
+          "near": "剋",
+          "id": "best-friend-l004-t005"
+        },
+        {
+          "text": "实",
+          "phonetic": "sat6",
+          "near": "实",
+          "id": "best-friend-l004-t006"
+        },
+        {
+          "text": "还",
+          "phonetic": "waan4",
+          "near": "完",
+          "id": "best-friend-l004-t007"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l004-t008"
+        }
+      ],
+      "id": "best-friend-l004"
+    },
+    {
+      "tokens": [
+        {
+          "text": "朋",
+          "phonetic": "pang4",
+          "near": "旁",
+          "id": "best-friend-l005-t001"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l005-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l005-t003"
+        },
+        {
+          "text": "试",
+          "phonetic": "si3",
+          "near": "时",
+          "id": "best-friend-l005-t004"
+        },
+        {
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "best-friend-l005-t005"
+        },
+        {
+          "text": "将",
+          "phonetic": "zoeng1",
+          "near": "将",
+          "id": "best-friend-l005-t006"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l005-t007"
+        },
+        {
+          "text": "营",
+          "phonetic": "jing4",
+          "near": "盈",
+          "id": "best-friend-l005-t008"
+        },
+        {
+          "text": "救",
+          "phonetic": "gau3",
+          "near": "救",
+          "id": "best-friend-l005-t009"
+        }
+      ],
+      "id": "best-friend-l005"
+    },
+    {
+      "tokens": [
+        {
+          "text": "朋",
+          "phonetic": "pang4",
+          "near": "旁",
+          "id": "best-friend-l006-t001"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l006-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l006-t003"
+        },
+        {
+          "text": "试",
+          "phonetic": "si3",
+          "near": "时",
+          "id": "best-friend-l006-t004"
+        },
+        {
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "best-friend-l006-t005"
+        },
+        {
+          "text": "把",
+          "phonetic": "baa2",
+          "near": "把",
+          "id": "best-friend-l006-t006"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l006-t007"
+        },
+        {
+          "text": "批",
+          "phonetic": "pai1",
+          "near": "批",
+          "id": "best-friend-l006-t008"
+        },
+        {
+          "text": "斗",
+          "phonetic": "dau3",
+          "near": "豆",
+          "id": "best-friend-l006-t009"
+        }
+      ],
+      "id": "best-friend-l006"
+    },
+    {
+      "tokens": [
+        {
+          "text": "无",
+          "phonetic": "mou4",
+          "near": "毛",
+          "id": "best-friend-l007-t001"
+        },
+        {
+          "text": "法",
+          "phonetic": "faat3",
+          "near": "发",
+          "id": "best-friend-l007-t002"
+        },
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "best-friend-l007-t003"
+        },
+        {
+          "text": "与",
+          "phonetic": "jyu5",
+          "near": "如",
+          "id": "best-friend-l007-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l007-t005"
+        },
+        {
+          "text": "交",
+          "phonetic": "gaau1",
+          "near": "交",
+          "id": "best-friend-l007-t006"
+        },
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "心",
+          "id": "best-friend-l007-t007"
+        },
+        {
+          "text": "联",
+          "phonetic": "lyun4",
+          "near": "联",
+          "id": "best-friend-l007-t008"
+        },
+        {
+          "text": "手",
+          "phonetic": "sau2",
+          "near": "手",
+          "id": "best-friend-l007-t009"
+        }
+      ],
+      "id": "best-friend-l007"
+    },
+    {
+      "tokens": [
+        {
+          "text": "毕",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l008-t001"
+        },
+        {
+          "text": "竟",
+          "phonetic": "ging2",
+          "near": "京",
+          "id": "best-friend-l008-t002"
+        },
+        {
+          "text": "难",
+          "phonetic": "naan4",
+          "near": "难",
+          "id": "best-friend-l008-t003"
+        },
+        {
+          "text": "得",
+          "phonetic": "dak1",
+          "near": "德",
+          "id": "best-friend-l008-t004"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l008-t005"
+        },
+        {
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "best-friend-l008-t006"
+        },
+        {
+          "text": "最",
+          "phonetic": "zeoi3",
+          "near": "追",
+          "id": "best-friend-l008-t007"
+        },
+        {
+          "text": "佳",
+          "phonetic": "gaai1",
+          "near": "街",
+          "id": "best-friend-l008-t008"
+        },
+        {
+          "text": "损",
+          "phonetic": "syun2",
+          "near": "孙",
+          "id": "best-friend-l008-t009"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l008-t010"
+        }
+      ],
+      "id": "best-friend-l008"
+    },
+    {
+      "tokens": [
+        {
+          "text": "从",
+          "phonetic": "cung4",
+          "near": "从",
+          "id": "best-friend-l009-t001"
+        },
+        {
+          "text": "前",
+          "phonetic": "cin4",
+          "near": "前",
+          "id": "best-friend-l009-t002"
+        },
+        {
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共",
+          "id": "best-friend-l009-t003"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l009-t004"
+        },
+        {
+          "text": "促",
+          "phonetic": "cuk1",
+          "near": "促",
+          "id": "best-friend-l009-t005"
+        },
+        {
+          "text": "膝",
+          "phonetic": "sat1",
+          "near": "实",
+          "id": "best-friend-l009-t006"
+        },
+        {
+          "text": "把",
+          "phonetic": "baa2",
+          "near": "把",
+          "id": "best-friend-l009-t007"
+        },
+        {
+          "text": "酒",
+          "phonetic": "zau2",
+          "near": "走",
+          "id": "best-friend-l009-t008"
+        },
+        {
+          "text": "倾",
+          "phonetic": "king1",
+          "near": "倾",
+          "id": "best-friend-l009-t009"
+        },
+        {
+          "text": "通",
+          "phonetic": "tung1",
+          "near": "通",
+          "id": "best-friend-l009-t010"
+        },
+        {
+          "text": "宵",
+          "phonetic": "siu1",
+          "near": "宵",
+          "id": "best-friend-l009-t011"
+        },
+        {
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都",
+          "id": "best-friend-l009-t012"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l009-t013"
+        },
+        {
+          "text": "够",
+          "phonetic": "gau3",
+          "near": "救",
+          "id": "best-friend-l009-t014"
+        }
+      ],
+      "id": "best-friend-l009"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l010-t001"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l010-t002"
+        },
+        {
+          "text": "痛",
+          "phonetic": "tung3",
+          "near": "通",
+          "id": "best-friend-l010-t003"
+        },
+        {
+          "text": "快",
+          "phonetic": "faai3",
+          "near": "快",
+          "id": "best-friend-l010-t004"
+        },
+        {
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "best-friend-l010-t005"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l010-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l010-t007"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l010-t008"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l010-t009"
+        }
+      ],
+      "id": "best-friend-l010"
+    },
+    {
+      "tokens": [
+        {
+          "text": "很",
+          "phonetic": "han2",
+          "near": "很",
+          "id": "best-friend-l011-t001"
+        },
+        {
+          "text": "多",
+          "phonetic": "do1",
+          "near": "多",
+          "id": "best-friend-l011-t002"
+        },
+        {
+          "text": "东",
+          "phonetic": "dung1",
+          "near": "东",
+          "id": "best-friend-l011-t003"
+        },
+        {
+          "text": "西",
+          "phonetic": "sai1",
+          "near": "塞",
+          "id": "best-friend-l011-t004"
+        },
+        {
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘",
+          "id": "best-friend-l011-t005"
+        },
+        {
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生",
+          "id": "best-friend-l011-t006"
+        },
+        {
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "滋",
+          "id": "best-friend-l011-t007"
+        },
+        {
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可",
+          "id": "best-friend-l011-t008"
+        },
+        {
+          "text": "给",
+          "phonetic": "kap1",
+          "near": "给",
+          "id": "best-friend-l011-t009"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l011-t010"
+        },
+        {
+          "text": "保",
+          "phonetic": "bou2",
+          "near": "保",
+          "id": "best-friend-l011-t011"
+        },
+        {
+          "text": "守",
+          "phonetic": "sau2",
+          "near": "手",
+          "id": "best-friend-l011-t012"
+        },
+        {
+          "text": "至",
+          "phonetic": "zi3",
+          "near": "滋",
+          "id": "best-friend-l011-t013"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "best-friend-l011-t014"
+        },
+        {
+          "text": "永",
+          "phonetic": "wing5",
+          "near": "翁",
+          "id": "best-friend-l011-t015"
+        },
+        {
+          "text": "久",
+          "phonetic": "gau2",
+          "near": "救",
+          "id": "best-friend-l011-t016"
+        }
+      ],
+      "id": "best-friend-l011"
+    },
+    {
+      "tokens": [
+        {
+          "text": "别",
+          "phonetic": "bit6",
+          "near": "别",
+          "id": "best-friend-l012-t001"
+        },
+        {
+          "text": "人",
+          "phonetic": "jan4",
+          "near": "人",
+          "id": "best-friend-l012-t002"
+        },
+        {
+          "text": "如",
+          "phonetic": "jyu4",
+          "near": "如",
+          "id": "best-friend-l012-t003"
+        },
+        {
+          "text": "何",
+          "phonetic": "ho4",
+          "near": "可",
+          "id": "best-friend-l012-t004"
+        },
+        {
+          "text": "明",
+          "phonetic": "ming4",
+          "near": "明",
+          "id": "best-friend-l012-t005"
+        },
+        {
+          "text": "白",
+          "phonetic": "baak6",
+          "near": "白",
+          "id": "best-friend-l012-t006"
+        },
+        {
+          "text": "透",
+          "phonetic": "tau3",
+          "near": "透",
+          "id": "best-friend-l012-t007"
+        }
+      ],
+      "id": "best-friend-l012"
+    },
+    {
+      "tokens": [
+        {
+          "text": "实",
+          "phonetic": "sat6",
+          "near": "实",
+          "id": "best-friend-l013-t001"
+        },
+        {
+          "text": "实",
+          "phonetic": "sat6",
+          "near": "实",
+          "id": "best-friend-l013-t002"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "best-friend-l013-t003"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "best-friend-l013-t004"
+        },
+        {
+          "text": "踏",
+          "phonetic": "daap6",
+          "near": "答",
+          "id": "best-friend-l013-t005"
+        },
+        {
+          "text": "入",
+          "phonetic": "jap6",
+          "near": "入",
+          "id": "best-friend-l013-t006"
+        },
+        {
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "best-friend-l013-t007"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l013-t008"
+        },
+        {
+          "text": "宇",
+          "phonetic": "jyu5",
+          "near": "如",
+          "id": "best-friend-l013-t009"
+        },
+        {
+          "text": "宙",
+          "phonetic": "zau6",
+          "near": "走",
+          "id": "best-friend-l013-t010"
+        }
+      ],
+      "id": "best-friend-l013"
+    },
+    {
+      "tokens": [
+        {
+          "text": "即",
+          "phonetic": "zik1",
+          "near": "直",
+          "id": "best-friend-l014-t001"
+        },
+        {
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时",
+          "id": "best-friend-l014-t002"
+        },
+        {
+          "text": "相",
+          "phonetic": "soeng1",
+          "near": "想",
+          "id": "best-friend-l014-t003"
+        },
+        {
+          "text": "处",
+          "phonetic": "cyu3",
+          "near": "处",
+          "id": "best-friend-l014-t004"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "best-friend-l014-t005"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l014-t006"
+        },
+        {
+          "text": "个",
+          "phonetic": "go3",
+          "near": "个",
+          "id": "best-friend-l014-t007"
+        },
+        {
+          "text": "裂",
+          "phonetic": "lit6",
+          "near": "裂",
+          "id": "best-friend-l014-t008"
+        },
+        {
+          "text": "口",
+          "phonetic": "hau2",
+          "near": "口",
+          "id": "best-friend-l014-t009"
+        }
+      ],
+      "id": "best-friend-l014"
+    },
+    {
+      "tokens": [
+        {
+          "text": "命",
+          "phonetic": "ming6",
+          "near": "明",
+          "id": "best-friend-l015-t001"
+        },
+        {
+          "text": "运",
+          "phonetic": "wan6",
+          "near": "运",
+          "id": "best-friend-l015-t002"
+        },
+        {
+          "text": "决",
+          "phonetic": "kyut3",
+          "near": "决",
+          "id": "best-friend-l015-t003"
+        },
+        {
+          "text": "定",
+          "phonetic": "ding6",
+          "near": "定",
+          "id": "best-friend-l015-t004"
+        },
+        {
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了",
+          "id": "best-friend-l015-t005"
+        },
+        {
+          "text": "以",
+          "phonetic": "ji5",
+          "near": "以",
+          "id": "best-friend-l015-t006"
+        },
+        {
+          "text": "后",
+          "phonetic": "hau6",
+          "near": "口",
+          "id": "best-friend-l015-t007"
+        },
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "best-friend-l015-t008"
+        },
+        {
+          "text": "没",
+          "phonetic": "mut6",
+          "near": "没",
+          "id": "best-friend-l015-t009"
+        },
+        {
+          "text": "法",
+          "phonetic": "faat3",
+          "near": "发",
+          "id": "best-friend-l015-t010"
+        },
+        {
+          "text": "聚",
+          "phonetic": "zeoi6",
+          "near": "追",
+          "id": "best-friend-l015-t011"
+        },
+        {
+          "text": "头",
+          "phonetic": "tau4",
+          "near": "透",
+          "id": "best-friend-l015-t012"
+        }
+      ],
+      "id": "best-friend-l015"
+    },
+    {
+      "tokens": [
+        {
+          "text": "但",
+          "phonetic": "daan6",
+          "near": "但",
+          "id": "best-friend-l016-t001"
+        },
+        {
+          "text": "说",
+          "phonetic": "syut3",
+          "near": "说",
+          "id": "best-friend-l016-t002"
+        },
+        {
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "best-friend-l016-t003"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "best-friend-l016-t004"
+        },
+        {
+          "text": "却",
+          "phonetic": "koek3",
+          "near": "却",
+          "id": "best-friend-l016-t005"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "那",
+          "id": "best-friend-l016-t006"
+        },
+        {
+          "text": "样",
+          "phonetic": "joeng6",
+          "near": "样",
+          "id": "best-friend-l016-t007"
+        },
+        {
+          "text": "厚",
+          "phonetic": "hau5",
+          "near": "口",
+          "id": "best-friend-l016-t008"
+        }
+      ],
+      "id": "best-friend-l016"
+    },
+    {
+      "tokens": [
+        {
+          "text": "问",
+          "phonetic": "man6",
+          "near": "问",
+          "id": "best-friend-l017-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l017-t002"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l017-t003"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l017-t004"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l017-t005"
+        },
+        {
+          "text": "确",
+          "phonetic": "kok3",
+          "near": "确",
+          "id": "best-friend-l017-t006"
+        },
+        {
+          "text": "实",
+          "phonetic": "sat6",
+          "near": "实",
+          "id": "best-friend-l017-t007"
+        },
+        {
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也",
+          "id": "best-friend-l017-t008"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l017-t009"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l017-t010"
+        }
+      ],
+      "id": "best-friend-l017"
+    },
+    {
+      "tokens": [
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "best-friend-l018-t001"
+        },
+        {
+          "text": "直",
+          "phonetic": "zik6",
+          "near": "直",
+          "id": "best-friend-l018-t002"
+        },
+        {
+          "text": "躲",
+          "phonetic": "do2",
+          "near": "多",
+          "id": "best-friend-l018-t003"
+        },
+        {
+          "text": "避",
+          "phonetic": "bei6",
+          "near": "贝",
+          "id": "best-friend-l018-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l018-t005"
+        },
+        {
+          "text": "藉",
+          "phonetic": "zik6",
+          "near": "直",
+          "id": "best-friend-l018-t006"
+        },
+        {
+          "text": "口",
+          "phonetic": "hau2",
+          "near": "口",
+          "id": "best-friend-l018-t007"
+        },
+        {
+          "text": "非",
+          "phonetic": "fei1",
+          "near": "非",
+          "id": "best-friend-l018-t008"
+        },
+        {
+          "text": "什",
+          "phonetic": "sam6",
+          "near": "心",
+          "id": "best-friend-l018-t009"
+        },
+        {
+          "text": "么",
+          "phonetic": "mo1",
+          "near": "么",
+          "id": "best-friend-l018-t010"
+        },
+        {
+          "text": "大",
+          "phonetic": "daai6",
+          "near": "大",
+          "id": "best-friend-l018-t011"
+        },
+        {
+          "text": "仇",
+          "phonetic": "sau4",
+          "near": "手",
+          "id": "best-friend-l018-t012"
+        }
+      ],
+      "id": "best-friend-l018"
+    },
+    {
+      "tokens": [
+        {
+          "text": "为",
+          "phonetic": "wai6",
+          "near": "为",
+          "id": "best-friend-l019-t001"
+        },
+        {
+          "text": "何",
+          "phonetic": "ho4",
+          "near": "可",
+          "id": "best-friend-l019-t002"
+        },
+        {
+          "text": "旧",
+          "phonetic": "gau6",
+          "near": "救",
+          "id": "best-friend-l019-t003"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l019-t004"
+        },
+        {
+          "text": "己",
+          "phonetic": "gei2",
+          "near": "给",
+          "id": "best-friend-l019-t005"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "best-friend-l019-t006"
+        },
+        {
+          "text": "最",
+          "phonetic": "zeoi3",
+          "near": "追",
+          "id": "best-friend-l019-t007"
+        },
+        {
+          "text": "后",
+          "phonetic": "hau6",
+          "near": "口",
+          "id": "best-friend-l019-t008"
+        },
+        {
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "best-friend-l019-t009"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l019-t010"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "best-friend-l019-t011"
+        },
+        {
+          "text": "老",
+          "phonetic": "lou5",
+          "near": "老",
+          "id": "best-friend-l019-t012"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l019-t013"
+        }
+      ],
+      "id": "best-friend-l019"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l020-t001"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l020-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l020-t003"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "best-friend-l020-t004"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l020-t005"
+        },
+        {
+          "text": "敌",
+          "phonetic": "dik6",
+          "near": "的",
+          "id": "best-friend-l020-t006"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l020-t007"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "以",
+          "id": "best-friend-l020-t008"
+        },
+        {
+          "text": "没",
+          "phonetic": "mut6",
+          "near": "没",
+          "id": "best-friend-l020-t009"
+        },
+        {
+          "text": "法",
+          "phonetic": "faat3",
+          "near": "发",
+          "id": "best-friend-l020-t010"
+        },
+        {
+          "text": "望",
+          "phonetic": "mong6",
+          "near": "望",
+          "id": "best-friend-l020-t011"
+        },
+        {
+          "text": "透",
+          "phonetic": "tau3",
+          "near": "透",
+          "id": "best-friend-l020-t012"
+        }
+      ],
+      "id": "best-friend-l020"
+    },
+    {
+      "tokens": [
+        {
+          "text": "被",
+          "phonetic": "bei6",
+          "near": "贝",
+          "id": "best-friend-l021-t001"
+        },
+        {
+          "text": "推",
+          "phonetic": "teoi1",
+          "near": "推",
+          "id": "best-friend-l021-t002"
+        },
+        {
+          "text": "着",
+          "phonetic": "zoek6",
+          "near": "着",
+          "id": "best-friend-l021-t003"
+        },
+        {
+          "text": "走",
+          "phonetic": "zau2",
+          "near": "走",
+          "id": "best-friend-l021-t004"
+        },
+        {
+          "text": "跟",
+          "phonetic": "gan1",
+          "near": "跟",
+          "id": "best-friend-l021-t005"
+        },
+        {
+          "text": "着",
+          "phonetic": "zoek6",
+          "near": "着",
+          "id": "best-friend-l021-t006"
+        },
+        {
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生",
+          "id": "best-friend-l021-t007"
+        },
+        {
+          "text": "活",
+          "phonetic": "wut6",
+          "near": "活",
+          "id": "best-friend-l021-t008"
+        },
+        {
+          "text": "流",
+          "phonetic": "lau4",
+          "near": "流",
+          "id": "best-friend-l021-t009"
+        }
+      ],
+      "id": "best-friend-l021"
+    },
+    {
+      "tokens": [
+        {
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来",
+          "id": "best-friend-l022-t001"
+        },
+        {
+          "text": "年",
+          "phonetic": "nin4",
+          "near": "年",
+          "id": "best-friend-l022-t002"
+        },
+        {
+          "text": "陌",
+          "phonetic": "mak6",
+          "near": "陌",
+          "id": "best-friend-l022-t003"
+        },
+        {
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生",
+          "id": "best-friend-l022-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l022-t005"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "best-friend-l022-t006"
+        },
+        {
+          "text": "昨",
+          "phonetic": "zok3",
+          "near": "昨",
+          "id": "best-friend-l022-t007"
+        },
+        {
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚",
+          "id": "best-friend-l022-t008"
+        },
+        {
+          "text": "最",
+          "phonetic": "zeoi3",
+          "near": "追",
+          "id": "best-friend-l022-t009"
+        },
+        {
+          "text": "亲",
+          "phonetic": "can1",
+          "near": "参",
+          "id": "best-friend-l022-t010"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l022-t011"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l022-t012"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l022-t013"
+        }
+      ],
+      "id": "best-friend-l022"
+    },
+    {
+      "tokens": [
+        {
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生",
+          "id": "best-friend-l023-t001"
+        },
+        {
+          "text": "死",
+          "phonetic": "sei2",
+          "near": "死",
+          "id": "best-friend-l023-t002"
+        },
+        {
+          "text": "之",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l023-t003"
+        },
+        {
+          "text": "交",
+          "phonetic": "gaau1",
+          "near": "交",
+          "id": "best-friend-l023-t004"
+        },
+        {
+          "text": "当",
+          "phonetic": "dong3",
+          "near": "当",
+          "id": "best-friend-l023-t005"
+        },
+        {
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天",
+          "id": "best-friend-l023-t006"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l023-t007"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l023-t008"
+        },
+        {
+          "text": "罕",
+          "phonetic": "hon2",
+          "near": "罕",
+          "id": "best-friend-l023-t009"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l023-t010"
+        }
+      ],
+      "id": "best-friend-l023"
+    },
+    {
+      "tokens": [
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "best-friend-l024-t001"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l024-t002"
+        },
+        {
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "best-friend-l024-t003"
+        },
+        {
+          "text": "节",
+          "phonetic": "zit3",
+          "near": "节",
+          "id": "best-friend-l024-t004"
+        },
+        {
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了",
+          "id": "best-friend-l024-t005"
+        },
+        {
+          "text": "至",
+          "phonetic": "zi3",
+          "near": "滋",
+          "id": "best-friend-l024-t006"
+        },
+        {
+          "text": "觉",
+          "phonetic": "gok3",
+          "near": "觉",
+          "id": "best-friend-l024-t007"
+        },
+        {
+          "text": "未",
+          "phonetic": "mei6",
+          "near": "未",
+          "id": "best-friend-l024-t008"
+        },
+        {
+          "text": "够",
+          "phonetic": "gau3",
+          "near": "救",
+          "id": "best-friend-l024-t009"
+        }
+      ],
+      "id": "best-friend-l024"
+    },
+    {
+      "tokens": [
+        {
+          "text": "多",
+          "phonetic": "do1",
+          "near": "多",
+          "id": "best-friend-l025-t001"
+        },
+        {
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "想",
+          "id": "best-friend-l025-t002"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "best-friend-l025-t003"
+        },
+        {
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天",
+          "id": "best-friend-l025-t004"
+        },
+        {
+          "text": "彼",
+          "phonetic": "bei2",
+          "near": "贝",
+          "id": "best-friend-l025-t005"
+        },
+        {
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "best-friend-l025-t006"
+        },
+        {
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都",
+          "id": "best-friend-l025-t007"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l025-t008"
+        },
+        {
+          "text": "追",
+          "phonetic": "zeoi1",
+          "near": "追",
+          "id": "best-friend-l025-t009"
+        },
+        {
+          "text": "究",
+          "phonetic": "gau3",
+          "near": "救",
+          "id": "best-friend-l025-t010"
+        },
+        {
+          "text": "相",
+          "phonetic": "soeng1",
+          "near": "想",
+          "id": "best-friend-l025-t011"
+        },
+        {
+          "text": "邀",
+          "phonetic": "jiu1",
+          "near": "邀",
+          "id": "best-friend-l025-t012"
+        },
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "best-friend-l025-t013"
+        },
+        {
+          "text": "次",
+          "phonetic": "ci3",
+          "near": "次",
+          "id": "best-friend-l025-t014"
+        },
+        {
+          "text": "喝",
+          "phonetic": "hot3",
+          "near": "喝",
+          "id": "best-friend-l025-t015"
+        },
+        {
+          "text": "酒",
+          "phonetic": "zau2",
+          "near": "走",
+          "id": "best-friend-l025-t016"
+        }
+      ],
+      "id": "best-friend-l025"
+    },
+    {
+      "tokens": [
+        {
+          "text": "待",
+          "phonetic": "doi6",
+          "near": "待",
+          "id": "best-friend-l026-t001"
+        },
+        {
+          "text": "葡",
+          "phonetic": "pou4",
+          "near": "葡",
+          "id": "best-friend-l026-t002"
+        },
+        {
+          "text": "萄",
+          "phonetic": "tou4",
+          "near": "桃",
+          "id": "best-friend-l026-t003"
+        },
+        {
+          "text": "成",
+          "phonetic": "sing4",
+          "near": "成",
+          "id": "best-friend-l026-t004"
+        },
+        {
+          "text": "熟",
+          "phonetic": "suk6",
+          "near": "熟",
+          "id": "best-friend-l026-t005"
+        },
+        {
+          "text": "透",
+          "phonetic": "tau3",
+          "near": "透",
+          "id": "best-friend-l026-t006"
+        }
+      ],
+      "id": "best-friend-l026"
+    },
+    {
+      "tokens": [
+        {
+          "text": "但",
+          "phonetic": "daan6",
+          "near": "但",
+          "id": "best-friend-l027-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "best-friend-l027-t002"
+        },
+        {
+          "text": "命",
+          "phonetic": "ming6",
+          "near": "明",
+          "id": "best-friend-l027-t003"
+        },
+        {
+          "text": "运",
+          "phonetic": "wan6",
+          "near": "运",
+          "id": "best-friend-l027-t004"
+        },
+        {
+          "text": "入",
+          "phonetic": "jap6",
+          "near": "入",
+          "id": "best-friend-l027-t005"
+        },
+        {
+          "text": "面",
+          "phonetic": "min6",
+          "near": "棉",
+          "id": "best-friend-l027-t006"
+        },
+        {
+          "text": "每",
+          "phonetic": "mui5",
+          "near": "每",
+          "id": "best-friend-l027-t007"
+        },
+        {
+          "text": "个",
+          "phonetic": "go3",
+          "near": "个",
+          "id": "best-friend-l027-t008"
+        },
+        {
+          "text": "邂",
+          "phonetic": "haai5",
+          "near": "鞋",
+          "id": "best-friend-l027-t009"
+        },
+        {
+          "text": "逅",
+          "phonetic": "hau6",
+          "near": "口",
+          "id": "best-friend-l027-t010"
+        }
+      ],
+      "id": "best-friend-l027"
+    },
+    {
+      "tokens": [
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "best-friend-l028-t001"
+        },
+        {
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "喜",
+          "id": "best-friend-l028-t002"
+        },
+        {
+          "text": "走",
+          "phonetic": "zau2",
+          "near": "走",
+          "id": "best-friend-l028-t003"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "best-friend-l028-t004"
+        },
+        {
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了",
+          "id": "best-friend-l028-t005"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l028-t006"
+        },
+        {
+          "text": "个",
+          "phonetic": "go3",
+          "near": "个",
+          "id": "best-friend-l028-t007"
+        },
+        {
+          "text": "路",
+          "phonetic": "lou6",
+          "near": "老",
+          "id": "best-friend-l028-t008"
+        },
+        {
+          "text": "口",
+          "phonetic": "hau2",
+          "near": "口",
+          "id": "best-friend-l028-t009"
+        }
+      ],
+      "id": "best-friend-l028"
+    },
+    {
+      "tokens": [
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "best-friend-l029-t001"
+        },
+        {
+          "text": "敌",
+          "phonetic": "dik6",
+          "near": "的",
+          "id": "best-friend-l029-t002"
+        },
+        {
+          "text": "与",
+          "phonetic": "jyu5",
+          "near": "如",
+          "id": "best-friend-l029-t003"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "best-friend-l029-t004"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l029-t005"
+        },
+        {
+          "text": "各",
+          "phonetic": "gok3",
+          "near": "觉",
+          "id": "best-friend-l029-t006"
+        },
+        {
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋",
+          "id": "best-friend-l029-t007"
+        },
+        {
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也",
+          "id": "best-friend-l029-t008"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l029-t009"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l029-t010"
+        },
+        {
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋",
+          "id": "best-friend-l029-t011"
+        },
+        {
+          "text": "由",
+          "phonetic": "jau4",
+          "near": "油",
+          "id": "best-friend-l029-t012"
+        }
+      ],
+      "id": "best-friend-l029"
+    },
+    {
+      "tokens": [
+        {
+          "text": "位",
+          "phonetic": "wai6",
+          "near": "为",
+          "id": "best-friend-l030-t001"
+        },
+        {
+          "text": "置",
+          "phonetic": "zi3",
+          "near": "滋",
+          "id": "best-friend-l030-t002"
+        },
+        {
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "best-friend-l030-t003"
+        },
+        {
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了",
+          "id": "best-friend-l030-t004"
+        },
+        {
+          "text": "各",
+          "phonetic": "gok3",
+          "near": "觉",
+          "id": "best-friend-l030-t005"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l030-t006"
+        },
+        {
+          "text": "队",
+          "phonetic": "deoi6",
+          "near": "对",
+          "id": "best-friend-l030-t007"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l030-t008"
+        }
+      ],
+      "id": "best-friend-l030"
+    },
+    {
+      "tokens": [
+        {
+          "text": "问",
+          "phonetic": "man6",
+          "near": "问",
+          "id": "best-friend-l031-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l031-t002"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l031-t003"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l031-t004"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l031-t005"
+        },
+        {
+          "text": "确",
+          "phonetic": "kok3",
+          "near": "确",
+          "id": "best-friend-l031-t006"
+        },
+        {
+          "text": "实",
+          "phonetic": "sat6",
+          "near": "实",
+          "id": "best-friend-l031-t007"
+        },
+        {
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也",
+          "id": "best-friend-l031-t008"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l031-t009"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l031-t010"
+        }
+      ],
+      "id": "best-friend-l031"
+    },
+    {
+      "tokens": [
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "best-friend-l032-t001"
+        },
+        {
+          "text": "直",
+          "phonetic": "zik6",
+          "near": "直",
+          "id": "best-friend-l032-t002"
+        },
+        {
+          "text": "躲",
+          "phonetic": "do2",
+          "near": "多",
+          "id": "best-friend-l032-t003"
+        },
+        {
+          "text": "避",
+          "phonetic": "bei6",
+          "near": "贝",
+          "id": "best-friend-l032-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l032-t005"
+        },
+        {
+          "text": "藉",
+          "phonetic": "zik6",
+          "near": "直",
+          "id": "best-friend-l032-t006"
+        },
+        {
+          "text": "口",
+          "phonetic": "hau2",
+          "near": "口",
+          "id": "best-friend-l032-t007"
+        },
+        {
+          "text": "非",
+          "phonetic": "fei1",
+          "near": "非",
+          "id": "best-friend-l032-t008"
+        },
+        {
+          "text": "什",
+          "phonetic": "sam6",
+          "near": "心",
+          "id": "best-friend-l032-t009"
+        },
+        {
+          "text": "么",
+          "phonetic": "mo1",
+          "near": "么",
+          "id": "best-friend-l032-t010"
+        },
+        {
+          "text": "大",
+          "phonetic": "daai6",
+          "near": "大",
+          "id": "best-friend-l032-t011"
+        },
+        {
+          "text": "仇",
+          "phonetic": "sau4",
+          "near": "手",
+          "id": "best-friend-l032-t012"
+        }
+      ],
+      "id": "best-friend-l032"
+    },
+    {
+      "tokens": [
+        {
+          "text": "为",
+          "phonetic": "wai6",
+          "near": "为",
+          "id": "best-friend-l033-t001"
+        },
+        {
+          "text": "何",
+          "phonetic": "ho4",
+          "near": "可",
+          "id": "best-friend-l033-t002"
+        },
+        {
+          "text": "旧",
+          "phonetic": "gau6",
+          "near": "救",
+          "id": "best-friend-l033-t003"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l033-t004"
+        },
+        {
+          "text": "己",
+          "phonetic": "gei2",
+          "near": "给",
+          "id": "best-friend-l033-t005"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "best-friend-l033-t006"
+        },
+        {
+          "text": "最",
+          "phonetic": "zeoi3",
+          "near": "追",
+          "id": "best-friend-l033-t007"
+        },
+        {
+          "text": "后",
+          "phonetic": "hau6",
+          "near": "口",
+          "id": "best-friend-l033-t008"
+        },
+        {
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "best-friend-l033-t009"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l033-t010"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "best-friend-l033-t011"
+        },
+        {
+          "text": "老",
+          "phonetic": "lou5",
+          "near": "老",
+          "id": "best-friend-l033-t012"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l033-t013"
+        }
+      ],
+      "id": "best-friend-l033"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l034-t001"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l034-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l034-t003"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "best-friend-l034-t004"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l034-t005"
+        },
+        {
+          "text": "敌",
+          "phonetic": "dik6",
+          "near": "的",
+          "id": "best-friend-l034-t006"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l034-t007"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "以",
+          "id": "best-friend-l034-t008"
+        },
+        {
+          "text": "没",
+          "phonetic": "mut6",
+          "near": "没",
+          "id": "best-friend-l034-t009"
+        },
+        {
+          "text": "法",
+          "phonetic": "faat3",
+          "near": "发",
+          "id": "best-friend-l034-t010"
+        },
+        {
+          "text": "望",
+          "phonetic": "mong6",
+          "near": "望",
+          "id": "best-friend-l034-t011"
+        },
+        {
+          "text": "透",
+          "phonetic": "tau3",
+          "near": "透",
+          "id": "best-friend-l034-t012"
+        }
+      ],
+      "id": "best-friend-l034"
+    },
+    {
+      "tokens": [
+        {
+          "text": "被",
+          "phonetic": "bei6",
+          "near": "贝",
+          "id": "best-friend-l035-t001"
+        },
+        {
+          "text": "推",
+          "phonetic": "teoi1",
+          "near": "推",
+          "id": "best-friend-l035-t002"
+        },
+        {
+          "text": "着",
+          "phonetic": "zoek6",
+          "near": "着",
+          "id": "best-friend-l035-t003"
+        },
+        {
+          "text": "走",
+          "phonetic": "zau2",
+          "near": "走",
+          "id": "best-friend-l035-t004"
+        },
+        {
+          "text": "跟",
+          "phonetic": "gan1",
+          "near": "跟",
+          "id": "best-friend-l035-t005"
+        },
+        {
+          "text": "着",
+          "phonetic": "zoek6",
+          "near": "着",
+          "id": "best-friend-l035-t006"
+        },
+        {
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生",
+          "id": "best-friend-l035-t007"
+        },
+        {
+          "text": "活",
+          "phonetic": "wut6",
+          "near": "活",
+          "id": "best-friend-l035-t008"
+        },
+        {
+          "text": "流",
+          "phonetic": "lau4",
+          "near": "流",
+          "id": "best-friend-l035-t009"
+        }
+      ],
+      "id": "best-friend-l035"
+    },
+    {
+      "tokens": [
+        {
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来",
+          "id": "best-friend-l036-t001"
+        },
+        {
+          "text": "年",
+          "phonetic": "nin4",
+          "near": "年",
+          "id": "best-friend-l036-t002"
+        },
+        {
+          "text": "陌",
+          "phonetic": "mak6",
+          "near": "陌",
+          "id": "best-friend-l036-t003"
+        },
+        {
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生",
+          "id": "best-friend-l036-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l036-t005"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "best-friend-l036-t006"
+        },
+        {
+          "text": "昨",
+          "phonetic": "zok3",
+          "near": "昨",
+          "id": "best-friend-l036-t007"
+        },
+        {
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚",
+          "id": "best-friend-l036-t008"
+        },
+        {
+          "text": "最",
+          "phonetic": "zeoi3",
+          "near": "追",
+          "id": "best-friend-l036-t009"
+        },
+        {
+          "text": "亲",
+          "phonetic": "can1",
+          "near": "参",
+          "id": "best-friend-l036-t010"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l036-t011"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l036-t012"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l036-t013"
+        }
+      ],
+      "id": "best-friend-l036"
+    },
+    {
+      "tokens": [
+        {
+          "text": "早",
+          "phonetic": "zou2",
+          "near": "早",
+          "id": "best-friend-l037-t001"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l037-t002"
+        },
+        {
+          "text": "解",
+          "phonetic": "gaai2",
+          "near": "街",
+          "id": "best-friend-l037-t003"
+        },
+        {
+          "text": "散",
+          "phonetic": "saan3",
+          "near": "山",
+          "id": "best-friend-l037-t004"
+        },
+        {
+          "text": "后",
+          "phonetic": "hau6",
+          "near": "口",
+          "id": "best-friend-l037-t005"
+        },
+        {
+          "text": "各",
+          "phonetic": "gok3",
+          "near": "觉",
+          "id": "best-friend-l037-t006"
+        },
+        {
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋",
+          "id": "best-friend-l037-t007"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l037-t008"
+        },
+        {
+          "text": "际",
+          "phonetic": "zai3",
+          "near": "际",
+          "id": "best-friend-l037-t009"
+        },
+        {
+          "text": "遇",
+          "phonetic": "jyu6",
+          "near": "如",
+          "id": "best-friend-l037-t010"
+        },
+        {
+          "text": "作",
+          "phonetic": "zok3",
+          "near": "昨",
+          "id": "best-friend-l037-t011"
+        },
+        {
+          "text": "导",
+          "phonetic": "dou6",
+          "near": "都",
+          "id": "best-friend-l037-t012"
+        },
+        {
+          "text": "游",
+          "phonetic": "jau4",
+          "near": "油",
+          "id": "best-friend-l037-t013"
+        }
+      ],
+      "id": "best-friend-l037"
+    },
+    {
+      "tokens": [
+        {
+          "text": "奇",
+          "phonetic": "kei4",
+          "near": "剋",
+          "id": "best-friend-l038-t001"
+        },
+        {
+          "text": "就",
+          "phonetic": "zau6",
+          "near": "走",
+          "id": "best-friend-l038-t002"
+        },
+        {
+          "text": "奇",
+          "phonetic": "kei4",
+          "near": "剋",
+          "id": "best-friend-l038-t003"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "best-friend-l038-t004"
+        },
+        {
+          "text": "接",
+          "phonetic": "zip3",
+          "near": "接",
+          "id": "best-friend-l038-t005"
+        },
+        {
+          "text": "受",
+          "phonetic": "sau6",
+          "near": "手",
+          "id": "best-friend-l038-t006"
+        },
+        {
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了",
+          "id": "best-friend-l038-t007"
+        },
+        {
+          "text": "各",
+          "phonetic": "gok3",
+          "near": "觉",
+          "id": "best-friend-l038-t008"
+        },
+        {
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋",
+          "id": "best-friend-l038-t009"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l038-t010"
+        },
+        {
+          "text": "路",
+          "phonetic": "lou6",
+          "near": "老",
+          "id": "best-friend-l038-t011"
+        },
+        {
+          "text": "走",
+          "phonetic": "zau2",
+          "near": "走",
+          "id": "best-friend-l038-t012"
+        }
+      ],
+      "id": "best-friend-l038"
+    },
+    {
+      "tokens": [
+        {
+          "text": "却",
+          "phonetic": "koek3",
+          "near": "却",
+          "id": "best-friend-l039-t001"
+        },
+        {
+          "text": "没",
+          "phonetic": "mut6",
+          "near": "没",
+          "id": "best-friend-l039-t002"
+        },
+        {
+          "text": "人",
+          "phonetic": "jan4",
+          "near": "人",
+          "id": "best-friend-l039-t003"
+        },
+        {
+          "text": "像",
+          "phonetic": "zoeng6",
+          "near": "将",
+          "id": "best-friend-l039-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l039-t005"
+        },
+        {
+          "text": "让",
+          "phonetic": "joeng6",
+          "near": "样",
+          "id": "best-friend-l039-t006"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l039-t007"
+        },
+        {
+          "text": "眼",
+          "phonetic": "ngaan5",
+          "near": "眼",
+          "id": "best-friend-l039-t008"
+        },
+        {
+          "text": "泪",
+          "phonetic": "leoi6",
+          "near": "泪",
+          "id": "best-friend-l039-t009"
+        },
+        {
+          "text": "背",
+          "phonetic": "bui3",
+          "near": "贝",
+          "id": "best-friend-l039-t010"
+        },
+        {
+          "text": "着",
+          "phonetic": "zoek6",
+          "near": "着",
+          "id": "best-friend-l039-t011"
+        },
+        {
+          "text": "流",
+          "phonetic": "lau4",
+          "near": "流",
+          "id": "best-friend-l039-t012"
+        }
+      ],
+      "id": "best-friend-l039"
+    },
+    {
+      "tokens": [
+        {
+          "text": "严",
+          "phonetic": "jim4",
+          "near": "严",
+          "id": "best-friend-l040-t001"
+        },
+        {
+          "text": "重",
+          "phonetic": "zung6",
+          "near": "中",
+          "id": "best-friend-l040-t002"
+        },
+        {
+          "text": "似",
+          "phonetic": "ci5",
+          "near": "次",
+          "id": "best-friend-l040-t003"
+        },
+        {
+          "text": "情",
+          "phonetic": "cing4",
+          "near": "情",
+          "id": "best-friend-l040-t004"
+        },
+        {
+          "text": "侣",
+          "phonetic": "leoi5",
+          "near": "泪",
+          "id": "best-friend-l040-t005"
+        },
+        {
+          "text": "讲",
+          "phonetic": "gong2",
+          "near": "讲",
+          "id": "best-friend-l040-t006"
+        },
+        {
+          "text": "分",
+          "phonetic": "fan1",
+          "near": "分",
+          "id": "best-friend-l040-t007"
+        },
+        {
+          "text": "手",
+          "phonetic": "sau2",
+          "near": "手",
+          "id": "best-friend-l040-t008"
+        }
+      ],
+      "id": "best-friend-l040"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l041-t001"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l041-t002"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l041-t003"
+        },
+        {
+          "text": "确",
+          "phonetic": "kok3",
+          "near": "确",
+          "id": "best-friend-l041-t004"
+        },
+        {
+          "text": "实",
+          "phonetic": "sat6",
+          "near": "实",
+          "id": "best-friend-l041-t005"
+        },
+        {
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也",
+          "id": "best-friend-l041-t006"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l041-t007"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l041-t008"
+        }
+      ],
+      "id": "best-friend-l041"
+    },
+    {
+      "tokens": [
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "best-friend-l042-t001"
+        },
+        {
+          "text": "直",
+          "phonetic": "zik6",
+          "near": "直",
+          "id": "best-friend-l042-t002"
+        },
+        {
+          "text": "躲",
+          "phonetic": "do2",
+          "near": "多",
+          "id": "best-friend-l042-t003"
+        },
+        {
+          "text": "避",
+          "phonetic": "bei6",
+          "near": "贝",
+          "id": "best-friend-l042-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l042-t005"
+        },
+        {
+          "text": "藉",
+          "phonetic": "zik6",
+          "near": "直",
+          "id": "best-friend-l042-t006"
+        },
+        {
+          "text": "口",
+          "phonetic": "hau2",
+          "near": "口",
+          "id": "best-friend-l042-t007"
+        },
+        {
+          "text": "非",
+          "phonetic": "fei1",
+          "near": "非",
+          "id": "best-friend-l042-t008"
+        },
+        {
+          "text": "什",
+          "phonetic": "sam6",
+          "near": "心",
+          "id": "best-friend-l042-t009"
+        },
+        {
+          "text": "么",
+          "phonetic": "mo1",
+          "near": "么",
+          "id": "best-friend-l042-t010"
+        },
+        {
+          "text": "大",
+          "phonetic": "daai6",
+          "near": "大",
+          "id": "best-friend-l042-t011"
+        },
+        {
+          "text": "仇",
+          "phonetic": "sau4",
+          "near": "手",
+          "id": "best-friend-l042-t012"
+        }
+      ],
+      "id": "best-friend-l042"
+    },
+    {
+      "tokens": [
+        {
+          "text": "为",
+          "phonetic": "wai6",
+          "near": "为",
+          "id": "best-friend-l043-t001"
+        },
+        {
+          "text": "何",
+          "phonetic": "ho4",
+          "near": "可",
+          "id": "best-friend-l043-t002"
+        },
+        {
+          "text": "旧",
+          "phonetic": "gau6",
+          "near": "救",
+          "id": "best-friend-l043-t003"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l043-t004"
+        },
+        {
+          "text": "己",
+          "phonetic": "gei2",
+          "near": "给",
+          "id": "best-friend-l043-t005"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "best-friend-l043-t006"
+        },
+        {
+          "text": "最",
+          "phonetic": "zeoi3",
+          "near": "追",
+          "id": "best-friend-l043-t007"
+        },
+        {
+          "text": "后",
+          "phonetic": "hau6",
+          "near": "口",
+          "id": "best-friend-l043-t008"
+        },
+        {
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "best-friend-l043-t009"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l043-t010"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "best-friend-l043-t011"
+        },
+        {
+          "text": "老",
+          "phonetic": "lou5",
+          "near": "老",
+          "id": "best-friend-l043-t012"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l043-t013"
+        }
+      ],
+      "id": "best-friend-l043"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "best-friend-l044-t001"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋",
+          "id": "best-friend-l044-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "best-friend-l044-t003"
+        },
+        {
+          "text": "又",
+          "phonetic": "jau6",
+          "near": "油",
+          "id": "best-friend-l044-t004"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l044-t005"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l044-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l044-t007"
+        },
+        {
+          "text": "挂",
+          "phonetic": "gwaa3",
+          "near": "挂",
+          "id": "best-friend-l044-t008"
+        },
+        {
+          "text": "念",
+          "phonetic": "nim6",
+          "near": "念",
+          "id": "best-friend-l044-t009"
+        },
+        {
+          "text": "这",
+          "phonetic": "ze2",
+          "near": "这",
+          "id": "best-friend-l044-t010"
+        },
+        {
+          "text": "旧",
+          "phonetic": "gau6",
+          "near": "救",
+          "id": "best-friend-l044-t011"
+        },
+        {
+          "text": "友",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l044-t012"
+        }
+      ],
+      "id": "best-friend-l044"
+    },
+    {
+      "tokens": [
+        {
+          "text": "或",
+          "phonetic": "waak6",
+          "near": "或",
+          "id": "best-friend-l045-t001"
+        },
+        {
+          "text": "者",
+          "phonetic": "ze2",
+          "near": "这",
+          "id": "best-friend-l045-t002"
+        },
+        {
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋",
+          "id": "best-friend-l045-t003"
+        },
+        {
+          "text": "己",
+          "phonetic": "gei2",
+          "near": "给",
+          "id": "best-friend-l045-t004"
+        },
+        {
+          "text": "早",
+          "phonetic": "zou2",
+          "near": "早",
+          "id": "best-friend-l045-t005"
+        },
+        {
+          "text": "就",
+          "phonetic": "zau6",
+          "near": "走",
+          "id": "best-friend-l045-t006"
+        },
+        {
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "想",
+          "id": "best-friend-l045-t007"
+        },
+        {
+          "text": "通",
+          "phonetic": "tung1",
+          "near": "通",
+          "id": "best-friend-l045-t008"
+        },
+        {
+          "text": "透",
+          "phonetic": "tau3",
+          "near": "透",
+          "id": "best-friend-l045-t009"
+        }
+      ],
+      "id": "best-friend-l045"
+    },
+    {
+      "tokens": [
+        {
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来",
+          "id": "best-friend-l046-t001"
+        },
+        {
+          "text": "年",
+          "phonetic": "nin4",
+          "near": "年",
+          "id": "best-friend-l046-t002"
+        },
+        {
+          "text": "陌",
+          "phonetic": "mak6",
+          "near": "陌",
+          "id": "best-friend-l046-t003"
+        },
+        {
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生",
+          "id": "best-friend-l046-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l046-t005"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "best-friend-l046-t006"
+        },
+        {
+          "text": "昨",
+          "phonetic": "zok3",
+          "near": "昨",
+          "id": "best-friend-l046-t007"
+        },
+        {
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚",
+          "id": "best-friend-l046-t008"
+        },
+        {
+          "text": "最",
+          "phonetic": "zeoi3",
+          "near": "追",
+          "id": "best-friend-l046-t009"
+        },
+        {
+          "text": "亲",
+          "phonetic": "can1",
+          "near": "参",
+          "id": "best-friend-l046-t010"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "的",
+          "id": "best-friend-l046-t011"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l046-t012"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l046-t013"
+        }
+      ],
+      "id": "best-friend-l046"
+    },
+    {
+      "tokens": [
+        {
+          "text": "总",
+          "phonetic": "zung2",
+          "near": "中",
+          "id": "best-friend-l047-t001"
+        },
+        {
+          "text": "好",
+          "phonetic": "hou2",
+          "near": "好",
+          "id": "best-friend-l047-t002"
+        },
+        {
+          "text": "于",
+          "phonetic": "jyu1",
+          "near": "如",
+          "id": "best-friend-l047-t003"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "那",
+          "id": "best-friend-l047-t004"
+        },
+        {
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚",
+          "id": "best-friend-l047-t005"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "best-friend-l047-t006"
+        },
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l047-t007"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l047-t008"
+        }
+      ],
+      "id": "best-friend-l047"
+    },
+    {
+      "tokens": [
+        {
+          "text": "没",
+          "phonetic": "mou5",
+          "near": "毛",
+          "id": "best-friend-l048-t001"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "best-friend-l048-t002"
+        },
+        {
+          "text": "遇",
+          "phonetic": "jyu6",
+          "near": "如",
+          "id": "best-friend-l048-t003"
+        },
+        {
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "best-friend-l048-t004"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l048-t005"
+        },
+        {
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某",
+          "id": "best-friend-l048-t006"
+        }
+      ],
+      "id": "best-friend-l048"
+    }
+  ],
+  "initial": "Z",
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": "用户提供",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  }
+}

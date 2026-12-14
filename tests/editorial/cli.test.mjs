@@ -39,6 +39,7 @@ function workspace(t, songs = [exampleSong()]) {
   fs.mkdirSync(scripts);
   const entry = path.join(scripts, 'editorial.mjs');
   fs.copyFileSync(new URL('../../scripts/editorial.mjs', import.meta.url), entry);
+  fs.copyFileSync(new URL('../../scripts/catalog-io.mjs', import.meta.url), path.join(scripts, 'catalog-io.mjs'));
   const modules = new URL('../../scripts/editorial/', import.meta.url);
   if (fs.existsSync(modules)) fs.cpSync(modules, path.join(scripts, 'editorial'), {recursive: true});
   const data = path.join(root, 'data');

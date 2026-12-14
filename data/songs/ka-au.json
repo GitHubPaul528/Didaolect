@@ -1,0 +1,1851 @@
+{
+  "id": "ka-au",
+  "title": "家後",
+  "artist": "江蕙",
+  "language": "闽南语",
+  "system": "台罗 Tâi-lô",
+  "version": "录音室版",
+  "album": "江蕙同名專輯",
+  "cover": "/covers/ka-au.jpg",
+  "year": 2001,
+  "source": "江蕙官方网站 / 木兰词 / 台语百科",
+  "url": "https://www.youtube.com/watch?v=KAntP2xs8FE",
+  "note": "歌词按2001年录音室版整理；台罗采用教育部体系的本调数字标注，并参考演唱语境。",
+  "lines": [
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "ka-au-l001-t001"
+        },
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "ka-au-l001-t002"
+        },
+        {
+          "text": "日",
+          "phonetic": "jit8",
+          "near": "吉",
+          "id": "ka-au-l001-t003"
+        },
+        {
+          "text": "咱",
+          "phonetic": "lan2",
+          "near": "兰",
+          "id": "ka-au-l001-t004"
+        },
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "ka-au-l001-t005"
+        },
+        {
+          "text": "老",
+          "phonetic": "lau7",
+          "near": "老",
+          "id": "ka-au-l001-t006"
+        },
+        {
+          "text": "揣",
+          "phonetic": "tshue7",
+          "near": "吹",
+          "id": "ka-au-l001-t007"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "ka-au-l001-t008"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "ka-au-l001-t009"
+        },
+        {
+          "text": "共",
+          "phonetic": "ka7",
+          "near": "嘎",
+          "id": "ka-au-l001-t010"
+        },
+        {
+          "text": "咱",
+          "phonetic": "lan2",
+          "near": "兰",
+          "id": "ka-au-l001-t011"
+        },
+        {
+          "text": "有",
+          "phonetic": "iu2",
+          "near": "优",
+          "id": "ka-au-l001-t012"
+        },
+        {
+          "text": "孝",
+          "phonetic": "hau3",
+          "near": "好",
+          "id": "ka-au-l001-t013"
+        }
+      ],
+      "id": "ka-au-l001"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l002-t001"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "ka-au-l002-t002"
+        },
+        {
+          "text": "陪",
+          "phonetic": "pue5",
+          "near": "陪",
+          "id": "ka-au-l002-t003"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l002-t004"
+        },
+        {
+          "text": "坐",
+          "phonetic": "tse7",
+          "near": "贼",
+          "id": "ka-au-l002-t005"
+        },
+        {
+          "text": "踮",
+          "phonetic": "tiam3",
+          "near": "店",
+          "id": "ka-au-l002-t006"
+        },
+        {
+          "text": "椅",
+          "phonetic": "i2",
+          "near": "伊",
+          "id": "ka-au-l002-t007"
+        },
+        {
+          "text": "寮",
+          "phonetic": "liau5",
+          "near": "聊",
+          "id": "ka-au-l002-t008"
+        },
+        {
+          "text": "聽",
+          "phonetic": "thiann1",
+          "near": "听",
+          "id": "ka-au-l002-t009"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l002-t010"
+        },
+        {
+          "text": "講",
+          "phonetic": "kong2",
+          "near": "讲",
+          "id": "ka-au-l002-t011"
+        },
+        {
+          "text": "少",
+          "phonetic": "siau3",
+          "near": "萧",
+          "id": "ka-au-l002-t012"
+        },
+        {
+          "text": "年",
+          "phonetic": "lian5",
+          "near": "连",
+          "id": "ka-au-l002-t013"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l002-t014"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "ka-au-l002-t015"
+        },
+        {
+          "text": "陣",
+          "phonetic": "tsun7",
+          "near": "尊",
+          "id": "ka-au-l002-t016"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l002-t017"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "ka-au-l002-t018"
+        },
+        {
+          "text": "偌",
+          "phonetic": "lua7",
+          "near": "乱",
+          "id": "ka-au-l002-t019"
+        },
+        {
+          "text": "𠢕",
+          "phonetic": "gau5",
+          "near": "高",
+          "id": "ka-au-l002-t020"
+        }
+      ],
+      "id": "ka-au-l002"
+    },
+    {
+      "tokens": [
+        {
+          "text": "食",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "ka-au-l003-t001"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "ka-au-l003-t002"
+        },
+        {
+          "text": "食",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "ka-au-l003-t003"
+        },
+        {
+          "text": "䆀",
+          "phonetic": "bai2",
+          "near": "拜",
+          "id": "ka-au-l003-t004"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "ka-au-l003-t005"
+        },
+        {
+          "text": "計",
+          "phonetic": "ke3",
+          "near": "哥",
+          "id": "ka-au-l003-t006"
+        },
+        {
+          "text": "較",
+          "phonetic": "kau3",
+          "near": "高",
+          "id": "ka-au-l003-t007"
+        },
+        {
+          "text": "怨",
+          "phonetic": "uan3",
+          "near": "冤",
+          "id": "ka-au-l003-t008"
+        },
+        {
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "天",
+          "id": "ka-au-l003-t009"
+        },
+        {
+          "text": "怨",
+          "phonetic": "uan3",
+          "near": "冤",
+          "id": "ka-au-l003-t010"
+        },
+        {
+          "text": "地",
+          "phonetic": "te7",
+          "near": "得",
+          "id": "ka-au-l003-t011"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "ka-au-l003-t012"
+        },
+        {
+          "text": "袂",
+          "phonetic": "be7",
+          "near": "北",
+          "id": "ka-au-l003-t013"
+        },
+        {
+          "text": "曉",
+          "phonetic": "hiau2",
+          "near": "晓",
+          "id": "ka-au-l003-t014"
+        }
+      ],
+      "id": "ka-au-l003"
+    },
+    {
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l004-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l004-t002"
+        },
+        {
+          "text": "手",
+          "phonetic": "tshiu2",
+          "near": "秋",
+          "id": "ka-au-l004-t003"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l004-t004"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "ka-au-l004-t005"
+        },
+        {
+          "text": "共",
+          "phonetic": "ka7",
+          "near": "嘎",
+          "id": "ka-au-l004-t006"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l004-t007"
+        },
+        {
+          "text": "牽",
+          "phonetic": "khan1",
+          "near": "看",
+          "id": "ka-au-l004-t008"
+        },
+        {
+          "text": "牢",
+          "phonetic": "tiau5",
+          "near": "条",
+          "id": "ka-au-l004-t009"
+        },
+        {
+          "text": "牢",
+          "phonetic": "tiau5",
+          "near": "条",
+          "id": "ka-au-l004-t010"
+        },
+        {
+          "text": "因",
+          "phonetic": "in1",
+          "near": "因",
+          "id": "ka-au-l004-t011"
+        },
+        {
+          "text": "為",
+          "phonetic": "ui7",
+          "near": "为",
+          "id": "ka-au-l004-t012"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l004-t013"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "ka-au-l004-t014"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l004-t015"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l004-t016"
+        },
+        {
+          "text": "家",
+          "phonetic": "ke1",
+          "near": "哥",
+          "id": "ka-au-l004-t017"
+        },
+        {
+          "text": "後",
+          "phonetic": "au7",
+          "near": "奥",
+          "id": "ka-au-l004-t018"
+        }
+      ],
+      "id": "ka-au-l004"
+    },
+    {
+      "tokens": [
+        {
+          "text": "阮",
+          "phonetic": "guan2",
+          "near": "管",
+          "id": "ka-au-l005-t001"
+        },
+        {
+          "text": "將",
+          "phonetic": "tsiong1",
+          "near": "将",
+          "id": "ka-au-l005-t002"
+        },
+        {
+          "text": "青",
+          "phonetic": "tshing1",
+          "near": "清",
+          "id": "ka-au-l005-t003"
+        },
+        {
+          "text": "春",
+          "phonetic": "tshun1",
+          "near": "春",
+          "id": "ka-au-l005-t004"
+        },
+        {
+          "text": "嫁",
+          "phonetic": "ke3",
+          "near": "哥",
+          "id": "ka-au-l005-t005"
+        },
+        {
+          "text": "佇",
+          "phonetic": "ti7",
+          "near": "地",
+          "id": "ka-au-l005-t006"
+        },
+        {
+          "text": "恁",
+          "phonetic": "lin2",
+          "near": "林",
+          "id": "ka-au-l005-t007"
+        },
+        {
+          "text": "兜",
+          "phonetic": "tau1",
+          "near": "兜",
+          "id": "ka-au-l005-t008"
+        },
+        {
+          "text": "阮",
+          "phonetic": "guan2",
+          "near": "管",
+          "id": "ka-au-l005-t009"
+        },
+        {
+          "text": "對",
+          "phonetic": "ui3",
+          "near": "为",
+          "id": "ka-au-l005-t010"
+        },
+        {
+          "text": "少",
+          "phonetic": "siau3",
+          "near": "萧",
+          "id": "ka-au-l005-t011"
+        },
+        {
+          "text": "年",
+          "phonetic": "lian5",
+          "near": "连",
+          "id": "ka-au-l005-t012"
+        },
+        {
+          "text": "綴",
+          "phonetic": "tue3",
+          "near": "对",
+          "id": "ka-au-l005-t013"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l005-t014"
+        },
+        {
+          "text": "綴",
+          "phonetic": "tue3",
+          "near": "对",
+          "id": "ka-au-l005-t015"
+        },
+        {
+          "text": "甲",
+          "phonetic": "kah4",
+          "near": "卡",
+          "id": "ka-au-l005-t016"
+        },
+        {
+          "text": "老",
+          "phonetic": "lau7",
+          "near": "老",
+          "id": "ka-au-l005-t017"
+        }
+      ],
+      "id": "ka-au-l005"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林",
+          "id": "ka-au-l006-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "ka-au-l006-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "se3",
+          "near": "世",
+          "id": "ka-au-l006-t003"
+        },
+        {
+          "text": "事",
+          "phonetic": "su7",
+          "near": "事",
+          "id": "ka-au-l006-t004"
+        },
+        {
+          "text": "已",
+          "phonetic": "i2",
+          "near": "伊",
+          "id": "ka-au-l006-t005"
+        },
+        {
+          "text": "經",
+          "phonetic": "king1",
+          "near": "经",
+          "id": "ka-au-l006-t006"
+        },
+        {
+          "text": "看",
+          "phonetic": "khuann3",
+          "near": "宽",
+          "id": "ka-au-l006-t007"
+        },
+        {
+          "text": "透",
+          "phonetic": "thau3",
+          "near": "透",
+          "id": "ka-au-l006-t008"
+        },
+        {
+          "text": "透",
+          "phonetic": "thau3",
+          "near": "透",
+          "id": "ka-au-l006-t009"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "ka-au-l006-t010"
+        },
+        {
+          "text": "啥",
+          "phonetic": "siann2",
+          "near": "啥",
+          "id": "ka-au-l006-t011"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "ka-au-l006-t012"
+        },
+        {
+          "text": "比",
+          "phonetic": "pi2",
+          "near": "比",
+          "id": "ka-au-l006-t013"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l006-t014"
+        },
+        {
+          "text": "較",
+          "phonetic": "khah4",
+          "near": "卡",
+          "id": "ka-au-l006-t015"
+        },
+        {
+          "text": "重",
+          "phonetic": "tiong7",
+          "near": "中",
+          "id": "ka-au-l006-t016"
+        },
+        {
+          "text": "要",
+          "phonetic": "iau3",
+          "near": "要",
+          "id": "ka-au-l006-t017"
+        }
+      ],
+      "id": "ka-au-l006"
+    },
+    {
+      "tokens": [
+        {
+          "text": "阮",
+          "phonetic": "guan2",
+          "near": "管",
+          "id": "ka-au-l007-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l007-t002"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "ka-au-l007-t003"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "ka-au-l007-t004"
+        },
+        {
+          "text": "獻",
+          "phonetic": "hian3",
+          "near": "先",
+          "id": "ka-au-l007-t005"
+        },
+        {
+          "text": "予",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "ka-au-l007-t006"
+        },
+        {
+          "text": "恁",
+          "phonetic": "lin2",
+          "near": "林",
+          "id": "ka-au-l007-t007"
+        },
+        {
+          "text": "兜",
+          "phonetic": "tau1",
+          "near": "兜",
+          "id": "ka-au-l007-t008"
+        },
+        {
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家",
+          "id": "ka-au-l007-t009"
+        },
+        {
+          "text": "知",
+          "phonetic": "tsai1",
+          "near": "在",
+          "id": "ka-au-l007-t010"
+        },
+        {
+          "text": "幸",
+          "phonetic": "hing7",
+          "near": "幸",
+          "id": "ka-au-l007-t011"
+        },
+        {
+          "text": "福",
+          "phonetic": "hok4",
+          "near": "福",
+          "id": "ka-au-l007-t012"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "ka-au-l007-t013"
+        },
+        {
+          "text": "吵",
+          "phonetic": "tsha2",
+          "near": "差",
+          "id": "ka-au-l007-t014"
+        },
+        {
+          "text": "吵",
+          "phonetic": "tsha2",
+          "near": "差",
+          "id": "ka-au-l007-t015"
+        },
+        {
+          "text": "鬧",
+          "phonetic": "nau7",
+          "near": "闹",
+          "id": "ka-au-l007-t016"
+        },
+        {
+          "text": "鬧",
+          "phonetic": "nau7",
+          "near": "闹",
+          "id": "ka-au-l007-t017"
+        }
+      ],
+      "id": "ka-au-l007"
+    },
+    {
+      "tokens": [
+        {
+          "text": "等",
+          "phonetic": "tan2",
+          "near": "丹",
+          "id": "ka-au-l008-t001"
+        },
+        {
+          "text": "待",
+          "phonetic": "thai7",
+          "near": "太",
+          "id": "ka-au-l008-t002"
+        },
+        {
+          "text": "轉",
+          "phonetic": "tng2",
+          "near": "当",
+          "id": "ka-au-l008-t003"
+        },
+        {
+          "text": "去",
+          "phonetic": "khi3",
+          "near": "气",
+          "id": "ka-au-l008-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l008-t005"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "ka-au-l008-t006"
+        },
+        {
+          "text": "陣",
+          "phonetic": "tsun7",
+          "near": "尊",
+          "id": "ka-au-l008-t007"
+        },
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "ka-au-l008-t008"
+        },
+        {
+          "text": "到",
+          "phonetic": "kau3",
+          "near": "高",
+          "id": "ka-au-l008-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l008-t010"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "ka-au-l008-t011"
+        },
+        {
+          "text": "予",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "ka-au-l008-t012"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l008-t013"
+        },
+        {
+          "text": "先",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "ka-au-l008-t014"
+        },
+        {
+          "text": "走",
+          "phonetic": "tsau2",
+          "near": "走",
+          "id": "ka-au-l008-t015"
+        }
+      ],
+      "id": "ka-au-l008"
+    },
+    {
+      "tokens": [
+        {
+          "text": "因",
+          "phonetic": "in1",
+          "near": "因",
+          "id": "ka-au-l009-t001"
+        },
+        {
+          "text": "為",
+          "phonetic": "ui7",
+          "near": "为",
+          "id": "ka-au-l009-t002"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l009-t003"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "ka-au-l009-t004"
+        },
+        {
+          "text": "毋",
+          "phonetic": "m7",
+          "near": "嗯",
+          "id": "ka-au-l009-t005"
+        },
+        {
+          "text": "甘",
+          "phonetic": "kam1",
+          "near": "甘",
+          "id": "ka-au-l009-t006"
+        },
+        {
+          "text": "放",
+          "phonetic": "pang3",
+          "near": "旁",
+          "id": "ka-au-l009-t007"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l009-t008"
+        },
+        {
+          "text": "為",
+          "phonetic": "ui7",
+          "near": "为",
+          "id": "ka-au-l009-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l009-t010"
+        },
+        {
+          "text": "目",
+          "phonetic": "bak8",
+          "near": "巴",
+          "id": "ka-au-l009-t011"
+        },
+        {
+          "text": "屎",
+          "phonetic": "sai2",
+          "near": "塞",
+          "id": "ka-au-l009-t012"
+        },
+        {
+          "text": "流",
+          "phonetic": "lau5",
+          "near": "老",
+          "id": "ka-au-l009-t013"
+        }
+      ],
+      "id": "ka-au-l009"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "ka-au-l010-t001"
+        },
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "ka-au-l010-t002"
+        },
+        {
+          "text": "日",
+          "phonetic": "jit8",
+          "near": "吉",
+          "id": "ka-au-l010-t003"
+        },
+        {
+          "text": "咱",
+          "phonetic": "lan2",
+          "near": "兰",
+          "id": "ka-au-l010-t004"
+        },
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "ka-au-l010-t005"
+        },
+        {
+          "text": "老",
+          "phonetic": "lau7",
+          "near": "老",
+          "id": "ka-au-l010-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "ka-au-l010-t007"
+        },
+        {
+          "text": "新",
+          "phonetic": "sin1",
+          "near": "新",
+          "id": "ka-au-l010-t008"
+        },
+        {
+          "text": "婦",
+          "phonetic": "pu7",
+          "near": "普",
+          "id": "ka-au-l010-t009"
+        },
+        {
+          "text": "囝",
+          "phonetic": "kiann2",
+          "near": "姜",
+          "id": "ka-au-l010-t010"
+        },
+        {
+          "text": "兒",
+          "phonetic": "ji5",
+          "near": "姨",
+          "id": "ka-au-l010-t011"
+        },
+        {
+          "text": "有",
+          "phonetic": "iu2",
+          "near": "优",
+          "id": "ka-au-l010-t012"
+        },
+        {
+          "text": "孝",
+          "phonetic": "hau3",
+          "near": "好",
+          "id": "ka-au-l010-t013"
+        }
+      ],
+      "id": "ka-au-l010"
+    },
+    {
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l011-t001"
+        },
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "ka-au-l011-t002"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "ka-au-l011-t003"
+        },
+        {
+          "text": "聊",
+          "phonetic": "liau5",
+          "near": "聊",
+          "id": "ka-au-l011-t004"
+        },
+        {
+          "text": "提",
+          "phonetic": "theh8",
+          "near": "踢",
+          "id": "ka-au-l011-t005"
+        },
+        {
+          "text": "咱",
+          "phonetic": "lan2",
+          "near": "兰",
+          "id": "ka-au-l011-t006"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l011-t007"
+        },
+        {
+          "text": "相",
+          "phonetic": "siong3",
+          "near": "雄",
+          "id": "ka-au-l011-t008"
+        },
+        {
+          "text": "片",
+          "phonetic": "phinn3",
+          "near": "聘",
+          "id": "ka-au-l011-t009"
+        },
+        {
+          "text": "看",
+          "phonetic": "khuann3",
+          "near": "宽",
+          "id": "ka-au-l011-t010"
+        },
+        {
+          "text": "較",
+          "phonetic": "khah4",
+          "near": "卡",
+          "id": "ka-au-l011-t011"
+        },
+        {
+          "text": "早",
+          "phonetic": "tsa2",
+          "near": "咋",
+          "id": "ka-au-l011-t012"
+        },
+        {
+          "text": "結",
+          "phonetic": "kiat4",
+          "near": "杰",
+          "id": "ka-au-l011-t013"
+        },
+        {
+          "text": "婚",
+          "phonetic": "hun1",
+          "near": "昏",
+          "id": "ka-au-l011-t014"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l011-t015"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "ka-au-l011-t016"
+        },
+        {
+          "text": "陣",
+          "phonetic": "tsun7",
+          "near": "尊",
+          "id": "ka-au-l011-t017"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l011-t018"
+        },
+        {
+          "text": "偌",
+          "phonetic": "gua7",
+          "near": "瓜",
+          "id": "ka-au-l011-t019"
+        },
+        {
+          "text": "緣",
+          "phonetic": "ian5",
+          "near": "言",
+          "id": "ka-au-l011-t020"
+        },
+        {
+          "text": "投",
+          "phonetic": "tau5",
+          "near": "兜",
+          "id": "ka-au-l011-t021"
+        }
+      ],
+      "id": "ka-au-l011"
+    },
+    {
+      "tokens": [
+        {
+          "text": "穿",
+          "phonetic": "tshing7",
+          "near": "清",
+          "id": "ka-au-l012-t001"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "ka-au-l012-t002"
+        },
+        {
+          "text": "穿",
+          "phonetic": "tshing7",
+          "near": "清",
+          "id": "ka-au-l012-t003"
+        },
+        {
+          "text": "䆀",
+          "phonetic": "bai2",
+          "near": "拜",
+          "id": "ka-au-l012-t004"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "ka-au-l012-t005"
+        },
+        {
+          "text": "計",
+          "phonetic": "ke3",
+          "near": "哥",
+          "id": "ka-au-l012-t006"
+        },
+        {
+          "text": "較",
+          "phonetic": "kau3",
+          "near": "高",
+          "id": "ka-au-l012-t007"
+        },
+        {
+          "text": "怪",
+          "phonetic": "kuai3",
+          "near": "怪",
+          "id": "ka-au-l012-t008"
+        },
+        {
+          "text": "東",
+          "phonetic": "tang1",
+          "near": "东",
+          "id": "ka-au-l012-t009"
+        },
+        {
+          "text": "怪",
+          "phonetic": "kuai3",
+          "near": "怪",
+          "id": "ka-au-l012-t010"
+        },
+        {
+          "text": "西",
+          "phonetic": "sai1",
+          "near": "塞",
+          "id": "ka-au-l012-t011"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "ka-au-l012-t012"
+        },
+        {
+          "text": "袂",
+          "phonetic": "be7",
+          "near": "北",
+          "id": "ka-au-l012-t013"
+        },
+        {
+          "text": "曉",
+          "phonetic": "hiau2",
+          "near": "晓",
+          "id": "ka-au-l012-t014"
+        }
+      ],
+      "id": "ka-au-l012"
+    },
+    {
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l013-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l013-t002"
+        },
+        {
+          "text": "心",
+          "phonetic": "sim1",
+          "near": "心",
+          "id": "ka-au-l013-t003"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l013-t004"
+        },
+        {
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "ka-au-l013-t005"
+        },
+        {
+          "text": "永",
+          "phonetic": "ing2",
+          "near": "英",
+          "id": "ka-au-l013-t006"
+        },
+        {
+          "text": "遠",
+          "phonetic": "uan2",
+          "near": "冤",
+          "id": "ka-au-l013-t007"
+        },
+        {
+          "text": "記",
+          "phonetic": "ki3",
+          "near": "机",
+          "id": "ka-au-l013-t008"
+        },
+        {
+          "text": "牢",
+          "phonetic": "tiau5",
+          "near": "条",
+          "id": "ka-au-l013-t009"
+        },
+        {
+          "text": "牢",
+          "phonetic": "tiau5",
+          "near": "条",
+          "id": "ka-au-l013-t010"
+        },
+        {
+          "text": "因",
+          "phonetic": "in1",
+          "near": "因",
+          "id": "ka-au-l013-t011"
+        },
+        {
+          "text": "為",
+          "phonetic": "ui7",
+          "near": "为",
+          "id": "ka-au-l013-t012"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l013-t013"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "ka-au-l013-t014"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l013-t015"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l013-t016"
+        },
+        {
+          "text": "家",
+          "phonetic": "ke1",
+          "near": "哥",
+          "id": "ka-au-l013-t017"
+        },
+        {
+          "text": "後",
+          "phonetic": "au7",
+          "near": "奥",
+          "id": "ka-au-l013-t018"
+        }
+      ],
+      "id": "ka-au-l013"
+    },
+    {
+      "tokens": [
+        {
+          "text": "阮",
+          "phonetic": "guan2",
+          "near": "管",
+          "id": "ka-au-l014-t001"
+        },
+        {
+          "text": "將",
+          "phonetic": "tsiong1",
+          "near": "将",
+          "id": "ka-au-l014-t002"
+        },
+        {
+          "text": "青",
+          "phonetic": "tshing1",
+          "near": "清",
+          "id": "ka-au-l014-t003"
+        },
+        {
+          "text": "春",
+          "phonetic": "tshun1",
+          "near": "春",
+          "id": "ka-au-l014-t004"
+        },
+        {
+          "text": "嫁",
+          "phonetic": "ke3",
+          "near": "哥",
+          "id": "ka-au-l014-t005"
+        },
+        {
+          "text": "佇",
+          "phonetic": "ti7",
+          "near": "地",
+          "id": "ka-au-l014-t006"
+        },
+        {
+          "text": "恁",
+          "phonetic": "lin2",
+          "near": "林",
+          "id": "ka-au-l014-t007"
+        },
+        {
+          "text": "兜",
+          "phonetic": "tau1",
+          "near": "兜",
+          "id": "ka-au-l014-t008"
+        },
+        {
+          "text": "阮",
+          "phonetic": "guan2",
+          "near": "管",
+          "id": "ka-au-l014-t009"
+        },
+        {
+          "text": "對",
+          "phonetic": "ui3",
+          "near": "为",
+          "id": "ka-au-l014-t010"
+        },
+        {
+          "text": "少",
+          "phonetic": "siau3",
+          "near": "萧",
+          "id": "ka-au-l014-t011"
+        },
+        {
+          "text": "年",
+          "phonetic": "lian5",
+          "near": "连",
+          "id": "ka-au-l014-t012"
+        },
+        {
+          "text": "綴",
+          "phonetic": "tue3",
+          "near": "对",
+          "id": "ka-au-l014-t013"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l014-t014"
+        },
+        {
+          "text": "綴",
+          "phonetic": "tue3",
+          "near": "对",
+          "id": "ka-au-l014-t015"
+        },
+        {
+          "text": "甲",
+          "phonetic": "kah4",
+          "near": "卡",
+          "id": "ka-au-l014-t016"
+        },
+        {
+          "text": "老",
+          "phonetic": "lau7",
+          "near": "老",
+          "id": "ka-au-l014-t017"
+        }
+      ],
+      "id": "ka-au-l014"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林",
+          "id": "ka-au-l015-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "ka-au-l015-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "se3",
+          "near": "世",
+          "id": "ka-au-l015-t003"
+        },
+        {
+          "text": "事",
+          "phonetic": "su7",
+          "near": "事",
+          "id": "ka-au-l015-t004"
+        },
+        {
+          "text": "已",
+          "phonetic": "i2",
+          "near": "伊",
+          "id": "ka-au-l015-t005"
+        },
+        {
+          "text": "經",
+          "phonetic": "king1",
+          "near": "经",
+          "id": "ka-au-l015-t006"
+        },
+        {
+          "text": "看",
+          "phonetic": "khuann3",
+          "near": "宽",
+          "id": "ka-au-l015-t007"
+        },
+        {
+          "text": "透",
+          "phonetic": "thau3",
+          "near": "透",
+          "id": "ka-au-l015-t008"
+        },
+        {
+          "text": "透",
+          "phonetic": "thau3",
+          "near": "透",
+          "id": "ka-au-l015-t009"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "ka-au-l015-t010"
+        },
+        {
+          "text": "啥",
+          "phonetic": "siann2",
+          "near": "啥",
+          "id": "ka-au-l015-t011"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "ka-au-l015-t012"
+        },
+        {
+          "text": "比",
+          "phonetic": "pi2",
+          "near": "比",
+          "id": "ka-au-l015-t013"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l015-t014"
+        },
+        {
+          "text": "較",
+          "phonetic": "khah4",
+          "near": "卡",
+          "id": "ka-au-l015-t015"
+        },
+        {
+          "text": "重",
+          "phonetic": "tiong7",
+          "near": "中",
+          "id": "ka-au-l015-t016"
+        },
+        {
+          "text": "要",
+          "phonetic": "iau3",
+          "near": "要",
+          "id": "ka-au-l015-t017"
+        }
+      ],
+      "id": "ka-au-l015"
+    },
+    {
+      "tokens": [
+        {
+          "text": "阮",
+          "phonetic": "guan2",
+          "near": "管",
+          "id": "ka-au-l016-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l016-t002"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "ka-au-l016-t003"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "ka-au-l016-t004"
+        },
+        {
+          "text": "獻",
+          "phonetic": "hian3",
+          "near": "先",
+          "id": "ka-au-l016-t005"
+        },
+        {
+          "text": "予",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "ka-au-l016-t006"
+        },
+        {
+          "text": "恁",
+          "phonetic": "lin2",
+          "near": "林",
+          "id": "ka-au-l016-t007"
+        },
+        {
+          "text": "兜",
+          "phonetic": "tau1",
+          "near": "兜",
+          "id": "ka-au-l016-t008"
+        },
+        {
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家",
+          "id": "ka-au-l016-t009"
+        },
+        {
+          "text": "知",
+          "phonetic": "tsai1",
+          "near": "在",
+          "id": "ka-au-l016-t010"
+        },
+        {
+          "text": "幸",
+          "phonetic": "hing7",
+          "near": "幸",
+          "id": "ka-au-l016-t011"
+        },
+        {
+          "text": "福",
+          "phonetic": "hok4",
+          "near": "福",
+          "id": "ka-au-l016-t012"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "ka-au-l016-t013"
+        },
+        {
+          "text": "吵",
+          "phonetic": "tsha2",
+          "near": "差",
+          "id": "ka-au-l016-t014"
+        },
+        {
+          "text": "吵",
+          "phonetic": "tsha2",
+          "near": "差",
+          "id": "ka-au-l016-t015"
+        },
+        {
+          "text": "鬧",
+          "phonetic": "nau7",
+          "near": "闹",
+          "id": "ka-au-l016-t016"
+        },
+        {
+          "text": "鬧",
+          "phonetic": "nau7",
+          "near": "闹",
+          "id": "ka-au-l016-t017"
+        }
+      ],
+      "id": "ka-au-l016"
+    },
+    {
+      "tokens": [
+        {
+          "text": "等",
+          "phonetic": "tan2",
+          "near": "丹",
+          "id": "ka-au-l017-t001"
+        },
+        {
+          "text": "待",
+          "phonetic": "thai7",
+          "near": "太",
+          "id": "ka-au-l017-t002"
+        },
+        {
+          "text": "轉",
+          "phonetic": "tng2",
+          "near": "当",
+          "id": "ka-au-l017-t003"
+        },
+        {
+          "text": "去",
+          "phonetic": "khi3",
+          "near": "气",
+          "id": "ka-au-l017-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "ka-au-l017-t005"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "ka-au-l017-t006"
+        },
+        {
+          "text": "陣",
+          "phonetic": "tsun7",
+          "near": "尊",
+          "id": "ka-au-l017-t007"
+        },
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "ka-au-l017-t008"
+        },
+        {
+          "text": "到",
+          "phonetic": "kau3",
+          "near": "高",
+          "id": "ka-au-l017-t009"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l017-t010"
+        },
+        {
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "ka-au-l017-t011"
+        },
+        {
+          "text": "予",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "ka-au-l017-t012"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l017-t013"
+        },
+        {
+          "text": "先",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "ka-au-l017-t014"
+        },
+        {
+          "text": "走",
+          "phonetic": "tsau2",
+          "near": "走",
+          "id": "ka-au-l017-t015"
+        }
+      ],
+      "id": "ka-au-l017"
+    },
+    {
+      "tokens": [
+        {
+          "text": "因",
+          "phonetic": "in1",
+          "near": "因",
+          "id": "ka-au-l018-t001"
+        },
+        {
+          "text": "為",
+          "phonetic": "ui7",
+          "near": "为",
+          "id": "ka-au-l018-t002"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l018-t003"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "ka-au-l018-t004"
+        },
+        {
+          "text": "毋",
+          "phonetic": "m7",
+          "near": "嗯",
+          "id": "ka-au-l018-t005"
+        },
+        {
+          "text": "甘",
+          "phonetic": "kam1",
+          "near": "甘",
+          "id": "ka-au-l018-t006"
+        },
+        {
+          "text": "看",
+          "phonetic": "khuann3",
+          "near": "宽",
+          "id": "ka-au-l018-t007"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "ka-au-l018-t008"
+        },
+        {
+          "text": "為",
+          "phonetic": "ui7",
+          "near": "为",
+          "id": "ka-au-l018-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "ka-au-l018-t010"
+        },
+        {
+          "text": "目",
+          "phonetic": "bak8",
+          "near": "巴",
+          "id": "ka-au-l018-t011"
+        },
+        {
+          "text": "屎",
+          "phonetic": "sai2",
+          "near": "塞",
+          "id": "ka-au-l018-t012"
+        },
+        {
+          "text": "流",
+          "phonetic": "lau5",
+          "near": "老",
+          "id": "ka-au-l018-t013"
+        }
+      ],
+      "id": "ka-au-l018"
+    }
+  ],
+  "initial": "J",
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": null,
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  }
+}

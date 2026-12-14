@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
+import { listSongFiles } from '../catalog-io.mjs';
 
 // A successful exclusive open gives this process ownership of the lock until
 // the new catalog is visible. Never remove a lock created by another writer.
@@ -42,7 +43,7 @@ function writeExclusive(file, contents, mode) {
   }
 }
 
-function replaceCatalog(file, original, songs, batch) {
+function replaceCatalogFile(file, original, songs, batch) {
   const backupDirectory = path.join(path.dirname(file), 'editorial-backups');
   const backup = path.join(backupDirectory, batch + '.json');
   const temporary = file + '.' + batch + '.tmp';
@@ -61,8 +62,47 @@ function replaceCatalog(file, original, songs, batch) {
   }
 }
 
-export function updateCatalog(file, prepare) {
-  const lock = file + '.lock';
+function replaceCatalogDirectory(songsDir, originalsById, songs, diff, batch) {
+  const touchedIds = new Set(diff.map(change => change.songId));
+  const backupBatchDir = path.join(path.dirname(songsDir), 'editorial-backups', batch);
+  const staged = [];
+  try {
+    for (const song of songs) {
+      if (!touchedIds.has(song.id)) continue;
+      const entry = originalsById.get(song.id);
+      if (!entry) throw new Error(`未找到歌曲文件：${song.id}`);
+      const temporary = `${entry.filePath}.${batch}.tmp`;
+      writeExclusive(temporary, JSON.stringify(song, null, 2) + '\n', fs.statSync(entry.filePath).mode & 0o777);
+      staged.push({ ...entry, temporary, song });
+    }
+
+    fs.mkdirSync(backupBatchDir, { recursive: true });
+    for (const item of staged) {
+      const backupFile = path.join(backupBatchDir, `${item.song.id}.json`);
+      writeExclusive(backupFile, item.raw, 0o600);
+    }
+
+    for (const item of staged) {
+      if (!fs.readFileSync(item.filePath).equals(item.raw)) {
+        throw new Error('数据已变化，请重新读取曲库后重试');
+      }
+    }
+
+    for (const item of staged) {
+      fs.renameSync(item.temporary, item.filePath);
+    }
+  } finally {
+    for (const item of staged) {
+      fs.rmSync(item.temporary, { force: true });
+    }
+  }
+}
+
+export function updateCatalog(target, prepare) {
+  const isDirectory = fs.existsSync(target) && fs.statSync(target).isDirectory();
+  const lock = isDirectory
+    ? path.join(path.dirname(target), 'songs.lock')
+    : target + '.lock';
   const lockFd = acquireLock(lock);
   try {
     try {
@@ -70,12 +110,32 @@ export function updateCatalog(file, prepare) {
     } finally {
       fs.closeSync(lockFd);
     }
-    const original = fs.readFileSync(file);
-    const { songs, diff, status } = prepare(JSON.parse(original.toString('utf8')));
+
+    if (!isDirectory) {
+      const original = fs.readFileSync(target);
+      const { songs, diff, status } = prepare(JSON.parse(original.toString('utf8')));
+      if (!diff.length) return { batch: null, changes: 0, status };
+      const batch = randomUUID();
+      appendHistory(songs, diff, batch);
+      replaceCatalogFile(target, original, songs, batch);
+      return { batch, changes: diff.length, status };
+    }
+
+    const files = listSongFiles(target);
+    const originalsById = new Map();
+    const loadedSongs = [];
+    for (const filePath of files) {
+      const raw = fs.readFileSync(filePath);
+      const song = JSON.parse(raw.toString('utf8'));
+      originalsById.set(song.id, { filePath, raw });
+      loadedSongs.push(song);
+    }
+
+    const { songs, diff, status } = prepare(loadedSongs);
     if (!diff.length) return { batch: null, changes: 0, status };
     const batch = randomUUID();
     appendHistory(songs, diff, batch);
-    replaceCatalog(file, original, songs, batch);
+    replaceCatalogDirectory(target, originalsById, songs, diff, batch);
     return { batch, changes: diff.length, status };
   } finally {
     fs.unlinkSync(lock);

@@ -1,10 +1,11 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { loadSongsFromDataDir, resolveCatalogSource } from './catalog-io.mjs';
 import { updateCatalog } from './editorial/store.mjs';
 
 const valueFields = ['text', 'phonetic', 'near'];
 const evidenceFields = ['versionConfirmed', 'textPermission', 'rulesVersion', 'reviewedAt', 'reviewer', 'reviewEvidence'];
-const catalogFile = fileURLToPath(new URL('../data/songs.json', import.meta.url));
+const dataDir = fileURLToPath(new URL('../data', import.meta.url));
 
 function hasText(value) {
   return typeof value === 'string' && value.trim().length > 0;
@@ -111,21 +112,23 @@ function readJson(file) {
 
 function run([command, input, ...options]) {
   if (command === 'preview' && input) {
-    return reviewProposal(readJson(catalogFile), readJson(input)).diff;
+    return reviewProposal(loadSongsFromDataDir(dataDir), readJson(input)).diff;
   }
   if (command === 'apply' && input) {
     const reviewerIndex = options.indexOf('--reviewer');
     const reviewer = options[reviewerIndex + 1];
     if (reviewerIndex < 0 || !hasText(reviewer)) throw new Error('apply 需要 --reviewer 审校人');
     const proposal = readJson(input);
-    return updateCatalog(catalogFile, songs => {
+    const source = resolveCatalogSource(dataDir);
+    return updateCatalog(source.target, songs => {
       const result = reviewProposal(songs, proposal);
       const diff = result.diff.map(change => ({ ...change, reviewer }));
       return { songs: result.songs, diff, status: 'pending-review' };
     });
   }
   if (command === 'publish' && input) {
-    return updateCatalog(catalogFile, songs => publish(songs, input));
+    const source = resolveCatalogSource(dataDir);
+    return updateCatalog(source.target, songs => publish(songs, input));
   }
   throw new Error('用法: preview 修改.json | apply 修改.json --reviewer 姓名 | publish 歌曲ID');
 }

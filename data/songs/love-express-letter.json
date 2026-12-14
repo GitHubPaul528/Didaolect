@@ -1,0 +1,2197 @@
+{
+  "id": "love-express-letter",
+  "title": "爱情限时批",
+  "initial": "A",
+  "artist": "伍佰、万芳",
+  "language": "闽南语",
+  "system": "台罗 Tâi-lô",
+  "version": "原版现场录音",
+  "album": "伍佰的LIVE－枉费青春",
+  "cover": "/covers/love-express-letter.jpg",
+  "year": 1995,
+  "source": "滚石唱片官方 MV / Apple Music（版本资料）/ 用户提供歌词",
+  "url": "https://www.youtube.com/watch?v=JJhlRIN90YY",
+  "note": "歌词由用户提供并保持原分行；（女）（男）（合）已解析为 singer 标签，不属于歌词 token。台罗记录本调，连续语流存在常规变调；歌词字“在”按演唱读作 teh4，“给”按台语口语读作 hoo7。拖音符号“～”由标签行的演唱效果表达，未作为歌词字符存储。",
+  "lines": [
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "要",
+          "phonetic": "beh4",
+          "near": "北",
+          "id": "love-express-letter-l001-t001"
+        },
+        {
+          "text": "按",
+          "phonetic": "an2",
+          "near": "安",
+          "id": "love-express-letter-l001-t002"
+        },
+        {
+          "text": "怎",
+          "phonetic": "tsuann2",
+          "near": "钻",
+          "id": "love-express-letter-l001-t003"
+        },
+        {
+          "text": "对",
+          "phonetic": "tui3",
+          "near": "对",
+          "id": "love-express-letter-l001-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l001-t005"
+        },
+        {
+          "text": "说",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "love-express-letter-l001-t006"
+        },
+        {
+          "text": "出",
+          "phonetic": "tshut4",
+          "near": "出",
+          "id": "love-express-letter-l001-t007"
+        },
+        {
+          "text": "心",
+          "phonetic": "sim1",
+          "near": "心",
+          "id": "love-express-letter-l001-t008"
+        },
+        {
+          "text": "内",
+          "phonetic": "lai7",
+          "near": "来",
+          "id": "love-express-letter-l001-t009"
+        },
+        {
+          "text": "话",
+          "phonetic": "ue7",
+          "near": "月",
+          "id": "love-express-letter-l001-t010"
+        },
+        {
+          "text": "想",
+          "phonetic": "siunn7",
+          "near": "想",
+          "id": "love-express-letter-l001-t011"
+        },
+        {
+          "text": "了",
+          "phonetic": "liau2",
+          "near": "廖",
+          "id": "love-express-letter-l001-t012"
+        },
+        {
+          "text": "归",
+          "phonetic": "kui1",
+          "near": "归",
+          "id": "love-express-letter-l001-t013"
+        },
+        {
+          "text": "暝",
+          "phonetic": "me5",
+          "near": "妹",
+          "id": "love-express-letter-l001-t014"
+        },
+        {
+          "text": "恰",
+          "phonetic": "khah4",
+          "near": "卡",
+          "id": "love-express-letter-l001-t015"
+        },
+        {
+          "text": "想",
+          "phonetic": "siunn7",
+          "near": "想",
+          "id": "love-express-letter-l001-t016"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "love-express-letter-l001-t017"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "love-express-letter-l001-t018"
+        },
+        {
+          "text": "势",
+          "phonetic": "se3",
+          "near": "色",
+          "id": "love-express-letter-l001-t019"
+        }
+      ],
+      "id": "love-express-letter-l001"
+    },
+    {
+      "tokens": [
+        {
+          "text": "看",
+          "phonetic": "khuann3",
+          "near": "宽",
+          "id": "love-express-letter-l002-t001"
+        },
+        {
+          "text": "到",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "love-express-letter-l002-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l002-t003"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l002-t004"
+        },
+        {
+          "text": "就",
+          "phonetic": "tio7",
+          "near": "就",
+          "id": "love-express-letter-l002-t005"
+        },
+        {
+          "text": "完",
+          "phonetic": "uan5",
+          "near": "完",
+          "id": "love-express-letter-l002-t006"
+        },
+        {
+          "text": "全",
+          "phonetic": "tsuan5",
+          "near": "钻",
+          "id": "love-express-letter-l002-t007"
+        },
+        {
+          "text": "未",
+          "phonetic": "bue7",
+          "near": "不",
+          "id": "love-express-letter-l002-t008"
+        },
+        {
+          "text": "说",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "love-express-letter-l002-t009"
+        },
+        {
+          "text": "话",
+          "phonetic": "ue7",
+          "near": "月",
+          "id": "love-express-letter-l002-t010"
+        },
+        {
+          "text": "只",
+          "phonetic": "tsi2",
+          "near": "子",
+          "id": "love-express-letter-l002-t011"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "love-express-letter-l002-t012"
+        },
+        {
+          "text": "头",
+          "phonetic": "thau5",
+          "near": "偷",
+          "id": "love-express-letter-l002-t013"
+        },
+        {
+          "text": "犁",
+          "phonetic": "le5",
+          "near": "勒",
+          "id": "love-express-letter-l002-t014"
+        },
+        {
+          "text": "犁",
+          "phonetic": "le5",
+          "near": "勒",
+          "id": "love-express-letter-l002-t015"
+        }
+      ],
+      "id": "love-express-letter-l002"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "要",
+          "phonetic": "beh4",
+          "near": "北",
+          "id": "love-express-letter-l003-t001"
+        },
+        {
+          "text": "按",
+          "phonetic": "an2",
+          "near": "安",
+          "id": "love-express-letter-l003-t002"
+        },
+        {
+          "text": "怎",
+          "phonetic": "tsuann2",
+          "near": "钻",
+          "id": "love-express-letter-l003-t003"
+        },
+        {
+          "text": "对",
+          "phonetic": "tui3",
+          "near": "对",
+          "id": "love-express-letter-l003-t004"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l003-t005"
+        },
+        {
+          "text": "说",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "love-express-letter-l003-t006"
+        },
+        {
+          "text": "出",
+          "phonetic": "tshut4",
+          "near": "出",
+          "id": "love-express-letter-l003-t007"
+        },
+        {
+          "text": "心",
+          "phonetic": "sim1",
+          "near": "心",
+          "id": "love-express-letter-l003-t008"
+        },
+        {
+          "text": "内",
+          "phonetic": "lai7",
+          "near": "来",
+          "id": "love-express-letter-l003-t009"
+        },
+        {
+          "text": "话",
+          "phonetic": "ue7",
+          "near": "月",
+          "id": "love-express-letter-l003-t010"
+        },
+        {
+          "text": "说",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "love-express-letter-l003-t011"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l003-t012"
+        },
+        {
+          "text": "每",
+          "phonetic": "mui2",
+          "near": "梅",
+          "id": "love-express-letter-l003-t013"
+        },
+        {
+          "text": "日",
+          "phonetic": "jit8",
+          "near": "吉",
+          "id": "love-express-letter-l003-t014"
+        },
+        {
+          "text": "恰",
+          "phonetic": "khah4",
+          "near": "卡",
+          "id": "love-express-letter-l003-t015"
+        },
+        {
+          "text": "想",
+          "phonetic": "siunn7",
+          "near": "想",
+          "id": "love-express-letter-l003-t016"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "love-express-letter-l003-t017"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l003-t018"
+        },
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "love-express-letter-l003-t019"
+        },
+        {
+          "text": "个",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l003-t020"
+        }
+      ],
+      "id": "love-express-letter-l003"
+    },
+    {
+      "tokens": [
+        {
+          "text": "心",
+          "phonetic": "sim1",
+          "near": "心",
+          "id": "love-express-letter-l004-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l004-t002"
+        },
+        {
+          "text": "亲",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "love-express-letter-l004-t003"
+        },
+        {
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔",
+          "id": "love-express-letter-l004-t004"
+        },
+        {
+          "text": "春",
+          "phonetic": "tshun1",
+          "near": "春",
+          "id": "love-express-letter-l004-t005"
+        },
+        {
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "天",
+          "id": "love-express-letter-l004-t006"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l004-t007"
+        },
+        {
+          "text": "风",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "love-express-letter-l004-t008"
+        },
+        {
+          "text": "在",
+          "phonetic": "teh4",
+          "near": "得",
+          "id": "love-express-letter-l004-t009"
+        },
+        {
+          "text": "吹",
+          "phonetic": "tshue1",
+          "near": "吹",
+          "id": "love-express-letter-l004-t010"
+        },
+        {
+          "text": "只",
+          "phonetic": "tsi2",
+          "near": "子",
+          "id": "love-express-letter-l004-t011"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "love-express-letter-l004-t012"
+        },
+        {
+          "text": "写",
+          "phonetic": "sia2",
+          "near": "下",
+          "id": "love-express-letter-l004-t013"
+        },
+        {
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "love-express-letter-l004-t014"
+        },
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "love-express-letter-l004-t015"
+        },
+        {
+          "text": "张",
+          "phonetic": "tiunn1",
+          "near": "张",
+          "id": "love-express-letter-l004-t016"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l004-t017"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l004-t018"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l004-t019"
+        },
+        {
+          "text": "限",
+          "phonetic": "han7",
+          "near": "憨",
+          "id": "love-express-letter-l004-t020"
+        },
+        {
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "love-express-letter-l004-t021"
+        },
+        {
+          "text": "批",
+          "phonetic": "phue1",
+          "near": "配",
+          "id": "love-express-letter-l004-t022"
+        }
+      ],
+      "id": "love-express-letter-l004"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l005-t001"
+        }
+      ],
+      "id": "love-express-letter-l005"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l006-t001"
+        }
+      ],
+      "id": "love-express-letter-l006"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l007-t001"
+        }
+      ],
+      "id": "love-express-letter-l007"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "批",
+          "phonetic": "phue1",
+          "near": "配",
+          "id": "love-express-letter-l008-t001"
+        },
+        {
+          "text": "纸",
+          "phonetic": "tsua2",
+          "near": "抓",
+          "id": "love-express-letter-l008-t002"
+        },
+        {
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家",
+          "id": "love-express-letter-l008-t003"
+        },
+        {
+          "text": "会",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "love-express-letter-l008-t004"
+        },
+        {
+          "text": "完",
+          "phonetic": "uan5",
+          "near": "完",
+          "id": "love-express-letter-l008-t005"
+        },
+        {
+          "text": "全",
+          "phonetic": "tsuan5",
+          "near": "钻",
+          "id": "love-express-letter-l008-t006"
+        },
+        {
+          "text": "来",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "love-express-letter-l008-t007"
+        },
+        {
+          "text": "表",
+          "phonetic": "piau2",
+          "near": "表",
+          "id": "love-express-letter-l008-t008"
+        },
+        {
+          "text": "达",
+          "phonetic": "tat8",
+          "near": "达",
+          "id": "love-express-letter-l008-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l008-t010"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l008-t011"
+        },
+        {
+          "text": "意",
+          "phonetic": "i3",
+          "near": "意",
+          "id": "love-express-letter-l008-t012"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l008-t013"
+        }
+      ],
+      "id": "love-express-letter-l008"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l009-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l009-t002"
+        },
+        {
+          "text": "温",
+          "phonetic": "un1",
+          "near": "温",
+          "id": "love-express-letter-l009-t003"
+        },
+        {
+          "text": "柔",
+          "phonetic": "jiu5",
+          "near": "油",
+          "id": "love-express-letter-l009-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l009-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l009-t006"
+        },
+        {
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可",
+          "id": "love-express-letter-l009-t007"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l009-t008"
+        }
+      ],
+      "id": "love-express-letter-l009"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l010-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l010-t002"
+        },
+        {
+          "text": "美",
+          "phonetic": "bi2",
+          "near": "比",
+          "id": "love-express-letter-l010-t003"
+        },
+        {
+          "text": "丽",
+          "phonetic": "le7",
+          "near": "勒",
+          "id": "love-express-letter-l010-t004"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l010-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l010-t006"
+        },
+        {
+          "text": "风",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "love-express-letter-l010-t007"
+        },
+        {
+          "text": "采",
+          "phonetic": "tshai2",
+          "near": "菜",
+          "id": "love-express-letter-l010-t008"
+        }
+      ],
+      "id": "love-express-letter-l010"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "给",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "love-express-letter-l011-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l011-t002"
+        },
+        {
+          "text": "坠",
+          "phonetic": "tui7",
+          "near": "对",
+          "id": "love-express-letter-l011-t003"
+        },
+        {
+          "text": "落",
+          "phonetic": "loh8",
+          "near": "罗",
+          "id": "love-express-letter-l011-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l011-t005"
+        },
+        {
+          "text": "无",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "love-express-letter-l011-t006"
+        },
+        {
+          "text": "边",
+          "phonetic": "pian1",
+          "near": "边",
+          "id": "love-express-letter-l011-t007"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l011-t008"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l011-t009"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "love-express-letter-l011-t010"
+        }
+      ],
+      "id": "love-express-letter-l011"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "要",
+          "phonetic": "beh4",
+          "near": "北",
+          "id": "love-express-letter-l012-t001"
+        },
+        {
+          "text": "按",
+          "phonetic": "an2",
+          "near": "安",
+          "id": "love-express-letter-l012-t002"
+        },
+        {
+          "text": "怎",
+          "phonetic": "tsuann2",
+          "near": "钻",
+          "id": "love-express-letter-l012-t003"
+        },
+        {
+          "text": "对",
+          "phonetic": "tui3",
+          "near": "对",
+          "id": "love-express-letter-l012-t004"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l012-t005"
+        },
+        {
+          "text": "说",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "love-express-letter-l012-t006"
+        },
+        {
+          "text": "出",
+          "phonetic": "tshut4",
+          "near": "出",
+          "id": "love-express-letter-l012-t007"
+        },
+        {
+          "text": "心",
+          "phonetic": "sim1",
+          "near": "心",
+          "id": "love-express-letter-l012-t008"
+        },
+        {
+          "text": "内",
+          "phonetic": "lai7",
+          "near": "来",
+          "id": "love-express-letter-l012-t009"
+        },
+        {
+          "text": "话",
+          "phonetic": "ue7",
+          "near": "月",
+          "id": "love-express-letter-l012-t010"
+        },
+        {
+          "text": "说",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "love-express-letter-l012-t011"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l012-t012"
+        },
+        {
+          "text": "每",
+          "phonetic": "mui2",
+          "near": "梅",
+          "id": "love-express-letter-l012-t013"
+        },
+        {
+          "text": "日",
+          "phonetic": "jit8",
+          "near": "吉",
+          "id": "love-express-letter-l012-t014"
+        },
+        {
+          "text": "恰",
+          "phonetic": "khah4",
+          "near": "卡",
+          "id": "love-express-letter-l012-t015"
+        },
+        {
+          "text": "想",
+          "phonetic": "siunn7",
+          "near": "想",
+          "id": "love-express-letter-l012-t016"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "love-express-letter-l012-t017"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l012-t018"
+        },
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "love-express-letter-l012-t019"
+        },
+        {
+          "text": "个",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l012-t020"
+        }
+      ],
+      "id": "love-express-letter-l012"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "心",
+          "phonetic": "sim1",
+          "near": "心",
+          "id": "love-express-letter-l013-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l013-t002"
+        },
+        {
+          "text": "亲",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "love-express-letter-l013-t003"
+        },
+        {
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔",
+          "id": "love-express-letter-l013-t004"
+        },
+        {
+          "text": "春",
+          "phonetic": "tshun1",
+          "near": "春",
+          "id": "love-express-letter-l013-t005"
+        },
+        {
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "天",
+          "id": "love-express-letter-l013-t006"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l013-t007"
+        },
+        {
+          "text": "风",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "love-express-letter-l013-t008"
+        },
+        {
+          "text": "在",
+          "phonetic": "teh4",
+          "near": "得",
+          "id": "love-express-letter-l013-t009"
+        },
+        {
+          "text": "吹",
+          "phonetic": "tshue1",
+          "near": "吹",
+          "id": "love-express-letter-l013-t010"
+        }
+      ],
+      "id": "love-express-letter-l013"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "只",
+          "phonetic": "tsi2",
+          "near": "子",
+          "id": "love-express-letter-l014-t001"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "love-express-letter-l014-t002"
+        },
+        {
+          "text": "写",
+          "phonetic": "sia2",
+          "near": "下",
+          "id": "love-express-letter-l014-t003"
+        },
+        {
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "love-express-letter-l014-t004"
+        },
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "love-express-letter-l014-t005"
+        },
+        {
+          "text": "张",
+          "phonetic": "tiunn1",
+          "near": "张",
+          "id": "love-express-letter-l014-t006"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l014-t007"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l014-t008"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l014-t009"
+        },
+        {
+          "text": "限",
+          "phonetic": "han7",
+          "near": "憨",
+          "id": "love-express-letter-l014-t010"
+        },
+        {
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "love-express-letter-l014-t011"
+        },
+        {
+          "text": "批",
+          "phonetic": "phue1",
+          "near": "配",
+          "id": "love-express-letter-l014-t012"
+        }
+      ],
+      "id": "love-express-letter-l014"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l015-t001"
+        }
+      ],
+      "id": "love-express-letter-l015"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "批",
+          "phonetic": "phue1",
+          "near": "配",
+          "id": "love-express-letter-l016-t001"
+        },
+        {
+          "text": "纸",
+          "phonetic": "tsua2",
+          "near": "抓",
+          "id": "love-express-letter-l016-t002"
+        },
+        {
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家",
+          "id": "love-express-letter-l016-t003"
+        },
+        {
+          "text": "会",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "love-express-letter-l016-t004"
+        },
+        {
+          "text": "完",
+          "phonetic": "uan5",
+          "near": "完",
+          "id": "love-express-letter-l016-t005"
+        },
+        {
+          "text": "全",
+          "phonetic": "tsuan5",
+          "near": "钻",
+          "id": "love-express-letter-l016-t006"
+        },
+        {
+          "text": "来",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "love-express-letter-l016-t007"
+        },
+        {
+          "text": "表",
+          "phonetic": "piau2",
+          "near": "表",
+          "id": "love-express-letter-l016-t008"
+        },
+        {
+          "text": "达",
+          "phonetic": "tat8",
+          "near": "达",
+          "id": "love-express-letter-l016-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l016-t010"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l016-t011"
+        },
+        {
+          "text": "意",
+          "phonetic": "i3",
+          "near": "意",
+          "id": "love-express-letter-l016-t012"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l016-t013"
+        }
+      ],
+      "id": "love-express-letter-l016"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l017-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l017-t002"
+        },
+        {
+          "text": "温",
+          "phonetic": "un1",
+          "near": "温",
+          "id": "love-express-letter-l017-t003"
+        },
+        {
+          "text": "柔",
+          "phonetic": "jiu5",
+          "near": "油",
+          "id": "love-express-letter-l017-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l017-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l017-t006"
+        },
+        {
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可",
+          "id": "love-express-letter-l017-t007"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l017-t008"
+        }
+      ],
+      "id": "love-express-letter-l017"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l018-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l018-t002"
+        },
+        {
+          "text": "美",
+          "phonetic": "bi2",
+          "near": "比",
+          "id": "love-express-letter-l018-t003"
+        },
+        {
+          "text": "丽",
+          "phonetic": "le7",
+          "near": "勒",
+          "id": "love-express-letter-l018-t004"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l018-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l018-t006"
+        },
+        {
+          "text": "风",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "love-express-letter-l018-t007"
+        },
+        {
+          "text": "采",
+          "phonetic": "tshai2",
+          "near": "菜",
+          "id": "love-express-letter-l018-t008"
+        }
+      ],
+      "id": "love-express-letter-l018"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "给",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "love-express-letter-l019-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l019-t002"
+        },
+        {
+          "text": "坠",
+          "phonetic": "tui7",
+          "near": "对",
+          "id": "love-express-letter-l019-t003"
+        },
+        {
+          "text": "落",
+          "phonetic": "loh8",
+          "near": "罗",
+          "id": "love-express-letter-l019-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l019-t005"
+        },
+        {
+          "text": "无",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "love-express-letter-l019-t006"
+        },
+        {
+          "text": "边",
+          "phonetic": "pian1",
+          "near": "边",
+          "id": "love-express-letter-l019-t007"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l019-t008"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l019-t009"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "love-express-letter-l019-t010"
+        }
+      ],
+      "id": "love-express-letter-l019"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l020-t001"
+        }
+      ],
+      "id": "love-express-letter-l020"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l021-t001"
+        }
+      ],
+      "id": "love-express-letter-l021"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l022-t001"
+        }
+      ],
+      "id": "love-express-letter-l022"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "批",
+          "phonetic": "phue1",
+          "near": "配",
+          "id": "love-express-letter-l023-t001"
+        },
+        {
+          "text": "纸",
+          "phonetic": "tsua2",
+          "near": "抓",
+          "id": "love-express-letter-l023-t002"
+        },
+        {
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家",
+          "id": "love-express-letter-l023-t003"
+        },
+        {
+          "text": "会",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "love-express-letter-l023-t004"
+        },
+        {
+          "text": "完",
+          "phonetic": "uan5",
+          "near": "完",
+          "id": "love-express-letter-l023-t005"
+        },
+        {
+          "text": "全",
+          "phonetic": "tsuan5",
+          "near": "钻",
+          "id": "love-express-letter-l023-t006"
+        },
+        {
+          "text": "来",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "love-express-letter-l023-t007"
+        },
+        {
+          "text": "表",
+          "phonetic": "piau2",
+          "near": "表",
+          "id": "love-express-letter-l023-t008"
+        },
+        {
+          "text": "达",
+          "phonetic": "tat8",
+          "near": "达",
+          "id": "love-express-letter-l023-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l023-t010"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l023-t011"
+        },
+        {
+          "text": "意",
+          "phonetic": "i3",
+          "near": "意",
+          "id": "love-express-letter-l023-t012"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l023-t013"
+        }
+      ],
+      "id": "love-express-letter-l023"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l024-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l024-t002"
+        },
+        {
+          "text": "温",
+          "phonetic": "un1",
+          "near": "温",
+          "id": "love-express-letter-l024-t003"
+        },
+        {
+          "text": "柔",
+          "phonetic": "jiu5",
+          "near": "油",
+          "id": "love-express-letter-l024-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l024-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l024-t006"
+        },
+        {
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可",
+          "id": "love-express-letter-l024-t007"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l024-t008"
+        }
+      ],
+      "id": "love-express-letter-l024"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l025-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l025-t002"
+        },
+        {
+          "text": "美",
+          "phonetic": "bi2",
+          "near": "比",
+          "id": "love-express-letter-l025-t003"
+        },
+        {
+          "text": "丽",
+          "phonetic": "le7",
+          "near": "勒",
+          "id": "love-express-letter-l025-t004"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l025-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l025-t006"
+        },
+        {
+          "text": "风",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "love-express-letter-l025-t007"
+        },
+        {
+          "text": "采",
+          "phonetic": "tshai2",
+          "near": "菜",
+          "id": "love-express-letter-l025-t008"
+        }
+      ],
+      "id": "love-express-letter-l025"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "给",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "love-express-letter-l026-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l026-t002"
+        },
+        {
+          "text": "坠",
+          "phonetic": "tui7",
+          "near": "对",
+          "id": "love-express-letter-l026-t003"
+        },
+        {
+          "text": "落",
+          "phonetic": "loh8",
+          "near": "罗",
+          "id": "love-express-letter-l026-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l026-t005"
+        },
+        {
+          "text": "无",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "love-express-letter-l026-t006"
+        },
+        {
+          "text": "边",
+          "phonetic": "pian1",
+          "near": "边",
+          "id": "love-express-letter-l026-t007"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l026-t008"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l026-t009"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "love-express-letter-l026-t010"
+        }
+      ],
+      "id": "love-express-letter-l026"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l027-t001"
+        }
+      ],
+      "id": "love-express-letter-l027"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "批",
+          "phonetic": "phue1",
+          "near": "配",
+          "id": "love-express-letter-l028-t001"
+        },
+        {
+          "text": "纸",
+          "phonetic": "tsua2",
+          "near": "抓",
+          "id": "love-express-letter-l028-t002"
+        },
+        {
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家",
+          "id": "love-express-letter-l028-t003"
+        },
+        {
+          "text": "会",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "love-express-letter-l028-t004"
+        },
+        {
+          "text": "完",
+          "phonetic": "uan5",
+          "near": "完",
+          "id": "love-express-letter-l028-t005"
+        },
+        {
+          "text": "全",
+          "phonetic": "tsuan5",
+          "near": "钻",
+          "id": "love-express-letter-l028-t006"
+        },
+        {
+          "text": "来",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "love-express-letter-l028-t007"
+        },
+        {
+          "text": "表",
+          "phonetic": "piau2",
+          "near": "表",
+          "id": "love-express-letter-l028-t008"
+        },
+        {
+          "text": "达",
+          "phonetic": "tat8",
+          "near": "达",
+          "id": "love-express-letter-l028-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l028-t010"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l028-t011"
+        },
+        {
+          "text": "意",
+          "phonetic": "i3",
+          "near": "意",
+          "id": "love-express-letter-l028-t012"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l028-t013"
+        }
+      ],
+      "id": "love-express-letter-l028"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l029-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l029-t002"
+        },
+        {
+          "text": "温",
+          "phonetic": "un1",
+          "near": "温",
+          "id": "love-express-letter-l029-t003"
+        },
+        {
+          "text": "柔",
+          "phonetic": "jiu5",
+          "near": "油",
+          "id": "love-express-letter-l029-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l029-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l029-t006"
+        },
+        {
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可",
+          "id": "love-express-letter-l029-t007"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l029-t008"
+        }
+      ],
+      "id": "love-express-letter-l029"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l030-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l030-t002"
+        },
+        {
+          "text": "美",
+          "phonetic": "bi2",
+          "near": "比",
+          "id": "love-express-letter-l030-t003"
+        },
+        {
+          "text": "丽",
+          "phonetic": "le7",
+          "near": "勒",
+          "id": "love-express-letter-l030-t004"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l030-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l030-t006"
+        },
+        {
+          "text": "风",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "love-express-letter-l030-t007"
+        },
+        {
+          "text": "采",
+          "phonetic": "tshai2",
+          "near": "菜",
+          "id": "love-express-letter-l030-t008"
+        }
+      ],
+      "id": "love-express-letter-l030"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "给",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "love-express-letter-l031-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l031-t002"
+        },
+        {
+          "text": "坠",
+          "phonetic": "tui7",
+          "near": "对",
+          "id": "love-express-letter-l031-t003"
+        },
+        {
+          "text": "落",
+          "phonetic": "loh8",
+          "near": "罗",
+          "id": "love-express-letter-l031-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l031-t005"
+        },
+        {
+          "text": "无",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "love-express-letter-l031-t006"
+        },
+        {
+          "text": "边",
+          "phonetic": "pian1",
+          "near": "边",
+          "id": "love-express-letter-l031-t007"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l031-t008"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l031-t009"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "love-express-letter-l031-t010"
+        }
+      ],
+      "id": "love-express-letter-l031"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l032-t001"
+        }
+      ],
+      "id": "love-express-letter-l032"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l033-t001"
+        }
+      ],
+      "id": "love-express-letter-l033"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "啊",
+          "phonetic": "a1",
+          "near": "啊",
+          "id": "love-express-letter-l034-t001"
+        }
+      ],
+      "id": "love-express-letter-l034"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "批",
+          "phonetic": "phue1",
+          "near": "配",
+          "id": "love-express-letter-l035-t001"
+        },
+        {
+          "text": "纸",
+          "phonetic": "tsua2",
+          "near": "抓",
+          "id": "love-express-letter-l035-t002"
+        },
+        {
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家",
+          "id": "love-express-letter-l035-t003"
+        },
+        {
+          "text": "会",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "love-express-letter-l035-t004"
+        },
+        {
+          "text": "完",
+          "phonetic": "uan5",
+          "near": "完",
+          "id": "love-express-letter-l035-t005"
+        },
+        {
+          "text": "全",
+          "phonetic": "tsuan5",
+          "near": "钻",
+          "id": "love-express-letter-l035-t006"
+        },
+        {
+          "text": "来",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "love-express-letter-l035-t007"
+        },
+        {
+          "text": "表",
+          "phonetic": "piau2",
+          "near": "表",
+          "id": "love-express-letter-l035-t008"
+        },
+        {
+          "text": "达",
+          "phonetic": "tat8",
+          "near": "达",
+          "id": "love-express-letter-l035-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l035-t010"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l035-t011"
+        },
+        {
+          "text": "意",
+          "phonetic": "i3",
+          "near": "意",
+          "id": "love-express-letter-l035-t012"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l035-t013"
+        }
+      ],
+      "id": "love-express-letter-l035"
+    },
+    {
+      "singer": "女",
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l036-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l036-t002"
+        },
+        {
+          "text": "温",
+          "phonetic": "un1",
+          "near": "温",
+          "id": "love-express-letter-l036-t003"
+        },
+        {
+          "text": "柔",
+          "phonetic": "jiu5",
+          "near": "油",
+          "id": "love-express-letter-l036-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l036-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l036-t006"
+        },
+        {
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可",
+          "id": "love-express-letter-l036-t007"
+        },
+        {
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "love-express-letter-l036-t008"
+        }
+      ],
+      "id": "love-express-letter-l036"
+    },
+    {
+      "singer": "男",
+      "tokens": [
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l037-t001"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l037-t002"
+        },
+        {
+          "text": "美",
+          "phonetic": "bi2",
+          "near": "比",
+          "id": "love-express-letter-l037-t003"
+        },
+        {
+          "text": "丽",
+          "phonetic": "le7",
+          "near": "勒",
+          "id": "love-express-letter-l037-t004"
+        },
+        {
+          "text": "妳",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l037-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l037-t006"
+        },
+        {
+          "text": "风",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "love-express-letter-l037-t007"
+        },
+        {
+          "text": "采",
+          "phonetic": "tshai2",
+          "near": "菜",
+          "id": "love-express-letter-l037-t008"
+        }
+      ],
+      "id": "love-express-letter-l037"
+    },
+    {
+      "singer": "合",
+      "tokens": [
+        {
+          "text": "给",
+          "phonetic": "hoo7",
+          "near": "呼",
+          "id": "love-express-letter-l038-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "love-express-letter-l038-t002"
+        },
+        {
+          "text": "坠",
+          "phonetic": "tui7",
+          "near": "对",
+          "id": "love-express-letter-l038-t003"
+        },
+        {
+          "text": "落",
+          "phonetic": "loh8",
+          "near": "罗",
+          "id": "love-express-letter-l038-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "love-express-letter-l038-t005"
+        },
+        {
+          "text": "无",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "love-express-letter-l038-t006"
+        },
+        {
+          "text": "边",
+          "phonetic": "pian1",
+          "near": "边",
+          "id": "love-express-letter-l038-t007"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "love-express-letter-l038-t008"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "love-express-letter-l038-t009"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "love-express-letter-l038-t010"
+        }
+      ],
+      "id": "love-express-letter-l038"
+    }
+  ],
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": "用户提供",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  }
+}

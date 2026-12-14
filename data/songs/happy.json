@@ -1,0 +1,2251 @@
+{
+  "id": "happy",
+  "title": "欢喜就好",
+  "artist": "陈雷",
+  "language": "闽南语",
+  "system": "台罗 Tâi-lô",
+  "version": "陈雷经典录音版",
+  "album": "欢喜就好",
+  "cover": "/covers/happy.jpg",
+  "year": 1994,
+  "source": "Apple Music 版本页",
+  "url": "https://music.apple.com/cn/song/1831151962",
+  "note": "歌词由用户提供；台罗按陈雷经典录音版口音标注，数字为本调。",
+  "lines": [
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林",
+          "id": "happy-l001-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "happy-l001-t002"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "happy-l001-t003"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "happy-l001-t004"
+        },
+        {
+          "text": "甘",
+          "phonetic": "kam2",
+          "near": "敢",
+          "id": "happy-l001-t005"
+        },
+        {
+          "text": "需",
+          "phonetic": "su1",
+          "near": "苏",
+          "id": "happy-l001-t006"
+        },
+        {
+          "text": "要",
+          "phonetic": "iau3",
+          "near": "咬",
+          "id": "happy-l001-t007"
+        },
+        {
+          "text": "攏",
+          "phonetic": "long2",
+          "near": "隆",
+          "id": "happy-l001-t008"
+        },
+        {
+          "text": "了",
+          "phonetic": "liau2",
+          "near": "廖",
+          "id": "happy-l001-t009"
+        },
+        {
+          "text": "解",
+          "phonetic": "kai2",
+          "near": "改",
+          "id": "happy-l001-t010"
+        }
+      ],
+      "id": "happy-l001"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l002-t001"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l002-t002"
+        },
+        {
+          "text": "仔",
+          "phonetic": "a2",
+          "near": "啊",
+          "id": "happy-l002-t003"
+        },
+        {
+          "text": "清",
+          "phonetic": "tshing1",
+          "near": "清",
+          "id": "happy-l002-t004"
+        },
+        {
+          "text": "醒",
+          "phonetic": "tshinn2",
+          "near": "青",
+          "id": "happy-l002-t005"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l002-t006"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l002-t007"
+        },
+        {
+          "text": "青",
+          "phonetic": "tshin3",
+          "near": "亲",
+          "id": "happy-l002-t008"
+        },
+        {
+          "text": "菜",
+          "phonetic": "tshai2",
+          "near": "菜",
+          "id": "happy-l002-t009"
+        }
+      ],
+      "id": "happy-l002"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l003-t001"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l003-t002"
+        },
+        {
+          "text": "講",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "happy-l003-t003"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l003-t004"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "happy-l003-t005"
+        },
+        {
+          "text": "定",
+          "phonetic": "ting7",
+          "near": "定",
+          "id": "happy-l003-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l003-t007"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l003-t008"
+        },
+        {
+          "text": "講",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "happy-l003-t009"
+        },
+        {
+          "text": "歹",
+          "phonetic": "bai2",
+          "near": "拜",
+          "id": "happy-l003-t010"
+        }
+      ],
+      "id": "happy-l003"
+    },
+    {
+      "tokens": [
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "happy-l004-t001"
+        },
+        {
+          "text": "麥",
+          "phonetic": "mai3",
+          "near": "麦",
+          "id": "happy-l004-t002"
+        },
+        {
+          "text": "想",
+          "phonetic": "siunn7",
+          "near": "想",
+          "id": "happy-l004-t003"
+        },
+        {
+          "text": "嚇",
+          "phonetic": "hiah4",
+          "near": "xia",
+          "id": "happy-l004-t004"
+        },
+        {
+          "text": "多",
+          "phonetic": "tsue7",
+          "near": "最",
+          "id": "happy-l004-t005"
+        },
+        {
+          "text": "咱",
+          "phonetic": "lan2",
+          "near": "兰",
+          "id": "happy-l004-t006"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "happy-l004-t007"
+        },
+        {
+          "text": "活",
+          "phonetic": "uah8",
+          "near": "哇",
+          "id": "happy-l004-t008"
+        },
+        {
+          "text": "卡",
+          "phonetic": "khah4",
+          "near": "卡",
+          "id": "happy-l004-t009"
+        },
+        {
+          "text": "自",
+          "phonetic": "tsu7",
+          "near": "资",
+          "id": "happy-l004-t010"
+        },
+        {
+          "text": "在",
+          "phonetic": "tsai7",
+          "near": "在",
+          "id": "happy-l004-t011"
+        }
+      ],
+      "id": "happy-l004"
+    },
+    {
+      "tokens": [
+        {
+          "text": "歸",
+          "phonetic": "kui1",
+          "near": "归",
+          "id": "happy-l005-t001"
+        },
+        {
+          "text": "工",
+          "phonetic": "kang1",
+          "near": "工",
+          "id": "happy-l005-t002"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l005-t003"
+        },
+        {
+          "text": "車",
+          "phonetic": "tshia1",
+          "near": "车",
+          "id": "happy-l005-t004"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l005-t005"
+        },
+        {
+          "text": "夠",
+          "phonetic": "kau3",
+          "near": "够",
+          "id": "happy-l005-t006"
+        },
+        {
+          "text": "叭",
+          "phonetic": "phann7",
+          "near": "胖",
+          "id": "happy-l005-t007"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l005-t008"
+        },
+        {
+          "text": "厝",
+          "phonetic": "tshu3",
+          "near": "促",
+          "id": "happy-l005-t009"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l005-t010"
+        },
+        {
+          "text": "夠",
+          "phonetic": "kau3",
+          "near": "够",
+          "id": "happy-l005-t011"
+        },
+        {
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "大",
+          "id": "happy-l005-t012"
+        }
+      ],
+      "id": "happy-l005"
+    },
+    {
+      "tokens": [
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l006-t001"
+        },
+        {
+          "text": "菜",
+          "phonetic": "tshai3",
+          "near": "菜",
+          "id": "happy-l006-t002"
+        },
+        {
+          "text": "煮",
+          "phonetic": "tsu2",
+          "near": "资",
+          "id": "happy-l006-t003"
+        },
+        {
+          "text": "了",
+          "phonetic": "liau2",
+          "near": "廖",
+          "id": "happy-l006-t004"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l006-t005"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l006-t006"
+        },
+        {
+          "text": "吃",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "happy-l006-t007"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l006-t008"
+        },
+        {
+          "text": "某",
+          "phonetic": "boo2",
+          "near": "某",
+          "id": "happy-l006-t009"
+        },
+        {
+          "text": "尚",
+          "phonetic": "siunn1",
+          "near": "想",
+          "id": "happy-l006-t010"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "happy-l006-t011"
+        },
+        {
+          "text": "看",
+          "phonetic": "khuann3",
+          "near": "宽",
+          "id": "happy-l006-t012"
+        }
+      ],
+      "id": "happy-l006"
+    },
+    {
+      "tokens": [
+        {
+          "text": "駛",
+          "phonetic": "sai2",
+          "near": "塞",
+          "id": "happy-l007-t001"
+        },
+        {
+          "text": "到",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "happy-l007-t002"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l007-t003"
+        },
+        {
+          "text": "車",
+          "phonetic": "tshia1",
+          "near": "车",
+          "id": "happy-l007-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "happy-l007-t005"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l007-t006"
+        },
+        {
+          "text": "偷",
+          "phonetic": "thau1",
+          "near": "偷",
+          "id": "happy-l007-t007"
+        },
+        {
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "大",
+          "id": "happy-l007-t008"
+        },
+        {
+          "text": "厝",
+          "phonetic": "tshu3",
+          "near": "促",
+          "id": "happy-l007-t009"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "happy-l007-t010"
+        },
+        {
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "拼",
+          "id": "happy-l007-t011"
+        },
+        {
+          "text": "掃",
+          "phonetic": "sau3",
+          "near": "扫",
+          "id": "happy-l007-t012"
+        }
+      ],
+      "id": "happy-l007"
+    },
+    {
+      "tokens": [
+        {
+          "text": "吃",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "happy-l008-t001"
+        },
+        {
+          "text": "甲",
+          "phonetic": "kah4",
+          "near": "卡",
+          "id": "happy-l008-t002"
+        },
+        {
+          "text": "尚",
+          "phonetic": "siunn1",
+          "near": "想",
+          "id": "happy-l008-t003"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l008-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "happy-l008-t005"
+        },
+        {
+          "text": "血",
+          "phonetic": "hueh4",
+          "near": "辉",
+          "id": "happy-l008-t006"
+        },
+        {
+          "text": "壓",
+          "phonetic": "ap4",
+          "near": "压",
+          "id": "happy-l008-t007"
+        },
+        {
+          "text": "高",
+          "phonetic": "ko1",
+          "near": "高",
+          "id": "happy-l008-t008"
+        },
+        {
+          "text": "美",
+          "phonetic": "sui2",
+          "near": "水",
+          "id": "happy-l008-t009"
+        },
+        {
+          "text": "某",
+          "phonetic": "boo2",
+          "near": "某",
+          "id": "happy-l008-t010"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "happy-l008-t011"
+        },
+        {
+          "text": "兌",
+          "phonetic": "te3",
+          "near": "得",
+          "id": "happy-l008-t012"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l008-t013"
+        },
+        {
+          "text": "走",
+          "phonetic": "tsau2",
+          "near": "走",
+          "id": "happy-l008-t014"
+        }
+      ],
+      "id": "happy-l008"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林",
+          "id": "happy-l009-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "happy-l009-t002"
+        },
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l009-t003"
+        },
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l009-t004"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l009-t005"
+        },
+        {
+          "text": "親",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "happy-l009-t006"
+        },
+        {
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔",
+          "id": "happy-l009-t007"
+        },
+        {
+          "text": "塊",
+          "phonetic": "leh4",
+          "near": "咧",
+          "id": "happy-l009-t008"
+        },
+        {
+          "text": "𨑨",
+          "phonetic": "tshit4",
+          "near": "七",
+          "id": "happy-l009-t009"
+        },
+        {
+          "text": "迌",
+          "phonetic": "tho5",
+          "near": "逃",
+          "id": "happy-l009-t010"
+        }
+      ],
+      "id": "happy-l009"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l010-t001"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l010-t002"
+        },
+        {
+          "text": "仔",
+          "phonetic": "a2",
+          "near": "啊",
+          "id": "happy-l010-t003"
+        },
+        {
+          "text": "煩",
+          "phonetic": "huan5",
+          "near": "环",
+          "id": "happy-l010-t004"
+        },
+        {
+          "text": "惱",
+          "phonetic": "lo2",
+          "near": "罗",
+          "id": "happy-l010-t005"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l010-t006"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l010-t007"
+        },
+        {
+          "text": "輕",
+          "phonetic": "khin1",
+          "near": "轻",
+          "id": "happy-l010-t008"
+        },
+        {
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可",
+          "id": "happy-l010-t009"
+        }
+      ],
+      "id": "happy-l010"
+    },
+    {
+      "tokens": [
+        {
+          "text": "問",
+          "phonetic": "mng7",
+          "near": "嗯",
+          "id": "happy-l011-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "happy-l011-t002"
+        },
+        {
+          "text": "到",
+          "phonetic": "tau3",
+          "near": "到",
+          "id": "happy-l011-t003"
+        },
+        {
+          "text": "底",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l011-t004"
+        },
+        {
+          "text": "腹",
+          "phonetic": "pak4",
+          "near": "巴",
+          "id": "happy-l011-t005"
+        },
+        {
+          "text": "內",
+          "phonetic": "lai7",
+          "near": "来",
+          "id": "happy-l011-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l011-t007"
+        },
+        {
+          "text": "啥",
+          "phonetic": "siann2",
+          "near": "啥",
+          "id": "happy-l011-t008"
+        },
+        {
+          "text": "法",
+          "phonetic": "huat4",
+          "near": "法",
+          "id": "happy-l011-t009"
+        },
+        {
+          "text": "寶",
+          "phonetic": "po2",
+          "near": "宝",
+          "id": "happy-l011-t010"
+        }
+      ],
+      "id": "happy-l011"
+    },
+    {
+      "tokens": [
+        {
+          "text": "其",
+          "phonetic": "ki5",
+          "near": "其",
+          "id": "happy-l012-t001"
+        },
+        {
+          "text": "實",
+          "phonetic": "sit8",
+          "near": "实",
+          "id": "happy-l012-t002"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l012-t003"
+        },
+        {
+          "text": "撇",
+          "phonetic": "phiat4",
+          "near": "撇",
+          "id": "happy-l012-t004"
+        },
+        {
+          "text": "步",
+          "phonetic": "poo7",
+          "near": "步",
+          "id": "happy-l012-t005"
+        },
+        {
+          "text": "歡",
+          "phonetic": "huann1",
+          "near": "欢",
+          "id": "happy-l012-t006"
+        },
+        {
+          "text": "喜",
+          "phonetic": "hi2",
+          "near": "喜",
+          "id": "happy-l012-t007"
+        },
+        {
+          "text": "就",
+          "phonetic": "tio7",
+          "near": "就",
+          "id": "happy-l012-t008"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l012-t009"
+        }
+      ],
+      "id": "happy-l012"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林",
+          "id": "happy-l013-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "happy-l013-t002"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "happy-l013-t003"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "happy-l013-t004"
+        },
+        {
+          "text": "甘",
+          "phonetic": "kam2",
+          "near": "敢",
+          "id": "happy-l013-t005"
+        },
+        {
+          "text": "需",
+          "phonetic": "su1",
+          "near": "苏",
+          "id": "happy-l013-t006"
+        },
+        {
+          "text": "要",
+          "phonetic": "iau3",
+          "near": "咬",
+          "id": "happy-l013-t007"
+        },
+        {
+          "text": "攏",
+          "phonetic": "long2",
+          "near": "隆",
+          "id": "happy-l013-t008"
+        },
+        {
+          "text": "了",
+          "phonetic": "liau2",
+          "near": "廖",
+          "id": "happy-l013-t009"
+        },
+        {
+          "text": "解",
+          "phonetic": "kai2",
+          "near": "改",
+          "id": "happy-l013-t010"
+        }
+      ],
+      "id": "happy-l013"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l014-t001"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l014-t002"
+        },
+        {
+          "text": "仔",
+          "phonetic": "a2",
+          "near": "啊",
+          "id": "happy-l014-t003"
+        },
+        {
+          "text": "清",
+          "phonetic": "tshing1",
+          "near": "清",
+          "id": "happy-l014-t004"
+        },
+        {
+          "text": "醒",
+          "phonetic": "tshinn2",
+          "near": "青",
+          "id": "happy-l014-t005"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l014-t006"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l014-t007"
+        },
+        {
+          "text": "青",
+          "phonetic": "tshin3",
+          "near": "亲",
+          "id": "happy-l014-t008"
+        },
+        {
+          "text": "菜",
+          "phonetic": "tshai2",
+          "near": "菜",
+          "id": "happy-l014-t009"
+        }
+      ],
+      "id": "happy-l014"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l015-t001"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l015-t002"
+        },
+        {
+          "text": "講",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "happy-l015-t003"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l015-t004"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "happy-l015-t005"
+        },
+        {
+          "text": "定",
+          "phonetic": "ting7",
+          "near": "定",
+          "id": "happy-l015-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l015-t007"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l015-t008"
+        },
+        {
+          "text": "講",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "happy-l015-t009"
+        },
+        {
+          "text": "歹",
+          "phonetic": "bai2",
+          "near": "拜",
+          "id": "happy-l015-t010"
+        }
+      ],
+      "id": "happy-l015"
+    },
+    {
+      "tokens": [
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "happy-l016-t001"
+        },
+        {
+          "text": "麥",
+          "phonetic": "mai3",
+          "near": "麦",
+          "id": "happy-l016-t002"
+        },
+        {
+          "text": "想",
+          "phonetic": "siunn7",
+          "near": "想",
+          "id": "happy-l016-t003"
+        },
+        {
+          "text": "嚇",
+          "phonetic": "hiah4",
+          "near": "xia",
+          "id": "happy-l016-t004"
+        },
+        {
+          "text": "多",
+          "phonetic": "tsue7",
+          "near": "最",
+          "id": "happy-l016-t005"
+        },
+        {
+          "text": "咱",
+          "phonetic": "lan2",
+          "near": "兰",
+          "id": "happy-l016-t006"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "happy-l016-t007"
+        },
+        {
+          "text": "活",
+          "phonetic": "uah8",
+          "near": "哇",
+          "id": "happy-l016-t008"
+        },
+        {
+          "text": "卡",
+          "phonetic": "khah4",
+          "near": "卡",
+          "id": "happy-l016-t009"
+        },
+        {
+          "text": "自",
+          "phonetic": "tsu7",
+          "near": "资",
+          "id": "happy-l016-t010"
+        },
+        {
+          "text": "在",
+          "phonetic": "tsai7",
+          "near": "在",
+          "id": "happy-l016-t011"
+        }
+      ],
+      "id": "happy-l016"
+    },
+    {
+      "tokens": [
+        {
+          "text": "歸",
+          "phonetic": "kui1",
+          "near": "归",
+          "id": "happy-l017-t001"
+        },
+        {
+          "text": "工",
+          "phonetic": "kang1",
+          "near": "工",
+          "id": "happy-l017-t002"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l017-t003"
+        },
+        {
+          "text": "車",
+          "phonetic": "tshia1",
+          "near": "车",
+          "id": "happy-l017-t004"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l017-t005"
+        },
+        {
+          "text": "夠",
+          "phonetic": "kau3",
+          "near": "够",
+          "id": "happy-l017-t006"
+        },
+        {
+          "text": "叭",
+          "phonetic": "phann7",
+          "near": "胖",
+          "id": "happy-l017-t007"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l017-t008"
+        },
+        {
+          "text": "厝",
+          "phonetic": "tshu3",
+          "near": "促",
+          "id": "happy-l017-t009"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l017-t010"
+        },
+        {
+          "text": "夠",
+          "phonetic": "kau3",
+          "near": "够",
+          "id": "happy-l017-t011"
+        },
+        {
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "大",
+          "id": "happy-l017-t012"
+        }
+      ],
+      "id": "happy-l017"
+    },
+    {
+      "tokens": [
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l018-t001"
+        },
+        {
+          "text": "菜",
+          "phonetic": "tshai3",
+          "near": "菜",
+          "id": "happy-l018-t002"
+        },
+        {
+          "text": "煮",
+          "phonetic": "tsu2",
+          "near": "资",
+          "id": "happy-l018-t003"
+        },
+        {
+          "text": "了",
+          "phonetic": "liau2",
+          "near": "廖",
+          "id": "happy-l018-t004"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l018-t005"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l018-t006"
+        },
+        {
+          "text": "吃",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "happy-l018-t007"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l018-t008"
+        },
+        {
+          "text": "某",
+          "phonetic": "boo2",
+          "near": "某",
+          "id": "happy-l018-t009"
+        },
+        {
+          "text": "尚",
+          "phonetic": "siunn1",
+          "near": "想",
+          "id": "happy-l018-t010"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "happy-l018-t011"
+        },
+        {
+          "text": "看",
+          "phonetic": "khuann3",
+          "near": "宽",
+          "id": "happy-l018-t012"
+        }
+      ],
+      "id": "happy-l018"
+    },
+    {
+      "tokens": [
+        {
+          "text": "駛",
+          "phonetic": "sai2",
+          "near": "塞",
+          "id": "happy-l019-t001"
+        },
+        {
+          "text": "到",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "happy-l019-t002"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l019-t003"
+        },
+        {
+          "text": "車",
+          "phonetic": "tshia1",
+          "near": "车",
+          "id": "happy-l019-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "happy-l019-t005"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l019-t006"
+        },
+        {
+          "text": "偷",
+          "phonetic": "thau1",
+          "near": "偷",
+          "id": "happy-l019-t007"
+        },
+        {
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "大",
+          "id": "happy-l019-t008"
+        },
+        {
+          "text": "厝",
+          "phonetic": "tshu3",
+          "near": "促",
+          "id": "happy-l019-t009"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "happy-l019-t010"
+        },
+        {
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "拼",
+          "id": "happy-l019-t011"
+        },
+        {
+          "text": "掃",
+          "phonetic": "sau3",
+          "near": "扫",
+          "id": "happy-l019-t012"
+        }
+      ],
+      "id": "happy-l019"
+    },
+    {
+      "tokens": [
+        {
+          "text": "吃",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "happy-l020-t001"
+        },
+        {
+          "text": "甲",
+          "phonetic": "kah4",
+          "near": "卡",
+          "id": "happy-l020-t002"
+        },
+        {
+          "text": "尚",
+          "phonetic": "siunn1",
+          "near": "想",
+          "id": "happy-l020-t003"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l020-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "happy-l020-t005"
+        },
+        {
+          "text": "血",
+          "phonetic": "hueh4",
+          "near": "辉",
+          "id": "happy-l020-t006"
+        },
+        {
+          "text": "壓",
+          "phonetic": "ap4",
+          "near": "压",
+          "id": "happy-l020-t007"
+        },
+        {
+          "text": "高",
+          "phonetic": "ko1",
+          "near": "高",
+          "id": "happy-l020-t008"
+        },
+        {
+          "text": "美",
+          "phonetic": "sui2",
+          "near": "水",
+          "id": "happy-l020-t009"
+        },
+        {
+          "text": "某",
+          "phonetic": "boo2",
+          "near": "某",
+          "id": "happy-l020-t010"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "happy-l020-t011"
+        },
+        {
+          "text": "兌",
+          "phonetic": "te3",
+          "near": "得",
+          "id": "happy-l020-t012"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l020-t013"
+        },
+        {
+          "text": "走",
+          "phonetic": "tsau2",
+          "near": "走",
+          "id": "happy-l020-t014"
+        }
+      ],
+      "id": "happy-l020"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林",
+          "id": "happy-l021-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "happy-l021-t002"
+        },
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l021-t003"
+        },
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l021-t004"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l021-t005"
+        },
+        {
+          "text": "親",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "happy-l021-t006"
+        },
+        {
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔",
+          "id": "happy-l021-t007"
+        },
+        {
+          "text": "塊",
+          "phonetic": "leh4",
+          "near": "咧",
+          "id": "happy-l021-t008"
+        },
+        {
+          "text": "𨑨",
+          "phonetic": "tshit4",
+          "near": "七",
+          "id": "happy-l021-t009"
+        },
+        {
+          "text": "迌",
+          "phonetic": "tho5",
+          "near": "逃",
+          "id": "happy-l021-t010"
+        }
+      ],
+      "id": "happy-l021"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l022-t001"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l022-t002"
+        },
+        {
+          "text": "仔",
+          "phonetic": "a2",
+          "near": "啊",
+          "id": "happy-l022-t003"
+        },
+        {
+          "text": "煩",
+          "phonetic": "huan5",
+          "near": "环",
+          "id": "happy-l022-t004"
+        },
+        {
+          "text": "惱",
+          "phonetic": "lo2",
+          "near": "罗",
+          "id": "happy-l022-t005"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l022-t006"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l022-t007"
+        },
+        {
+          "text": "輕",
+          "phonetic": "khin1",
+          "near": "轻",
+          "id": "happy-l022-t008"
+        },
+        {
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可",
+          "id": "happy-l022-t009"
+        }
+      ],
+      "id": "happy-l022"
+    },
+    {
+      "tokens": [
+        {
+          "text": "問",
+          "phonetic": "mng7",
+          "near": "嗯",
+          "id": "happy-l023-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "happy-l023-t002"
+        },
+        {
+          "text": "到",
+          "phonetic": "tau3",
+          "near": "到",
+          "id": "happy-l023-t003"
+        },
+        {
+          "text": "底",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l023-t004"
+        },
+        {
+          "text": "腹",
+          "phonetic": "pak4",
+          "near": "巴",
+          "id": "happy-l023-t005"
+        },
+        {
+          "text": "內",
+          "phonetic": "lai7",
+          "near": "来",
+          "id": "happy-l023-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l023-t007"
+        },
+        {
+          "text": "啥",
+          "phonetic": "siann2",
+          "near": "啥",
+          "id": "happy-l023-t008"
+        },
+        {
+          "text": "法",
+          "phonetic": "huat4",
+          "near": "法",
+          "id": "happy-l023-t009"
+        },
+        {
+          "text": "寶",
+          "phonetic": "po2",
+          "near": "宝",
+          "id": "happy-l023-t010"
+        }
+      ],
+      "id": "happy-l023"
+    },
+    {
+      "tokens": [
+        {
+          "text": "其",
+          "phonetic": "ki5",
+          "near": "其",
+          "id": "happy-l024-t001"
+        },
+        {
+          "text": "實",
+          "phonetic": "sit8",
+          "near": "实",
+          "id": "happy-l024-t002"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l024-t003"
+        },
+        {
+          "text": "撇",
+          "phonetic": "phiat4",
+          "near": "撇",
+          "id": "happy-l024-t004"
+        },
+        {
+          "text": "步",
+          "phonetic": "poo7",
+          "near": "步",
+          "id": "happy-l024-t005"
+        },
+        {
+          "text": "歡",
+          "phonetic": "huann1",
+          "near": "欢",
+          "id": "happy-l024-t006"
+        },
+        {
+          "text": "喜",
+          "phonetic": "hi2",
+          "near": "喜",
+          "id": "happy-l024-t007"
+        },
+        {
+          "text": "就",
+          "phonetic": "tio7",
+          "near": "就",
+          "id": "happy-l024-t008"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l024-t009"
+        }
+      ],
+      "id": "happy-l024"
+    },
+    {
+      "tokens": [
+        {
+          "text": "歸",
+          "phonetic": "kui1",
+          "near": "归",
+          "id": "happy-l025-t001"
+        },
+        {
+          "text": "工",
+          "phonetic": "kang1",
+          "near": "工",
+          "id": "happy-l025-t002"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l025-t003"
+        },
+        {
+          "text": "車",
+          "phonetic": "tshia1",
+          "near": "车",
+          "id": "happy-l025-t004"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l025-t005"
+        },
+        {
+          "text": "夠",
+          "phonetic": "kau3",
+          "near": "够",
+          "id": "happy-l025-t006"
+        },
+        {
+          "text": "叭",
+          "phonetic": "phann7",
+          "near": "胖",
+          "id": "happy-l025-t007"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l025-t008"
+        },
+        {
+          "text": "厝",
+          "phonetic": "tshu3",
+          "near": "促",
+          "id": "happy-l025-t009"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l025-t010"
+        },
+        {
+          "text": "夠",
+          "phonetic": "kau3",
+          "near": "够",
+          "id": "happy-l025-t011"
+        },
+        {
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "大",
+          "id": "happy-l025-t012"
+        }
+      ],
+      "id": "happy-l025"
+    },
+    {
+      "tokens": [
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l026-t001"
+        },
+        {
+          "text": "菜",
+          "phonetic": "tshai3",
+          "near": "菜",
+          "id": "happy-l026-t002"
+        },
+        {
+          "text": "煮",
+          "phonetic": "tsu2",
+          "near": "资",
+          "id": "happy-l026-t003"
+        },
+        {
+          "text": "了",
+          "phonetic": "liau2",
+          "near": "廖",
+          "id": "happy-l026-t004"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l026-t005"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l026-t006"
+        },
+        {
+          "text": "吃",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "happy-l026-t007"
+        },
+        {
+          "text": "嫌",
+          "phonetic": "hiam5",
+          "near": "嫌",
+          "id": "happy-l026-t008"
+        },
+        {
+          "text": "某",
+          "phonetic": "boo2",
+          "near": "某",
+          "id": "happy-l026-t009"
+        },
+        {
+          "text": "尚",
+          "phonetic": "siunn1",
+          "near": "想",
+          "id": "happy-l026-t010"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "happy-l026-t011"
+        },
+        {
+          "text": "看",
+          "phonetic": "khuann3",
+          "near": "宽",
+          "id": "happy-l026-t012"
+        }
+      ],
+      "id": "happy-l026"
+    },
+    {
+      "tokens": [
+        {
+          "text": "駛",
+          "phonetic": "sai2",
+          "near": "塞",
+          "id": "happy-l027-t001"
+        },
+        {
+          "text": "到",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "happy-l027-t002"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l027-t003"
+        },
+        {
+          "text": "車",
+          "phonetic": "tshia1",
+          "near": "车",
+          "id": "happy-l027-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "happy-l027-t005"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l027-t006"
+        },
+        {
+          "text": "偷",
+          "phonetic": "thau1",
+          "near": "偷",
+          "id": "happy-l027-t007"
+        },
+        {
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "大",
+          "id": "happy-l027-t008"
+        },
+        {
+          "text": "厝",
+          "phonetic": "tshu3",
+          "near": "促",
+          "id": "happy-l027-t009"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "happy-l027-t010"
+        },
+        {
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "拼",
+          "id": "happy-l027-t011"
+        },
+        {
+          "text": "掃",
+          "phonetic": "sau3",
+          "near": "扫",
+          "id": "happy-l027-t012"
+        }
+      ],
+      "id": "happy-l027"
+    },
+    {
+      "tokens": [
+        {
+          "text": "吃",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "happy-l028-t001"
+        },
+        {
+          "text": "甲",
+          "phonetic": "kah4",
+          "near": "卡",
+          "id": "happy-l028-t002"
+        },
+        {
+          "text": "尚",
+          "phonetic": "siunn1",
+          "near": "想",
+          "id": "happy-l028-t003"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l028-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "happy-l028-t005"
+        },
+        {
+          "text": "血",
+          "phonetic": "hueh4",
+          "near": "辉",
+          "id": "happy-l028-t006"
+        },
+        {
+          "text": "壓",
+          "phonetic": "ap4",
+          "near": "压",
+          "id": "happy-l028-t007"
+        },
+        {
+          "text": "高",
+          "phonetic": "ko1",
+          "near": "高",
+          "id": "happy-l028-t008"
+        },
+        {
+          "text": "美",
+          "phonetic": "sui2",
+          "near": "水",
+          "id": "happy-l028-t009"
+        },
+        {
+          "text": "某",
+          "phonetic": "boo2",
+          "near": "某",
+          "id": "happy-l028-t010"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "happy-l028-t011"
+        },
+        {
+          "text": "兌",
+          "phonetic": "te3",
+          "near": "得",
+          "id": "happy-l028-t012"
+        },
+        {
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎",
+          "id": "happy-l028-t013"
+        },
+        {
+          "text": "走",
+          "phonetic": "tsau2",
+          "near": "走",
+          "id": "happy-l028-t014"
+        }
+      ],
+      "id": "happy-l028"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林",
+          "id": "happy-l029-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "happy-l029-t002"
+        },
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l029-t003"
+        },
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l029-t004"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l029-t005"
+        },
+        {
+          "text": "親",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "happy-l029-t006"
+        },
+        {
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔",
+          "id": "happy-l029-t007"
+        },
+        {
+          "text": "塊",
+          "phonetic": "leh4",
+          "near": "咧",
+          "id": "happy-l029-t008"
+        },
+        {
+          "text": "𨑨",
+          "phonetic": "tshit4",
+          "near": "七",
+          "id": "happy-l029-t009"
+        },
+        {
+          "text": "迌",
+          "phonetic": "tho5",
+          "near": "逃",
+          "id": "happy-l029-t010"
+        }
+      ],
+      "id": "happy-l029"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l030-t001"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l030-t002"
+        },
+        {
+          "text": "仔",
+          "phonetic": "a2",
+          "near": "啊",
+          "id": "happy-l030-t003"
+        },
+        {
+          "text": "煩",
+          "phonetic": "huan5",
+          "near": "环",
+          "id": "happy-l030-t004"
+        },
+        {
+          "text": "惱",
+          "phonetic": "lo2",
+          "near": "罗",
+          "id": "happy-l030-t005"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l030-t006"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "happy-l030-t007"
+        },
+        {
+          "text": "輕",
+          "phonetic": "khin1",
+          "near": "轻",
+          "id": "happy-l030-t008"
+        },
+        {
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可",
+          "id": "happy-l030-t009"
+        }
+      ],
+      "id": "happy-l030"
+    },
+    {
+      "tokens": [
+        {
+          "text": "問",
+          "phonetic": "mng7",
+          "near": "嗯",
+          "id": "happy-l031-t001"
+        },
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "happy-l031-t002"
+        },
+        {
+          "text": "到",
+          "phonetic": "tau3",
+          "near": "到",
+          "id": "happy-l031-t003"
+        },
+        {
+          "text": "底",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "happy-l031-t004"
+        },
+        {
+          "text": "腹",
+          "phonetic": "pak4",
+          "near": "巴",
+          "id": "happy-l031-t005"
+        },
+        {
+          "text": "內",
+          "phonetic": "lai7",
+          "near": "来",
+          "id": "happy-l031-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "happy-l031-t007"
+        },
+        {
+          "text": "啥",
+          "phonetic": "siann2",
+          "near": "啥",
+          "id": "happy-l031-t008"
+        },
+        {
+          "text": "法",
+          "phonetic": "huat4",
+          "near": "法",
+          "id": "happy-l031-t009"
+        },
+        {
+          "text": "寶",
+          "phonetic": "po2",
+          "near": "宝",
+          "id": "happy-l031-t010"
+        }
+      ],
+      "id": "happy-l031"
+    },
+    {
+      "tokens": [
+        {
+          "text": "其",
+          "phonetic": "ki5",
+          "near": "其",
+          "id": "happy-l032-t001"
+        },
+        {
+          "text": "實",
+          "phonetic": "sit8",
+          "near": "实",
+          "id": "happy-l032-t002"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "happy-l032-t003"
+        },
+        {
+          "text": "撇",
+          "phonetic": "phiat4",
+          "near": "撇",
+          "id": "happy-l032-t004"
+        },
+        {
+          "text": "步",
+          "phonetic": "poo7",
+          "near": "步",
+          "id": "happy-l032-t005"
+        },
+        {
+          "text": "歡",
+          "phonetic": "huann1",
+          "near": "欢",
+          "id": "happy-l032-t006"
+        },
+        {
+          "text": "喜",
+          "phonetic": "hi2",
+          "near": "喜",
+          "id": "happy-l032-t007"
+        },
+        {
+          "text": "就",
+          "phonetic": "tio7",
+          "near": "就",
+          "id": "happy-l032-t008"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "happy-l032-t009"
+        }
+      ],
+      "id": "happy-l032"
+    }
+  ],
+  "initial": "H",
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": "用户提供",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  }
+}

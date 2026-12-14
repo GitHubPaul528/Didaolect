@@ -7,12 +7,13 @@
   },
   "scripts": {
     "check:assets": "node scripts/check-song-assets.mjs",
-    "predev": "npm run check:assets",
-    "dev": "vinext dev",
-    "prebuild": "npm run check:assets",
-    "build": "vinext build",
-    "start": "vinext start",
-    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
+    "build:catalog": "node scripts/build-catalog.mjs",
+    "predev": "npm run check:assets && npm run build:catalog",
+    "dev": "next dev",
+    "prebuild": "npm run check:assets && npm run build:catalog",
+    "build": "next build && node scripts/sync-dist.mjs",
+    "start": "node scripts/serve-dist.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next --ignore-pattern out"
   },
   "dependencies": {
     "next": "16.2.6",

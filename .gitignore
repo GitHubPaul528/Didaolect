@@ -41,6 +41,8 @@ next-env.d.ts
 /data/editorial-backups/
 /data/*.tmp
 /data/*.lock
+/data/songs/*.tmp
+/public/catalog/
 
 # local-only multi-agent workflow docs (kept on local disk, never pushed to GitHub)
 /AGENTS.md

@@ -1,0 +1,2115 @@
+{
+  "id": "world-first-class",
+  "title": "世界第一等",
+  "initial": "S",
+  "artist": "刘德华",
+  "language": "闽南语",
+  "system": "台罗 Tâi-lô",
+  "version": "录音室版",
+  "album": "爱在刻骨铭心时",
+  "cover": "/covers/world-first-class.jpg",
+  "year": 1997,
+  "source": "Apple Music（版本资料）/ 用户提供歌词",
+  "url": "https://music.apple.com/us/song/%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E7%AD%89/892689899",
+  "note": "歌词由用户提供并保持原分行（空行仅作段落分隔，未作为演唱行存储）。台罗记录本调；连续语流存在常规变调。按刘德华录音室版保留演唱读法：“莫”读 mai3，“博感情”的“博”读 phah4。",
+  "lines": [
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "jin5",
+          "near": "今",
+          "id": "world-first-class-l001-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "world-first-class-l001-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "world-first-class-l001-t003"
+        },
+        {
+          "text": "風",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "world-first-class-l001-t004"
+        },
+        {
+          "text": "景",
+          "phonetic": "king2",
+          "near": "更",
+          "id": "world-first-class-l001-t005"
+        },
+        {
+          "text": "親",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "world-first-class-l001-t006"
+        },
+        {
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔",
+          "id": "world-first-class-l001-t007"
+        },
+        {
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "大",
+          "id": "world-first-class-l001-t008"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "world-first-class-l001-t009"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "world-first-class-l001-t010"
+        },
+        {
+          "text": "風",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "world-first-class-l001-t011"
+        },
+        {
+          "text": "湧",
+          "phonetic": "ing2",
+          "near": "英",
+          "id": "world-first-class-l001-t012"
+        }
+      ],
+      "id": "world-first-class-l001"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l002-t001"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l002-t002"
+        },
+        {
+          "text": "猛",
+          "phonetic": "bing2",
+          "near": "丙",
+          "id": "world-first-class-l002-t003"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l002-t004"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l002-t005"
+        },
+        {
+          "text": "平",
+          "phonetic": "ping5",
+          "near": "平",
+          "id": "world-first-class-l002-t006"
+        }
+      ],
+      "id": "world-first-class-l002"
+    },
+    {
+      "tokens": [
+        {
+          "text": "親",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "world-first-class-l003-t001"
+        },
+        {
+          "text": "愛",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "world-first-class-l003-t002"
+        },
+        {
+          "text": "朋",
+          "phonetic": "ping5",
+          "near": "平",
+          "id": "world-first-class-l003-t003"
+        },
+        {
+          "text": "友",
+          "phonetic": "iu2",
+          "near": "优",
+          "id": "world-first-class-l003-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "world-first-class-l003-t005"
+        },
+        {
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "world-first-class-l003-t006"
+        },
+        {
+          "text": "小",
+          "phonetic": "sio2",
+          "near": "消",
+          "id": "world-first-class-l003-t007"
+        },
+        {
+          "text": "心",
+          "phonetic": "sim1",
+          "near": "心",
+          "id": "world-first-class-l003-t008"
+        }
+      ],
+      "id": "world-first-class-l003"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "jin5",
+          "near": "今",
+          "id": "world-first-class-l004-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "world-first-class-l004-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "world-first-class-l004-t003"
+        },
+        {
+          "text": "環",
+          "phonetic": "khuan5",
+          "near": "宽",
+          "id": "world-first-class-l004-t004"
+        },
+        {
+          "text": "境",
+          "phonetic": "king2",
+          "near": "更",
+          "id": "world-first-class-l004-t005"
+        },
+        {
+          "text": "乞",
+          "phonetic": "khit4",
+          "near": "气",
+          "id": "world-first-class-l004-t006"
+        },
+        {
+          "text": "食",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "world-first-class-l004-t007"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "world-first-class-l004-t008"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "world-first-class-l004-t009"
+        },
+        {
+          "text": "出",
+          "phonetic": "tshut4",
+          "near": "出",
+          "id": "world-first-class-l004-t010"
+        },
+        {
+          "text": "頭",
+          "phonetic": "thau5",
+          "near": "偷",
+          "id": "world-first-class-l004-t011"
+        },
+        {
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "天",
+          "id": "world-first-class-l004-t012"
+        }
+      ],
+      "id": "world-first-class-l004"
+    },
+    {
+      "tokens": [
+        {
+          "text": "莫",
+          "phonetic": "mai3",
+          "near": "麦",
+          "id": "world-first-class-l005-t001"
+        },
+        {
+          "text": "怨",
+          "phonetic": "uan3",
+          "near": "冤",
+          "id": "world-first-class-l005-t002"
+        },
+        {
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "天",
+          "id": "world-first-class-l005-t003"
+        },
+        {
+          "text": "莫",
+          "phonetic": "mai3",
+          "near": "麦",
+          "id": "world-first-class-l005-t004"
+        },
+        {
+          "text": "尤",
+          "phonetic": "iu5",
+          "near": "油",
+          "id": "world-first-class-l005-t005"
+        },
+        {
+          "text": "人",
+          "phonetic": "jin5",
+          "near": "今",
+          "id": "world-first-class-l005-t006"
+        }
+      ],
+      "id": "world-first-class-l005"
+    },
+    {
+      "tokens": [
+        {
+          "text": "命",
+          "phonetic": "mia7",
+          "near": "明",
+          "id": "world-first-class-l006-t001"
+        },
+        {
+          "text": "順",
+          "phonetic": "sun7",
+          "near": "孙",
+          "id": "world-first-class-l006-t002"
+        },
+        {
+          "text": "命",
+          "phonetic": "mia7",
+          "near": "明",
+          "id": "world-first-class-l006-t003"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "world-first-class-l006-t004"
+        },
+        {
+          "text": "攏",
+          "phonetic": "long2",
+          "near": "隆",
+          "id": "world-first-class-l006-t005"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l006-t006"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "world-first-class-l006-t007"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "world-first-class-l006-t008"
+        }
+      ],
+      "id": "world-first-class-l006"
+    },
+    {
+      "tokens": [
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "world-first-class-l007-t001"
+        },
+        {
+          "text": "杯",
+          "phonetic": "pue1",
+          "near": "陪",
+          "id": "world-first-class-l007-t002"
+        },
+        {
+          "text": "酒",
+          "phonetic": "tsiu2",
+          "near": "酒",
+          "id": "world-first-class-l007-t003"
+        },
+        {
+          "text": "二",
+          "phonetic": "ji7",
+          "near": "姨",
+          "id": "world-first-class-l007-t004"
+        },
+        {
+          "text": "角",
+          "phonetic": "kak4",
+          "near": "嘎",
+          "id": "world-first-class-l007-t005"
+        },
+        {
+          "text": "銀",
+          "phonetic": "gin5",
+          "near": "根",
+          "id": "world-first-class-l007-t006"
+        }
+      ],
+      "id": "world-first-class-l007"
+    },
+    {
+      "tokens": [
+        {
+          "text": "三",
+          "phonetic": "sann1",
+          "near": "三",
+          "id": "world-first-class-l008-t001"
+        },
+        {
+          "text": "不",
+          "phonetic": "put4",
+          "near": "不",
+          "id": "world-first-class-l008-t002"
+        },
+        {
+          "text": "五",
+          "phonetic": "goo7",
+          "near": "古",
+          "id": "world-first-class-l008-t003"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l008-t004"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "world-first-class-l008-t005"
+        },
+        {
+          "text": "來",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "world-first-class-l008-t006"
+        },
+        {
+          "text": "湊",
+          "phonetic": "tshau3",
+          "near": "操",
+          "id": "world-first-class-l008-t007"
+        },
+        {
+          "text": "陣",
+          "phonetic": "tsun7",
+          "near": "尊",
+          "id": "world-first-class-l008-t008"
+        }
+      ],
+      "id": "world-first-class-l008"
+    },
+    {
+      "tokens": [
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "world-first-class-l009-t001"
+        },
+        {
+          "text": "要",
+          "phonetic": "beh4",
+          "near": "北",
+          "id": "world-first-class-l009-t002"
+        },
+        {
+          "text": "講",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "world-first-class-l009-t003"
+        },
+        {
+          "text": "博",
+          "phonetic": "phah4",
+          "near": "怕",
+          "id": "world-first-class-l009-t004"
+        },
+        {
+          "text": "感",
+          "phonetic": "kam2",
+          "near": "敢",
+          "id": "world-first-class-l009-t005"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "world-first-class-l009-t006"
+        }
+      ],
+      "id": "world-first-class-l009"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "world-first-class-l010-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l010-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "se3",
+          "near": "世",
+          "id": "world-first-class-l010-t003"
+        },
+        {
+          "text": "界",
+          "phonetic": "kai3",
+          "near": "改",
+          "id": "world-first-class-l010-t004"
+        },
+        {
+          "text": "第",
+          "phonetic": "te7",
+          "near": "得",
+          "id": "world-first-class-l010-t005"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "world-first-class-l010-t006"
+        },
+        {
+          "text": "等",
+          "phonetic": "ting2",
+          "near": "顶",
+          "id": "world-first-class-l010-t007"
+        }
+      ],
+      "id": "world-first-class-l010"
+    },
+    {
+      "tokens": [
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l011-t001"
+        },
+        {
+          "text": "緣",
+          "phonetic": "ian5",
+          "near": "言",
+          "id": "world-first-class-l011-t002"
+        },
+        {
+          "text": "份",
+          "phonetic": "hun7",
+          "near": "昏",
+          "id": "world-first-class-l011-t003"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l011-t004"
+        },
+        {
+          "text": "註",
+          "phonetic": "tsu3",
+          "near": "资",
+          "id": "world-first-class-l011-t005"
+        },
+        {
+          "text": "定",
+          "phonetic": "ting7",
+          "near": "定",
+          "id": "world-first-class-l011-t006"
+        }
+      ],
+      "id": "world-first-class-l011"
+    },
+    {
+      "tokens": [
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "world-first-class-l012-t001"
+        },
+        {
+          "text": "漢",
+          "phonetic": "han3",
+          "near": "憨",
+          "id": "world-first-class-l012-t002"
+        },
+        {
+          "text": "剖",
+          "phonetic": "phau2",
+          "near": "抛",
+          "id": "world-first-class-l012-t003"
+        },
+        {
+          "text": "腹",
+          "phonetic": "pak4",
+          "near": "巴",
+          "id": "world-first-class-l012-t004"
+        },
+        {
+          "text": "來",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "world-first-class-l012-t005"
+        },
+        {
+          "text": "參",
+          "phonetic": "tsham1",
+          "near": "参",
+          "id": "world-first-class-l012-t006"
+        },
+        {
+          "text": "見",
+          "phonetic": "kian3",
+          "near": "干",
+          "id": "world-first-class-l012-t007"
+        }
+      ],
+      "id": "world-first-class-l012"
+    },
+    {
+      "tokens": [
+        {
+          "text": "嘸",
+          "phonetic": "m7",
+          "near": "嗯",
+          "id": "world-first-class-l013-t001"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "world-first-class-l013-t002"
+        },
+        {
+          "text": "風",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "world-first-class-l013-t003"
+        },
+        {
+          "text": "嘸",
+          "phonetic": "m7",
+          "near": "嗯",
+          "id": "world-first-class-l013-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "world-first-class-l013-t005"
+        },
+        {
+          "text": "湧",
+          "phonetic": "ing2",
+          "near": "英",
+          "id": "world-first-class-l013-t006"
+        }
+      ],
+      "id": "world-first-class-l013"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l014-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "world-first-class-l014-t002"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l014-t003"
+        },
+        {
+          "text": "義",
+          "phonetic": "gi7",
+          "near": "给",
+          "id": "world-first-class-l014-t004"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "world-first-class-l014-t005"
+        },
+        {
+          "text": "兄",
+          "phonetic": "hiann1",
+          "near": "香",
+          "id": "world-first-class-l014-t006"
+        },
+        {
+          "text": "弟",
+          "phonetic": "ti7",
+          "near": "地",
+          "id": "world-first-class-l014-t007"
+        }
+      ],
+      "id": "world-first-class-l014"
+    },
+    {
+      "tokens": [
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "world-first-class-l015-t001"
+        },
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "world-first-class-l015-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "world-first-class-l015-t003"
+        },
+        {
+          "text": "光",
+          "phonetic": "kong1",
+          "near": "工",
+          "id": "world-first-class-l015-t004"
+        },
+        {
+          "text": "陰",
+          "phonetic": "im1",
+          "near": "音",
+          "id": "world-first-class-l015-t005"
+        },
+        {
+          "text": "七",
+          "phonetic": "tshit4",
+          "near": "七",
+          "id": "world-first-class-l015-t006"
+        },
+        {
+          "text": "桃",
+          "phonetic": "tho5",
+          "near": "逃",
+          "id": "world-first-class-l015-t007"
+        },
+        {
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "world-first-class-l015-t008"
+        },
+        {
+          "text": "趁",
+          "phonetic": "than3",
+          "near": "贪",
+          "id": "world-first-class-l015-t009"
+        },
+        {
+          "text": "少",
+          "phonetic": "siau3",
+          "near": "萧",
+          "id": "world-first-class-l015-t010"
+        },
+        {
+          "text": "年",
+          "phonetic": "lian5",
+          "near": "连",
+          "id": "world-first-class-l015-t011"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l015-t012"
+        }
+      ],
+      "id": "world-first-class-l015"
+    },
+    {
+      "tokens": [
+        {
+          "text": "求",
+          "phonetic": "kiu5",
+          "near": "究",
+          "id": "world-first-class-l016-t001"
+        },
+        {
+          "text": "名",
+          "phonetic": "bing5",
+          "near": "兵",
+          "id": "world-first-class-l016-t002"
+        },
+        {
+          "text": "利",
+          "phonetic": "li7",
+          "near": "里",
+          "id": "world-first-class-l016-t003"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "world-first-class-l016-t004"
+        },
+        {
+          "text": "了",
+          "phonetic": "liau2",
+          "near": "廖",
+          "id": "world-first-class-l016-t005"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l016-t006"
+        }
+      ],
+      "id": "world-first-class-l016"
+    },
+    {
+      "tokens": [
+        {
+          "text": "千",
+          "phonetic": "tshian1",
+          "near": "千",
+          "id": "world-first-class-l017-t001"
+        },
+        {
+          "text": "金",
+          "phonetic": "kim1",
+          "near": "金",
+          "id": "world-first-class-l017-t002"
+        },
+        {
+          "text": "難",
+          "phonetic": "lan5",
+          "near": "兰",
+          "id": "world-first-class-l017-t003"
+        },
+        {
+          "text": "買",
+          "phonetic": "be2",
+          "near": "北",
+          "id": "world-first-class-l017-t004"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "world-first-class-l017-t005"
+        },
+        {
+          "text": "人",
+          "phonetic": "jin5",
+          "near": "今",
+          "id": "world-first-class-l017-t006"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "world-first-class-l017-t007"
+        }
+      ],
+      "id": "world-first-class-l017"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "jin5",
+          "near": "今",
+          "id": "world-first-class-l018-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "world-first-class-l018-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "world-first-class-l018-t003"
+        },
+        {
+          "text": "風",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "world-first-class-l018-t004"
+        },
+        {
+          "text": "景",
+          "phonetic": "king2",
+          "near": "更",
+          "id": "world-first-class-l018-t005"
+        },
+        {
+          "text": "親",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "world-first-class-l018-t006"
+        },
+        {
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔",
+          "id": "world-first-class-l018-t007"
+        },
+        {
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "大",
+          "id": "world-first-class-l018-t008"
+        },
+        {
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海",
+          "id": "world-first-class-l018-t009"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "world-first-class-l018-t010"
+        },
+        {
+          "text": "風",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "world-first-class-l018-t011"
+        },
+        {
+          "text": "湧",
+          "phonetic": "ing2",
+          "near": "英",
+          "id": "world-first-class-l018-t012"
+        }
+      ],
+      "id": "world-first-class-l018"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l019-t001"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l019-t002"
+        },
+        {
+          "text": "猛",
+          "phonetic": "bing2",
+          "near": "丙",
+          "id": "world-first-class-l019-t003"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l019-t004"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l019-t005"
+        },
+        {
+          "text": "平",
+          "phonetic": "ping5",
+          "near": "平",
+          "id": "world-first-class-l019-t006"
+        }
+      ],
+      "id": "world-first-class-l019"
+    },
+    {
+      "tokens": [
+        {
+          "text": "親",
+          "phonetic": "tshin1",
+          "near": "亲",
+          "id": "world-first-class-l020-t001"
+        },
+        {
+          "text": "愛",
+          "phonetic": "ai3",
+          "near": "爱",
+          "id": "world-first-class-l020-t002"
+        },
+        {
+          "text": "朋",
+          "phonetic": "ping5",
+          "near": "平",
+          "id": "world-first-class-l020-t003"
+        },
+        {
+          "text": "友",
+          "phonetic": "iu2",
+          "near": "优",
+          "id": "world-first-class-l020-t004"
+        },
+        {
+          "text": "你",
+          "phonetic": "li2",
+          "near": "里",
+          "id": "world-first-class-l020-t005"
+        },
+        {
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "world-first-class-l020-t006"
+        },
+        {
+          "text": "小",
+          "phonetic": "sio2",
+          "near": "消",
+          "id": "world-first-class-l020-t007"
+        },
+        {
+          "text": "心",
+          "phonetic": "sim1",
+          "near": "心",
+          "id": "world-first-class-l020-t008"
+        }
+      ],
+      "id": "world-first-class-l020"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "jin5",
+          "near": "今",
+          "id": "world-first-class-l021-t001"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "world-first-class-l021-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "world-first-class-l021-t003"
+        },
+        {
+          "text": "環",
+          "phonetic": "khuan5",
+          "near": "宽",
+          "id": "world-first-class-l021-t004"
+        },
+        {
+          "text": "境",
+          "phonetic": "king2",
+          "near": "更",
+          "id": "world-first-class-l021-t005"
+        },
+        {
+          "text": "乞",
+          "phonetic": "khit4",
+          "near": "气",
+          "id": "world-first-class-l021-t006"
+        },
+        {
+          "text": "食",
+          "phonetic": "tsiah8",
+          "near": "家",
+          "id": "world-first-class-l021-t007"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "world-first-class-l021-t008"
+        },
+        {
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶",
+          "id": "world-first-class-l021-t009"
+        },
+        {
+          "text": "出",
+          "phonetic": "tshut4",
+          "near": "出",
+          "id": "world-first-class-l021-t010"
+        },
+        {
+          "text": "頭",
+          "phonetic": "thau5",
+          "near": "偷",
+          "id": "world-first-class-l021-t011"
+        },
+        {
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "天",
+          "id": "world-first-class-l021-t012"
+        }
+      ],
+      "id": "world-first-class-l021"
+    },
+    {
+      "tokens": [
+        {
+          "text": "莫",
+          "phonetic": "mai3",
+          "near": "麦",
+          "id": "world-first-class-l022-t001"
+        },
+        {
+          "text": "怨",
+          "phonetic": "uan3",
+          "near": "冤",
+          "id": "world-first-class-l022-t002"
+        },
+        {
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "天",
+          "id": "world-first-class-l022-t003"
+        },
+        {
+          "text": "莫",
+          "phonetic": "mai3",
+          "near": "麦",
+          "id": "world-first-class-l022-t004"
+        },
+        {
+          "text": "尤",
+          "phonetic": "iu5",
+          "near": "油",
+          "id": "world-first-class-l022-t005"
+        },
+        {
+          "text": "人",
+          "phonetic": "jin5",
+          "near": "今",
+          "id": "world-first-class-l022-t006"
+        }
+      ],
+      "id": "world-first-class-l022"
+    },
+    {
+      "tokens": [
+        {
+          "text": "命",
+          "phonetic": "mia7",
+          "near": "明",
+          "id": "world-first-class-l023-t001"
+        },
+        {
+          "text": "順",
+          "phonetic": "sun7",
+          "near": "孙",
+          "id": "world-first-class-l023-t002"
+        },
+        {
+          "text": "命",
+          "phonetic": "mia7",
+          "near": "明",
+          "id": "world-first-class-l023-t003"
+        },
+        {
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派",
+          "id": "world-first-class-l023-t004"
+        },
+        {
+          "text": "攏",
+          "phonetic": "long2",
+          "near": "隆",
+          "id": "world-first-class-l023-t005"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l023-t006"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "world-first-class-l023-t007"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "world-first-class-l023-t008"
+        }
+      ],
+      "id": "world-first-class-l023"
+    },
+    {
+      "tokens": [
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "world-first-class-l024-t001"
+        },
+        {
+          "text": "杯",
+          "phonetic": "pue1",
+          "near": "陪",
+          "id": "world-first-class-l024-t002"
+        },
+        {
+          "text": "酒",
+          "phonetic": "tsiu2",
+          "near": "酒",
+          "id": "world-first-class-l024-t003"
+        },
+        {
+          "text": "二",
+          "phonetic": "ji7",
+          "near": "姨",
+          "id": "world-first-class-l024-t004"
+        },
+        {
+          "text": "角",
+          "phonetic": "kak4",
+          "near": "嘎",
+          "id": "world-first-class-l024-t005"
+        },
+        {
+          "text": "銀",
+          "phonetic": "gin5",
+          "near": "根",
+          "id": "world-first-class-l024-t006"
+        }
+      ],
+      "id": "world-first-class-l024"
+    },
+    {
+      "tokens": [
+        {
+          "text": "三",
+          "phonetic": "sann1",
+          "near": "三",
+          "id": "world-first-class-l025-t001"
+        },
+        {
+          "text": "不",
+          "phonetic": "put4",
+          "near": "不",
+          "id": "world-first-class-l025-t002"
+        },
+        {
+          "text": "五",
+          "phonetic": "goo7",
+          "near": "古",
+          "id": "world-first-class-l025-t003"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l025-t004"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "world-first-class-l025-t005"
+        },
+        {
+          "text": "來",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "world-first-class-l025-t006"
+        },
+        {
+          "text": "湊",
+          "phonetic": "tshau3",
+          "near": "操",
+          "id": "world-first-class-l025-t007"
+        },
+        {
+          "text": "陣",
+          "phonetic": "tsun7",
+          "near": "尊",
+          "id": "world-first-class-l025-t008"
+        }
+      ],
+      "id": "world-first-class-l025"
+    },
+    {
+      "tokens": [
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "world-first-class-l026-t001"
+        },
+        {
+          "text": "要",
+          "phonetic": "beh4",
+          "near": "北",
+          "id": "world-first-class-l026-t002"
+        },
+        {
+          "text": "講",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "world-first-class-l026-t003"
+        },
+        {
+          "text": "博",
+          "phonetic": "phah4",
+          "near": "怕",
+          "id": "world-first-class-l026-t004"
+        },
+        {
+          "text": "感",
+          "phonetic": "kam2",
+          "near": "敢",
+          "id": "world-first-class-l026-t005"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "world-first-class-l026-t006"
+        }
+      ],
+      "id": "world-first-class-l026"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "world-first-class-l027-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l027-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "se3",
+          "near": "世",
+          "id": "world-first-class-l027-t003"
+        },
+        {
+          "text": "界",
+          "phonetic": "kai3",
+          "near": "改",
+          "id": "world-first-class-l027-t004"
+        },
+        {
+          "text": "第",
+          "phonetic": "te7",
+          "near": "得",
+          "id": "world-first-class-l027-t005"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "world-first-class-l027-t006"
+        },
+        {
+          "text": "等",
+          "phonetic": "ting2",
+          "near": "顶",
+          "id": "world-first-class-l027-t007"
+        }
+      ],
+      "id": "world-first-class-l027"
+    },
+    {
+      "tokens": [
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l028-t001"
+        },
+        {
+          "text": "緣",
+          "phonetic": "ian5",
+          "near": "言",
+          "id": "world-first-class-l028-t002"
+        },
+        {
+          "text": "份",
+          "phonetic": "hun7",
+          "near": "昏",
+          "id": "world-first-class-l028-t003"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l028-t004"
+        },
+        {
+          "text": "註",
+          "phonetic": "tsu3",
+          "near": "资",
+          "id": "world-first-class-l028-t005"
+        },
+        {
+          "text": "定",
+          "phonetic": "ting7",
+          "near": "定",
+          "id": "world-first-class-l028-t006"
+        }
+      ],
+      "id": "world-first-class-l028"
+    },
+    {
+      "tokens": [
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "world-first-class-l029-t001"
+        },
+        {
+          "text": "漢",
+          "phonetic": "han3",
+          "near": "憨",
+          "id": "world-first-class-l029-t002"
+        },
+        {
+          "text": "剖",
+          "phonetic": "phau2",
+          "near": "抛",
+          "id": "world-first-class-l029-t003"
+        },
+        {
+          "text": "腹",
+          "phonetic": "pak4",
+          "near": "巴",
+          "id": "world-first-class-l029-t004"
+        },
+        {
+          "text": "來",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "world-first-class-l029-t005"
+        },
+        {
+          "text": "參",
+          "phonetic": "tsham1",
+          "near": "参",
+          "id": "world-first-class-l029-t006"
+        },
+        {
+          "text": "見",
+          "phonetic": "kian3",
+          "near": "干",
+          "id": "world-first-class-l029-t007"
+        }
+      ],
+      "id": "world-first-class-l029"
+    },
+    {
+      "tokens": [
+        {
+          "text": "嘸",
+          "phonetic": "m7",
+          "near": "嗯",
+          "id": "world-first-class-l030-t001"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "world-first-class-l030-t002"
+        },
+        {
+          "text": "風",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "world-first-class-l030-t003"
+        },
+        {
+          "text": "嘸",
+          "phonetic": "m7",
+          "near": "嗯",
+          "id": "world-first-class-l030-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "world-first-class-l030-t005"
+        },
+        {
+          "text": "湧",
+          "phonetic": "ing2",
+          "near": "英",
+          "id": "world-first-class-l030-t006"
+        }
+      ],
+      "id": "world-first-class-l030"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l031-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "world-first-class-l031-t002"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l031-t003"
+        },
+        {
+          "text": "義",
+          "phonetic": "gi7",
+          "near": "给",
+          "id": "world-first-class-l031-t004"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "world-first-class-l031-t005"
+        },
+        {
+          "text": "兄",
+          "phonetic": "hiann1",
+          "near": "香",
+          "id": "world-first-class-l031-t006"
+        },
+        {
+          "text": "弟",
+          "phonetic": "ti7",
+          "near": "地",
+          "id": "world-first-class-l031-t007"
+        }
+      ],
+      "id": "world-first-class-l031"
+    },
+    {
+      "tokens": [
+        {
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七",
+          "id": "world-first-class-l032-t001"
+        },
+        {
+          "text": "杯",
+          "phonetic": "pue1",
+          "near": "陪",
+          "id": "world-first-class-l032-t002"
+        },
+        {
+          "text": "酒",
+          "phonetic": "tsiu2",
+          "near": "酒",
+          "id": "world-first-class-l032-t003"
+        },
+        {
+          "text": "二",
+          "phonetic": "ji7",
+          "near": "姨",
+          "id": "world-first-class-l032-t004"
+        },
+        {
+          "text": "角",
+          "phonetic": "kak4",
+          "near": "嘎",
+          "id": "world-first-class-l032-t005"
+        },
+        {
+          "text": "銀",
+          "phonetic": "gin5",
+          "near": "根",
+          "id": "world-first-class-l032-t006"
+        }
+      ],
+      "id": "world-first-class-l032"
+    },
+    {
+      "tokens": [
+        {
+          "text": "三",
+          "phonetic": "sann1",
+          "near": "三",
+          "id": "world-first-class-l033-t001"
+        },
+        {
+          "text": "不",
+          "phonetic": "put4",
+          "near": "不",
+          "id": "world-first-class-l033-t002"
+        },
+        {
+          "text": "五",
+          "phonetic": "goo7",
+          "near": "古",
+          "id": "world-first-class-l033-t003"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l033-t004"
+        },
+        {
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛",
+          "id": "world-first-class-l033-t005"
+        },
+        {
+          "text": "來",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "world-first-class-l033-t006"
+        },
+        {
+          "text": "湊",
+          "phonetic": "tshau3",
+          "near": "操",
+          "id": "world-first-class-l033-t007"
+        },
+        {
+          "text": "陣",
+          "phonetic": "tsun7",
+          "near": "尊",
+          "id": "world-first-class-l033-t008"
+        }
+      ],
+      "id": "world-first-class-l033"
+    },
+    {
+      "tokens": [
+        {
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那",
+          "id": "world-first-class-l034-t001"
+        },
+        {
+          "text": "要",
+          "phonetic": "beh4",
+          "near": "北",
+          "id": "world-first-class-l034-t002"
+        },
+        {
+          "text": "講",
+          "phonetic": "kong2",
+          "near": "空",
+          "id": "world-first-class-l034-t003"
+        },
+        {
+          "text": "博",
+          "phonetic": "phah4",
+          "near": "怕",
+          "id": "world-first-class-l034-t004"
+        },
+        {
+          "text": "感",
+          "phonetic": "kam2",
+          "near": "敢",
+          "id": "world-first-class-l034-t005"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "world-first-class-l034-t006"
+        }
+      ],
+      "id": "world-first-class-l034"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "gua2",
+          "near": "瓜",
+          "id": "world-first-class-l035-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l035-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "se3",
+          "near": "世",
+          "id": "world-first-class-l035-t003"
+        },
+        {
+          "text": "界",
+          "phonetic": "kai3",
+          "near": "改",
+          "id": "world-first-class-l035-t004"
+        },
+        {
+          "text": "第",
+          "phonetic": "te7",
+          "near": "得",
+          "id": "world-first-class-l035-t005"
+        },
+        {
+          "text": "一",
+          "phonetic": "it4",
+          "near": "一",
+          "id": "world-first-class-l035-t006"
+        },
+        {
+          "text": "等",
+          "phonetic": "ting2",
+          "near": "顶",
+          "id": "world-first-class-l035-t007"
+        }
+      ],
+      "id": "world-first-class-l035"
+    },
+    {
+      "tokens": [
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l036-t001"
+        },
+        {
+          "text": "緣",
+          "phonetic": "ian5",
+          "near": "言",
+          "id": "world-first-class-l036-t002"
+        },
+        {
+          "text": "份",
+          "phonetic": "hun7",
+          "near": "昏",
+          "id": "world-first-class-l036-t003"
+        },
+        {
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时",
+          "id": "world-first-class-l036-t004"
+        },
+        {
+          "text": "註",
+          "phonetic": "tsu3",
+          "near": "资",
+          "id": "world-first-class-l036-t005"
+        },
+        {
+          "text": "定",
+          "phonetic": "ting7",
+          "near": "定",
+          "id": "world-first-class-l036-t006"
+        }
+      ],
+      "id": "world-first-class-l036"
+    },
+    {
+      "tokens": [
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "world-first-class-l037-t001"
+        },
+        {
+          "text": "漢",
+          "phonetic": "han3",
+          "near": "憨",
+          "id": "world-first-class-l037-t002"
+        },
+        {
+          "text": "剖",
+          "phonetic": "phau2",
+          "near": "抛",
+          "id": "world-first-class-l037-t003"
+        },
+        {
+          "text": "腹",
+          "phonetic": "pak4",
+          "near": "巴",
+          "id": "world-first-class-l037-t004"
+        },
+        {
+          "text": "來",
+          "phonetic": "lai5",
+          "near": "来",
+          "id": "world-first-class-l037-t005"
+        },
+        {
+          "text": "參",
+          "phonetic": "tsham1",
+          "near": "参",
+          "id": "world-first-class-l037-t006"
+        },
+        {
+          "text": "見",
+          "phonetic": "kian3",
+          "near": "干",
+          "id": "world-first-class-l037-t007"
+        }
+      ],
+      "id": "world-first-class-l037"
+    },
+    {
+      "tokens": [
+        {
+          "text": "嘸",
+          "phonetic": "m7",
+          "near": "嗯",
+          "id": "world-first-class-l038-t001"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "world-first-class-l038-t002"
+        },
+        {
+          "text": "風",
+          "phonetic": "hong1",
+          "near": "轰",
+          "id": "world-first-class-l038-t003"
+        },
+        {
+          "text": "嘸",
+          "phonetic": "m7",
+          "near": "嗯",
+          "id": "world-first-class-l038-t004"
+        },
+        {
+          "text": "驚",
+          "phonetic": "kiann1",
+          "near": "姜",
+          "id": "world-first-class-l038-t005"
+        },
+        {
+          "text": "湧",
+          "phonetic": "ing2",
+          "near": "英",
+          "id": "world-first-class-l038-t006"
+        }
+      ],
+      "id": "world-first-class-l038"
+    },
+    {
+      "tokens": [
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l039-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "tsing5",
+          "near": "情",
+          "id": "world-first-class-l039-t002"
+        },
+        {
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌",
+          "id": "world-first-class-l039-t003"
+        },
+        {
+          "text": "義",
+          "phonetic": "gi7",
+          "near": "给",
+          "id": "world-first-class-l039-t004"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "world-first-class-l039-t005"
+        },
+        {
+          "text": "兄",
+          "phonetic": "hiann1",
+          "near": "香",
+          "id": "world-first-class-l039-t006"
+        },
+        {
+          "text": "弟",
+          "phonetic": "ti7",
+          "near": "地",
+          "id": "world-first-class-l039-t007"
+        }
+      ],
+      "id": "world-first-class-l039"
+    },
+    {
+      "tokens": [
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "world-first-class-l040-t001"
+        },
+        {
+          "text": "短",
+          "phonetic": "te2",
+          "near": "得",
+          "id": "world-first-class-l040-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶",
+          "id": "world-first-class-l040-t003"
+        },
+        {
+          "text": "光",
+          "phonetic": "kong1",
+          "near": "工",
+          "id": "world-first-class-l040-t004"
+        },
+        {
+          "text": "陰",
+          "phonetic": "im1",
+          "near": "音",
+          "id": "world-first-class-l040-t005"
+        },
+        {
+          "text": "七",
+          "phonetic": "tshit4",
+          "near": "七",
+          "id": "world-first-class-l040-t006"
+        },
+        {
+          "text": "桃",
+          "phonetic": "tho5",
+          "near": "逃",
+          "id": "world-first-class-l040-t007"
+        },
+        {
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢",
+          "id": "world-first-class-l040-t008"
+        },
+        {
+          "text": "趁",
+          "phonetic": "than3",
+          "near": "贪",
+          "id": "world-first-class-l040-t009"
+        },
+        {
+          "text": "少",
+          "phonetic": "siau3",
+          "near": "萧",
+          "id": "world-first-class-l040-t010"
+        },
+        {
+          "text": "年",
+          "phonetic": "lian5",
+          "near": "连",
+          "id": "world-first-class-l040-t011"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l040-t012"
+        }
+      ],
+      "id": "world-first-class-l040"
+    },
+    {
+      "tokens": [
+        {
+          "text": "求",
+          "phonetic": "kiu5",
+          "near": "究",
+          "id": "world-first-class-l041-t001"
+        },
+        {
+          "text": "名",
+          "phonetic": "bing5",
+          "near": "兵",
+          "id": "world-first-class-l041-t002"
+        },
+        {
+          "text": "利",
+          "phonetic": "li7",
+          "near": "里",
+          "id": "world-first-class-l041-t003"
+        },
+        {
+          "text": "無",
+          "phonetic": "bo5",
+          "near": "波",
+          "id": "world-first-class-l041-t004"
+        },
+        {
+          "text": "了",
+          "phonetic": "liau2",
+          "near": "廖",
+          "id": "world-first-class-l041-t005"
+        },
+        {
+          "text": "時",
+          "phonetic": "si5",
+          "near": "时",
+          "id": "world-first-class-l041-t006"
+        }
+      ],
+      "id": "world-first-class-l041"
+    },
+    {
+      "tokens": [
+        {
+          "text": "千",
+          "phonetic": "tshian1",
+          "near": "千",
+          "id": "world-first-class-l042-t001"
+        },
+        {
+          "text": "金",
+          "phonetic": "kim1",
+          "near": "金",
+          "id": "world-first-class-l042-t002"
+        },
+        {
+          "text": "難",
+          "phonetic": "lan5",
+          "near": "兰",
+          "id": "world-first-class-l042-t003"
+        },
+        {
+          "text": "買",
+          "phonetic": "be2",
+          "near": "北",
+          "id": "world-first-class-l042-t004"
+        },
+        {
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好",
+          "id": "world-first-class-l042-t005"
+        },
+        {
+          "text": "人",
+          "phonetic": "jin5",
+          "near": "今",
+          "id": "world-first-class-l042-t006"
+        },
+        {
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "world-first-class-l042-t007"
+        }
+      ],
+      "id": "world-first-class-l042"
+    }
+  ],
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": "用户提供",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  }
+}

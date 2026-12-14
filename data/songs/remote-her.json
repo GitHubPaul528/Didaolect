@@ -1,0 +1,2243 @@
+{
+  "id": "remote-her",
+  "title": "遥远的她",
+  "initial": "Y",
+  "artist": "张学友",
+  "language": "粤语",
+  "system": "粤拼 Jyutping",
+  "version": "1986年录音室版",
+  "album": "Amour / 遥远的她",
+  "cover": "/covers/remote-her.jpg",
+  "year": 1986,
+  "source": "Apple Music（版本信息）；翡翠粤语歌词（歌词与粤拼交叉校对）",
+  "url": "https://music.apple.com/us/album/amour-%E9%81%99%E9%81%A0%E7%9A%84%E5%A5%B9/1443314619",
+  "note": "按张学友1986年粤语录音室版标注；“听到”依演唱采用口语读音 teng1；入声韵尾与声调以粤拼为准。",
+  "lines": [
+    {
+      "tokens": [
+        {
+          "text": "讓",
+          "phonetic": "joeng6",
+          "near": "央",
+          "id": "remote-her-l001-t001"
+        },
+        {
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万",
+          "id": "remote-her-l001-t002"
+        },
+        {
+          "text": "風",
+          "phonetic": "fung1",
+          "near": "风",
+          "id": "remote-her-l001-t003"
+        },
+        {
+          "text": "輕",
+          "phonetic": "hing1",
+          "near": "兴",
+          "id": "remote-her-l001-t004"
+        },
+        {
+          "text": "輕",
+          "phonetic": "hing1",
+          "near": "兴",
+          "id": "remote-her-l001-t005"
+        },
+        {
+          "text": "吹",
+          "phonetic": "ceoi1",
+          "near": "崔",
+          "id": "remote-her-l001-t006"
+        },
+        {
+          "text": "送",
+          "phonetic": "sung3",
+          "near": "松",
+          "id": "remote-her-l001-t007"
+        },
+        {
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了",
+          "id": "remote-her-l001-t008"
+        },
+        {
+          "text": "落",
+          "phonetic": "lok6",
+          "near": "洛",
+          "id": "remote-her-l001-t009"
+        },
+        {
+          "text": "霞",
+          "phonetic": "haa4",
+          "near": "哈",
+          "id": "remote-her-l001-t010"
+        }
+      ],
+      "id": "remote-her-l001"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l002-t001"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "remote-her-l002-t002"
+        },
+        {
+          "text": "習",
+          "phonetic": "zaap6",
+          "near": "杂",
+          "id": "remote-her-l002-t003"
+        },
+        {
+          "text": "慣",
+          "phonetic": "gwaan3",
+          "near": "关",
+          "id": "remote-her-l002-t004"
+        },
+        {
+          "text": "每",
+          "phonetic": "mui5",
+          "near": "每",
+          "id": "remote-her-l002-t005"
+        },
+        {
+          "text": "個",
+          "phonetic": "go3",
+          "near": "哥",
+          "id": "remote-her-l002-t006"
+        },
+        {
+          "text": "傍",
+          "phonetic": "bong6",
+          "near": "帮",
+          "id": "remote-her-l002-t007"
+        },
+        {
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万",
+          "id": "remote-her-l002-t008"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "remote-her-l002-t009"
+        },
+        {
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商",
+          "id": "remote-her-l002-t010"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l002-t011"
+        }
+      ],
+      "id": "remote-her-l002"
+    },
+    {
+      "tokens": [
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "remote-her-l003-t001"
+        },
+        {
+          "text": "遠",
+          "phonetic": "jyun5",
+          "near": "冤",
+          "id": "remote-her-l003-t002"
+        },
+        {
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方",
+          "id": "remote-her-l003-t003"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l003-t004"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l003-t005"
+        },
+        {
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "remote-her-l003-t006"
+        },
+        {
+          "text": "刻",
+          "phonetic": "hak1",
+          "near": "黑",
+          "id": "remote-her-l003-t007"
+        },
+        {
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可",
+          "id": "remote-her-l003-t008"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "remote-her-l003-t009"
+        },
+        {
+          "text": "道",
+          "phonetic": "dou6",
+          "near": "都",
+          "id": "remote-her-l003-t010"
+        }
+      ],
+      "id": "remote-her-l003"
+    },
+    {
+      "tokens": [
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "remote-her-l004-t001"
+        },
+        {
+          "text": "段",
+          "phonetic": "dyun6",
+          "near": "端",
+          "id": "remote-her-l004-t002"
+        },
+        {
+          "text": "情",
+          "phonetic": "cing4",
+          "near": "情",
+          "id": "remote-her-l004-t003"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "remote-her-l004-t004"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l004-t005"
+        },
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "remote-her-l004-t006"
+        },
+        {
+          "text": "始",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "remote-her-l004-t007"
+        },
+        {
+          "text": "終",
+          "phonetic": "zung1",
+          "near": "中",
+          "id": "remote-her-l004-t008"
+        },
+        {
+          "text": "記",
+          "phonetic": "gei3",
+          "near": "给",
+          "id": "remote-her-l004-t009"
+        },
+        {
+          "text": "掛",
+          "phonetic": "gwaa3",
+          "near": "挂",
+          "id": "remote-her-l004-t010"
+        }
+      ],
+      "id": "remote-her-l004"
+    },
+    {
+      "tokens": [
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "remote-her-l005-t001"
+        },
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "remote-her-l005-t002"
+        },
+        {
+          "text": "半",
+          "phonetic": "bun3",
+          "near": "本",
+          "id": "remote-her-l005-t003"
+        },
+        {
+          "text": "山",
+          "phonetic": "saan1",
+          "near": "山",
+          "id": "remote-her-l005-t004"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "那",
+          "id": "remote-her-l005-t005"
+        },
+        {
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天",
+          "id": "remote-her-l005-t006"
+        }
+      ],
+      "id": "remote-her-l005"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l006-t001"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "remote-her-l006-t002"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l006-t003"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "remote-her-l006-t004"
+        },
+        {
+          "text": "快",
+          "phonetic": "faai3",
+          "near": "快",
+          "id": "remote-her-l006-t005"
+        },
+        {
+          "text": "將",
+          "phonetic": "zoeng1",
+          "near": "将",
+          "id": "remote-her-l006-t006"
+        },
+        {
+          "text": "要",
+          "phonetic": "jiu3",
+          "near": "腰",
+          "id": "remote-her-l006-t007"
+        },
+        {
+          "text": "別",
+          "phonetic": "bit6",
+          "near": "别",
+          "id": "remote-her-l006-t008"
+        },
+        {
+          "text": "離",
+          "phonetic": "lei4",
+          "near": "离",
+          "id": "remote-her-l006-t009"
+        },
+        {
+          "text": "沒",
+          "phonetic": "mut6",
+          "near": "木",
+          "id": "remote-her-l006-t010"
+        },
+        {
+          "text": "說",
+          "phonetic": "syut3",
+          "near": "说",
+          "id": "remote-her-l006-t011"
+        },
+        {
+          "text": "話",
+          "phonetic": "waa6",
+          "near": "哇",
+          "id": "remote-her-l006-t012"
+        }
+      ],
+      "id": "remote-her-l006"
+    },
+    {
+      "tokens": [
+        {
+          "text": "望",
+          "phonetic": "mong6",
+          "near": "望",
+          "id": "remote-her-l007-t001"
+        },
+        {
+          "text": "向",
+          "phonetic": "hoeng3",
+          "near": "香",
+          "id": "remote-her-l007-t002"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l007-t003"
+        },
+        {
+          "text": "卻",
+          "phonetic": "koek3",
+          "near": "阔",
+          "id": "remote-her-l007-t004"
+        },
+        {
+          "text": "聽",
+          "phonetic": "teng1",
+          "near": "听",
+          "id": "remote-her-l007-t005"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "remote-her-l007-t006"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l007-t007"
+        },
+        {
+          "text": "說",
+          "phonetic": "syut3",
+          "near": "说",
+          "id": "remote-her-l007-t008"
+        }
+      ],
+      "id": "remote-her-l007"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "remote-her-l008-t001"
+        },
+        {
+          "text": "要",
+          "phonetic": "jiu3",
+          "near": "腰",
+          "id": "remote-her-l008-t002"
+        },
+        {
+          "text": "相",
+          "phonetic": "soeng1",
+          "near": "商",
+          "id": "remote-her-l008-t003"
+        },
+        {
+          "text": "約",
+          "phonetic": "joek3",
+          "near": "约",
+          "id": "remote-her-l008-t004"
+        },
+        {
+          "text": "縱",
+          "phonetic": "zung3",
+          "near": "中",
+          "id": "remote-her-l008-t005"
+        },
+        {
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时",
+          "id": "remote-her-l008-t006"
+        },
+        {
+          "text": "分",
+          "phonetic": "fan1",
+          "near": "分",
+          "id": "remote-her-l008-t007"
+        },
+        {
+          "text": "隔",
+          "phonetic": "gaak3",
+          "near": "格",
+          "id": "remote-her-l008-t008"
+        }
+      ],
+      "id": "remote-her-l008"
+    },
+    {
+      "tokens": [
+        {
+          "text": "相",
+          "phonetic": "soeng1",
+          "near": "商",
+          "id": "remote-her-l009-t001"
+        },
+        {
+          "text": "愛",
+          "phonetic": "oi3",
+          "near": "爱",
+          "id": "remote-her-l009-t002"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "remote-her-l009-t003"
+        },
+        {
+          "text": "會",
+          "phonetic": "wui5",
+          "near": "回",
+          "id": "remote-her-l009-t004"
+        },
+        {
+          "text": "害",
+          "phonetic": "hoi6",
+          "near": "海",
+          "id": "remote-her-l009-t005"
+        },
+        {
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕",
+          "id": "remote-her-l009-t006"
+        }
+      ],
+      "id": "remote-her-l009"
+    },
+    {
+      "tokens": [
+        {
+          "text": "遙",
+          "phonetic": "jiu4",
+          "near": "腰",
+          "id": "remote-her-l010-t001"
+        },
+        {
+          "text": "遙",
+          "phonetic": "jiu4",
+          "near": "腰",
+          "id": "remote-her-l010-t002"
+        },
+        {
+          "text": "萬",
+          "phonetic": "maan6",
+          "near": "万",
+          "id": "remote-her-l010-t003"
+        },
+        {
+          "text": "里",
+          "phonetic": "lei5",
+          "near": "离",
+          "id": "remote-her-l010-t004"
+        },
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "remote-her-l010-t005"
+        },
+        {
+          "text": "聲",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "remote-her-l010-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "remote-her-l010-t007"
+        },
+        {
+          "text": "否",
+          "phonetic": "fau2",
+          "near": "否",
+          "id": "remote-her-l010-t008"
+        },
+        {
+          "text": "偏",
+          "phonetic": "pin1",
+          "near": "偏",
+          "id": "remote-her-l010-t009"
+        },
+        {
+          "text": "差",
+          "phonetic": "caa1",
+          "near": "差",
+          "id": "remote-her-l010-t010"
+        }
+      ],
+      "id": "remote-her-l010"
+    },
+    {
+      "tokens": [
+        {
+          "text": "正",
+          "phonetic": "zing3",
+          "near": "正",
+          "id": "remote-her-l011-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "remote-her-l011-t002"
+        },
+        {
+          "text": "讓",
+          "phonetic": "joeng6",
+          "near": "央",
+          "id": "remote-her-l011-t003"
+        },
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "remote-her-l011-t004"
+        },
+        {
+          "text": "愛",
+          "phonetic": "oi3",
+          "near": "爱",
+          "id": "remote-her-l011-t005"
+        },
+        {
+          "text": "試",
+          "phonetic": "si3",
+          "near": "时",
+          "id": "remote-her-l011-t006"
+        },
+        {
+          "text": "出",
+          "phonetic": "ceot1",
+          "near": "出",
+          "id": "remote-her-l011-t007"
+        },
+        {
+          "text": "真",
+          "phonetic": "zan1",
+          "near": "真",
+          "id": "remote-her-l011-t008"
+        },
+        {
+          "text": "與",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "remote-her-l011-t009"
+        },
+        {
+          "text": "假",
+          "phonetic": "gaa2",
+          "near": "嘎",
+          "id": "remote-her-l011-t010"
+        }
+      ],
+      "id": "remote-her-l011"
+    },
+    {
+      "tokens": [
+        {
+          "text": "遙",
+          "phonetic": "jiu4",
+          "near": "腰",
+          "id": "remote-her-l012-t001"
+        },
+        {
+          "text": "遠",
+          "phonetic": "jyun5",
+          "near": "冤",
+          "id": "remote-her-l012-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l012-t003"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l012-t004"
+        },
+        {
+          "text": "仿",
+          "phonetic": "fong2",
+          "near": "方",
+          "id": "remote-her-l012-t005"
+        },
+        {
+          "text": "佛",
+          "phonetic": "fat1",
+          "near": "佛",
+          "id": "remote-her-l012-t006"
+        },
+        {
+          "text": "借",
+          "phonetic": "ze3",
+          "near": "姐",
+          "id": "remote-her-l012-t007"
+        },
+        {
+          "text": "風",
+          "phonetic": "fung1",
+          "near": "风",
+          "id": "remote-her-l012-t008"
+        },
+        {
+          "text": "聲",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "remote-her-l012-t009"
+        },
+        {
+          "text": "跟",
+          "phonetic": "gan1",
+          "near": "根",
+          "id": "remote-her-l012-t010"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l012-t011"
+        },
+        {
+          "text": "話",
+          "phonetic": "waa6",
+          "near": "哇",
+          "id": "remote-her-l012-t012"
+        }
+      ],
+      "id": "remote-her-l012"
+    },
+    {
+      "tokens": [
+        {
+          "text": "熱",
+          "phonetic": "jit6",
+          "near": "吉",
+          "id": "remote-her-l013-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "cing4",
+          "near": "情",
+          "id": "remote-her-l013-t002"
+        },
+        {
+          "text": "若",
+          "phonetic": "joek6",
+          "near": "约",
+          "id": "remote-her-l013-t003"
+        },
+        {
+          "text": "無",
+          "phonetic": "mou4",
+          "near": "毛",
+          "id": "remote-her-l013-t004"
+        },
+        {
+          "text": "變",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "remote-her-l013-t005"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "那",
+          "id": "remote-her-l013-t006"
+        },
+        {
+          "text": "管",
+          "phonetic": "gun2",
+          "near": "管",
+          "id": "remote-her-l013-t007"
+        },
+        {
+          "text": "它",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l013-t008"
+        },
+        {
+          "text": "滄",
+          "phonetic": "cong1",
+          "near": "仓",
+          "id": "remote-her-l013-t009"
+        },
+        {
+          "text": "桑",
+          "phonetic": "song1",
+          "near": "桑",
+          "id": "remote-her-l013-t010"
+        },
+        {
+          "text": "變",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "remote-her-l013-t011"
+        },
+        {
+          "text": "化",
+          "phonetic": "faa3",
+          "near": "发",
+          "id": "remote-her-l013-t012"
+        }
+      ],
+      "id": "remote-her-l013"
+    },
+    {
+      "tokens": [
+        {
+          "text": "但",
+          "phonetic": "daan6",
+          "near": "但",
+          "id": "remote-her-l014-t001"
+        },
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "remote-her-l014-t002"
+        },
+        {
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天",
+          "id": "remote-her-l014-t003"
+        },
+        {
+          "text": "收",
+          "phonetic": "sau1",
+          "near": "收",
+          "id": "remote-her-l014-t004"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "remote-her-l014-t005"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l014-t006"
+        },
+        {
+          "text": "爸",
+          "phonetic": "baa1",
+          "near": "把",
+          "id": "remote-her-l014-t007"
+        },
+        {
+          "text": "爸",
+          "phonetic": "baa1",
+          "near": "把",
+          "id": "remote-her-l014-t008"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l014-t009"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "remote-her-l014-t010"
+        },
+        {
+          "text": "封",
+          "phonetic": "fung1",
+          "near": "风",
+          "id": "remote-her-l014-t011"
+        },
+        {
+          "text": "信",
+          "phonetic": "seon3",
+          "near": "森",
+          "id": "remote-her-l014-t012"
+        }
+      ],
+      "id": "remote-her-l014"
+    },
+    {
+      "tokens": [
+        {
+          "text": "信",
+          "phonetic": "seon3",
+          "near": "森",
+          "id": "remote-her-l015-t001"
+        },
+        {
+          "text": "裡",
+          "phonetic": "leoi5",
+          "near": "雷",
+          "id": "remote-her-l015-t002"
+        },
+        {
+          "text": "面",
+          "phonetic": "min6",
+          "near": "棉",
+          "id": "remote-her-l015-t003"
+        },
+        {
+          "text": "說",
+          "phonetic": "syut3",
+          "near": "说",
+          "id": "remote-her-l015-t004"
+        },
+        {
+          "text": "血",
+          "phonetic": "hyut3",
+          "near": "喝",
+          "id": "remote-her-l015-t005"
+        },
+        {
+          "text": "癌",
+          "phonetic": "ngaam4",
+          "near": "昂",
+          "id": "remote-her-l015-t006"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "remote-her-l015-t007"
+        },
+        {
+          "text": "帶",
+          "phonetic": "daai3",
+          "near": "大",
+          "id": "remote-her-l015-t008"
+        },
+        {
+          "text": "走",
+          "phonetic": "zau2",
+          "near": "走",
+          "id": "remote-her-l015-t009"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l015-t010"
+        }
+      ],
+      "id": "remote-her-l015"
+    },
+    {
+      "tokens": [
+        {
+          "text": "但",
+          "phonetic": "daan6",
+          "near": "但",
+          "id": "remote-her-l016-t001"
+        },
+        {
+          "text": "覺",
+          "phonetic": "gok3",
+          "near": "郭",
+          "id": "remote-her-l016-t002"
+        },
+        {
+          "text": "得",
+          "phonetic": "dak1",
+          "near": "德",
+          "id": "remote-her-l016-t003"
+        },
+        {
+          "text": "空",
+          "phonetic": "hung1",
+          "near": "轰",
+          "id": "remote-her-l016-t004"
+        },
+        {
+          "text": "虛",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "remote-her-l016-t005"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l016-t006"
+        },
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "remote-her-l016-t007"
+        },
+        {
+          "text": "仿",
+          "phonetic": "fong2",
+          "near": "方",
+          "id": "remote-her-l016-t008"
+        },
+        {
+          "text": "佛",
+          "phonetic": "fat1",
+          "near": "佛",
+          "id": "remote-her-l016-t009"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "remote-her-l016-t010"
+        },
+        {
+          "text": "僵",
+          "phonetic": "goeng1",
+          "near": "姜",
+          "id": "remote-her-l016-t011"
+        },
+        {
+          "text": "化",
+          "phonetic": "faa3",
+          "near": "发",
+          "id": "remote-her-l016-t012"
+        }
+      ],
+      "id": "remote-her-l016"
+    },
+    {
+      "tokens": [
+        {
+          "text": "過",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "remote-her-l017-t001"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "remote-her-l017-t002"
+        },
+        {
+          "text": "事",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "remote-her-l017-t003"
+        },
+        {
+          "text": "像",
+          "phonetic": "zoeng6",
+          "near": "将",
+          "id": "remote-her-l017-t004"
+        },
+        {
+          "text": "炮",
+          "phonetic": "paau3",
+          "near": "抛",
+          "id": "remote-her-l017-t005"
+        },
+        {
+          "text": "彈",
+          "phonetic": "daan6",
+          "near": "但",
+          "id": "remote-her-l017-t006"
+        },
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "remote-her-l017-t007"
+        },
+        {
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中",
+          "id": "remote-her-l017-t008"
+        },
+        {
+          "text": "爆",
+          "phonetic": "baau3",
+          "near": "包",
+          "id": "remote-her-l017-t009"
+        },
+        {
+          "text": "炸",
+          "phonetic": "zaa3",
+          "near": "渣",
+          "id": "remote-her-l017-t010"
+        }
+      ],
+      "id": "remote-her-l017"
+    },
+    {
+      "tokens": [
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "remote-her-l018-t001"
+        },
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "remote-her-l018-t002"
+        },
+        {
+          "text": "半",
+          "phonetic": "bun3",
+          "near": "本",
+          "id": "remote-her-l018-t003"
+        },
+        {
+          "text": "山",
+          "phonetic": "saan1",
+          "near": "山",
+          "id": "remote-her-l018-t004"
+        },
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "remote-her-l018-t005"
+        },
+        {
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天",
+          "id": "remote-her-l018-t006"
+        }
+      ],
+      "id": "remote-her-l018"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l019-t001"
+        },
+        {
+          "text": "悲",
+          "phonetic": "bei1",
+          "near": "悲",
+          "id": "remote-her-l019-t002"
+        },
+        {
+          "text": "痛",
+          "phonetic": "tung3",
+          "near": "通",
+          "id": "remote-her-l019-t003"
+        },
+        {
+          "text": "悲",
+          "phonetic": "bei1",
+          "near": "悲",
+          "id": "remote-her-l019-t004"
+        },
+        {
+          "text": "痛",
+          "phonetic": "tung3",
+          "near": "通",
+          "id": "remote-her-l019-t005"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "remote-her-l019-t006"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "remote-her-l019-t007"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "remote-her-l019-t008"
+        },
+        {
+          "text": "胡",
+          "phonetic": "wu4",
+          "near": "胡",
+          "id": "remote-her-l019-t009"
+        },
+        {
+          "text": "亂",
+          "phonetic": "lyun6",
+          "near": "联",
+          "id": "remote-her-l019-t010"
+        },
+        {
+          "text": "說",
+          "phonetic": "syut3",
+          "near": "说",
+          "id": "remote-her-l019-t011"
+        },
+        {
+          "text": "話",
+          "phonetic": "waa6",
+          "near": "哇",
+          "id": "remote-her-l019-t012"
+        }
+      ],
+      "id": "remote-her-l019"
+    },
+    {
+      "tokens": [
+        {
+          "text": "夜",
+          "phonetic": "je6",
+          "near": "夜",
+          "id": "remote-her-l020-t001"
+        },
+        {
+          "text": "雨",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "remote-her-l020-t002"
+        },
+        {
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中",
+          "id": "remote-her-l020-t003"
+        },
+        {
+          "text": "似",
+          "phonetic": "ci5",
+          "near": "次",
+          "id": "remote-her-l020-t004"
+        },
+        {
+          "text": "聽",
+          "phonetic": "teng1",
+          "near": "听",
+          "id": "remote-her-l020-t005"
+        },
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "remote-her-l020-t006"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l020-t007"
+        },
+        {
+          "text": "說",
+          "phonetic": "syut3",
+          "near": "说",
+          "id": "remote-her-l020-t008"
+        }
+      ],
+      "id": "remote-her-l020"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "remote-her-l021-t001"
+        },
+        {
+          "text": "要",
+          "phonetic": "jiu3",
+          "near": "腰",
+          "id": "remote-her-l021-t002"
+        },
+        {
+          "text": "相",
+          "phonetic": "soeng1",
+          "near": "商",
+          "id": "remote-her-l021-t003"
+        },
+        {
+          "text": "約",
+          "phonetic": "joek3",
+          "near": "约",
+          "id": "remote-her-l021-t004"
+        },
+        {
+          "text": "縱",
+          "phonetic": "zung3",
+          "near": "中",
+          "id": "remote-her-l021-t005"
+        },
+        {
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时",
+          "id": "remote-her-l021-t006"
+        },
+        {
+          "text": "分",
+          "phonetic": "fan1",
+          "near": "分",
+          "id": "remote-her-l021-t007"
+        },
+        {
+          "text": "隔",
+          "phonetic": "gaak3",
+          "near": "格",
+          "id": "remote-her-l021-t008"
+        }
+      ],
+      "id": "remote-her-l021"
+    },
+    {
+      "tokens": [
+        {
+          "text": "相",
+          "phonetic": "soeng1",
+          "near": "商",
+          "id": "remote-her-l022-t001"
+        },
+        {
+          "text": "愛",
+          "phonetic": "oi3",
+          "near": "爱",
+          "id": "remote-her-l022-t002"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "remote-her-l022-t003"
+        },
+        {
+          "text": "會",
+          "phonetic": "wui5",
+          "near": "回",
+          "id": "remote-her-l022-t004"
+        },
+        {
+          "text": "害",
+          "phonetic": "hoi6",
+          "near": "海",
+          "id": "remote-her-l022-t005"
+        },
+        {
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕",
+          "id": "remote-her-l022-t006"
+        }
+      ],
+      "id": "remote-her-l022"
+    },
+    {
+      "tokens": [
+        {
+          "text": "人",
+          "phonetic": "jan4",
+          "near": "人",
+          "id": "remote-her-l023-t001"
+        },
+        {
+          "text": "無",
+          "phonetic": "mou4",
+          "near": "毛",
+          "id": "remote-her-l023-t002"
+        },
+        {
+          "text": "覓",
+          "phonetic": "mik6",
+          "near": "咪",
+          "id": "remote-her-l023-t003"
+        },
+        {
+          "text": "處",
+          "phonetic": "cyu3",
+          "near": "处",
+          "id": "remote-her-l023-t004"
+        },
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "remote-her-l023-t005"
+        },
+        {
+          "text": "聲",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "remote-her-l023-t006"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "remote-her-l023-t007"
+        },
+        {
+          "text": "否",
+          "phonetic": "fau2",
+          "near": "否",
+          "id": "remote-her-l023-t008"
+        },
+        {
+          "text": "偏",
+          "phonetic": "pin1",
+          "near": "偏",
+          "id": "remote-her-l023-t009"
+        },
+        {
+          "text": "差",
+          "phonetic": "caa1",
+          "near": "差",
+          "id": "remote-her-l023-t010"
+        }
+      ],
+      "id": "remote-her-l023"
+    },
+    {
+      "tokens": [
+        {
+          "text": "正",
+          "phonetic": "zing3",
+          "near": "正",
+          "id": "remote-her-l024-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "remote-her-l024-t002"
+        },
+        {
+          "text": "讓",
+          "phonetic": "joeng6",
+          "near": "央",
+          "id": "remote-her-l024-t003"
+        },
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "remote-her-l024-t004"
+        },
+        {
+          "text": "愛",
+          "phonetic": "oi3",
+          "near": "爱",
+          "id": "remote-her-l024-t005"
+        },
+        {
+          "text": "試",
+          "phonetic": "si3",
+          "near": "时",
+          "id": "remote-her-l024-t006"
+        },
+        {
+          "text": "出",
+          "phonetic": "ceot1",
+          "near": "出",
+          "id": "remote-her-l024-t007"
+        },
+        {
+          "text": "真",
+          "phonetic": "zan1",
+          "near": "真",
+          "id": "remote-her-l024-t008"
+        },
+        {
+          "text": "與",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "remote-her-l024-t009"
+        },
+        {
+          "text": "假",
+          "phonetic": "gaa2",
+          "near": "嘎",
+          "id": "remote-her-l024-t010"
+        }
+      ],
+      "id": "remote-her-l024"
+    },
+    {
+      "tokens": [
+        {
+          "text": "遙",
+          "phonetic": "jiu4",
+          "near": "腰",
+          "id": "remote-her-l025-t001"
+        },
+        {
+          "text": "遠",
+          "phonetic": "jyun5",
+          "near": "冤",
+          "id": "remote-her-l025-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l025-t003"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l025-t004"
+        },
+        {
+          "text": "仿",
+          "phonetic": "fong2",
+          "near": "方",
+          "id": "remote-her-l025-t005"
+        },
+        {
+          "text": "佛",
+          "phonetic": "fat1",
+          "near": "佛",
+          "id": "remote-her-l025-t006"
+        },
+        {
+          "text": "借",
+          "phonetic": "ze3",
+          "near": "姐",
+          "id": "remote-her-l025-t007"
+        },
+        {
+          "text": "風",
+          "phonetic": "fung1",
+          "near": "风",
+          "id": "remote-her-l025-t008"
+        },
+        {
+          "text": "聲",
+          "phonetic": "sing1",
+          "near": "星",
+          "id": "remote-her-l025-t009"
+        },
+        {
+          "text": "跟",
+          "phonetic": "gan1",
+          "near": "根",
+          "id": "remote-her-l025-t010"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l025-t011"
+        },
+        {
+          "text": "話",
+          "phonetic": "waa6",
+          "near": "哇",
+          "id": "remote-her-l025-t012"
+        }
+      ],
+      "id": "remote-her-l025"
+    },
+    {
+      "tokens": [
+        {
+          "text": "熱",
+          "phonetic": "jit6",
+          "near": "吉",
+          "id": "remote-her-l026-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "cing4",
+          "near": "情",
+          "id": "remote-her-l026-t002"
+        },
+        {
+          "text": "若",
+          "phonetic": "joek6",
+          "near": "约",
+          "id": "remote-her-l026-t003"
+        },
+        {
+          "text": "無",
+          "phonetic": "mou4",
+          "near": "毛",
+          "id": "remote-her-l026-t004"
+        },
+        {
+          "text": "變",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "remote-her-l026-t005"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "那",
+          "id": "remote-her-l026-t006"
+        },
+        {
+          "text": "管",
+          "phonetic": "gun2",
+          "near": "管",
+          "id": "remote-her-l026-t007"
+        },
+        {
+          "text": "它",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l026-t008"
+        },
+        {
+          "text": "滄",
+          "phonetic": "cong1",
+          "near": "仓",
+          "id": "remote-her-l026-t009"
+        },
+        {
+          "text": "桑",
+          "phonetic": "song1",
+          "near": "桑",
+          "id": "remote-her-l026-t010"
+        },
+        {
+          "text": "變",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "remote-her-l026-t011"
+        },
+        {
+          "text": "化",
+          "phonetic": "faa3",
+          "near": "发",
+          "id": "remote-her-l026-t012"
+        }
+      ],
+      "id": "remote-her-l026"
+    },
+    {
+      "tokens": [
+        {
+          "text": "遙",
+          "phonetic": "jiu4",
+          "near": "腰",
+          "id": "remote-her-l027-t001"
+        },
+        {
+          "text": "遠",
+          "phonetic": "jyun5",
+          "near": "冤",
+          "id": "remote-her-l027-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l027-t003"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l027-t004"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "remote-her-l027-t005"
+        },
+        {
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可",
+          "id": "remote-her-l027-t006"
+        },
+        {
+          "text": "以",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "remote-her-l027-t007"
+        },
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "remote-her-l027-t008"
+        },
+        {
+          "text": "歸",
+          "phonetic": "gwai1",
+          "near": "乖",
+          "id": "remote-her-l027-t009"
+        },
+        {
+          "text": "家",
+          "phonetic": "gaa1",
+          "near": "嘎",
+          "id": "remote-her-l027-t010"
+        }
+      ],
+      "id": "remote-her-l027"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l028-t001"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "remote-her-l028-t002"
+        },
+        {
+          "text": "夢",
+          "phonetic": "mung6",
+          "near": "梦",
+          "id": "remote-her-l028-t003"
+        },
+        {
+          "text": "裡",
+          "phonetic": "leoi5",
+          "near": "雷",
+          "id": "remote-her-l028-t004"
+        },
+        {
+          "text": "卻",
+          "phonetic": "koek3",
+          "near": "阔",
+          "id": "remote-her-l028-t005"
+        },
+        {
+          "text": "始",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "remote-her-l028-t006"
+        },
+        {
+          "text": "終",
+          "phonetic": "zung1",
+          "near": "中",
+          "id": "remote-her-l028-t007"
+        },
+        {
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "基",
+          "id": "remote-her-l028-t008"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "remote-her-l028-t009"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l028-t010"
+        }
+      ],
+      "id": "remote-her-l028"
+    },
+    {
+      "tokens": [
+        {
+          "text": "遙",
+          "phonetic": "jiu4",
+          "near": "腰",
+          "id": "remote-her-l029-t001"
+        },
+        {
+          "text": "遠",
+          "phonetic": "jyun5",
+          "near": "冤",
+          "id": "remote-her-l029-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l029-t003"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l029-t004"
+        },
+        {
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可",
+          "id": "remote-her-l029-t005"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "remote-her-l029-t006"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l029-t007"
+        },
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "remote-her-l029-t008"
+        },
+        {
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中",
+          "id": "remote-her-l029-t009"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l029-t010"
+        },
+        {
+          "text": "說",
+          "phonetic": "syut3",
+          "near": "说",
+          "id": "remote-her-l029-t011"
+        },
+        {
+          "text": "話",
+          "phonetic": "waa6",
+          "near": "哇",
+          "id": "remote-her-l029-t012"
+        }
+      ],
+      "id": "remote-her-l029"
+    },
+    {
+      "tokens": [
+        {
+          "text": "熱",
+          "phonetic": "jit6",
+          "near": "吉",
+          "id": "remote-her-l030-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "cing4",
+          "near": "情",
+          "id": "remote-her-l030-t002"
+        },
+        {
+          "text": "並",
+          "phonetic": "bing6",
+          "near": "并",
+          "id": "remote-her-l030-t003"
+        },
+        {
+          "text": "無",
+          "phonetic": "mou4",
+          "near": "毛",
+          "id": "remote-her-l030-t004"
+        },
+        {
+          "text": "變",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "remote-her-l030-t005"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "那",
+          "id": "remote-her-l030-t006"
+        },
+        {
+          "text": "管",
+          "phonetic": "gun2",
+          "near": "管",
+          "id": "remote-her-l030-t007"
+        },
+        {
+          "text": "它",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l030-t008"
+        },
+        {
+          "text": "滄",
+          "phonetic": "cong1",
+          "near": "仓",
+          "id": "remote-her-l030-t009"
+        },
+        {
+          "text": "桑",
+          "phonetic": "song1",
+          "near": "桑",
+          "id": "remote-her-l030-t010"
+        },
+        {
+          "text": "變",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "remote-her-l030-t011"
+        },
+        {
+          "text": "化",
+          "phonetic": "faa3",
+          "near": "发",
+          "id": "remote-her-l030-t012"
+        }
+      ],
+      "id": "remote-her-l030"
+    },
+    {
+      "tokens": [
+        {
+          "text": "遙",
+          "phonetic": "jiu4",
+          "near": "腰",
+          "id": "remote-her-l031-t001"
+        },
+        {
+          "text": "遠",
+          "phonetic": "jyun5",
+          "near": "冤",
+          "id": "remote-her-l031-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l031-t003"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l031-t004"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "remote-her-l031-t005"
+        },
+        {
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可",
+          "id": "remote-her-l031-t006"
+        },
+        {
+          "text": "以",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "remote-her-l031-t007"
+        },
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "remote-her-l031-t008"
+        },
+        {
+          "text": "歸",
+          "phonetic": "gwai1",
+          "near": "乖",
+          "id": "remote-her-l031-t009"
+        },
+        {
+          "text": "家",
+          "phonetic": "gaa1",
+          "near": "嘎",
+          "id": "remote-her-l031-t010"
+        }
+      ],
+      "id": "remote-her-l031"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l032-t001"
+        },
+        {
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在",
+          "id": "remote-her-l032-t002"
+        },
+        {
+          "text": "夢",
+          "phonetic": "mung6",
+          "near": "梦",
+          "id": "remote-her-l032-t003"
+        },
+        {
+          "text": "裡",
+          "phonetic": "leoi5",
+          "near": "雷",
+          "id": "remote-her-l032-t004"
+        },
+        {
+          "text": "卻",
+          "phonetic": "koek3",
+          "near": "阔",
+          "id": "remote-her-l032-t005"
+        },
+        {
+          "text": "始",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "remote-her-l032-t006"
+        },
+        {
+          "text": "終",
+          "phonetic": "zung1",
+          "near": "中",
+          "id": "remote-her-l032-t007"
+        },
+        {
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "基",
+          "id": "remote-her-l032-t008"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "remote-her-l032-t009"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l032-t010"
+        }
+      ],
+      "id": "remote-her-l032"
+    },
+    {
+      "tokens": [
+        {
+          "text": "遙",
+          "phonetic": "jiu4",
+          "near": "腰",
+          "id": "remote-her-l033-t001"
+        },
+        {
+          "text": "遠",
+          "phonetic": "jyun5",
+          "near": "冤",
+          "id": "remote-her-l033-t002"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l033-t003"
+        },
+        {
+          "text": "她",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l033-t004"
+        },
+        {
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可",
+          "id": "remote-her-l033-t005"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "remote-her-l033-t006"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "remote-her-l033-t007"
+        },
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "remote-her-l033-t008"
+        },
+        {
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中",
+          "id": "remote-her-l033-t009"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "remote-her-l033-t010"
+        },
+        {
+          "text": "說",
+          "phonetic": "syut3",
+          "near": "说",
+          "id": "remote-her-l033-t011"
+        },
+        {
+          "text": "話",
+          "phonetic": "waa6",
+          "near": "哇",
+          "id": "remote-her-l033-t012"
+        }
+      ],
+      "id": "remote-her-l033"
+    },
+    {
+      "tokens": [
+        {
+          "text": "熱",
+          "phonetic": "jit6",
+          "near": "吉",
+          "id": "remote-her-l034-t001"
+        },
+        {
+          "text": "情",
+          "phonetic": "cing4",
+          "near": "情",
+          "id": "remote-her-l034-t002"
+        },
+        {
+          "text": "並",
+          "phonetic": "bing6",
+          "near": "并",
+          "id": "remote-her-l034-t003"
+        },
+        {
+          "text": "無",
+          "phonetic": "mou4",
+          "near": "毛",
+          "id": "remote-her-l034-t004"
+        },
+        {
+          "text": "變",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "remote-her-l034-t005"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "那",
+          "id": "remote-her-l034-t006"
+        },
+        {
+          "text": "管",
+          "phonetic": "gun2",
+          "near": "管",
+          "id": "remote-her-l034-t007"
+        },
+        {
+          "text": "它",
+          "phonetic": "taa1",
+          "near": "他",
+          "id": "remote-her-l034-t008"
+        },
+        {
+          "text": "滄",
+          "phonetic": "cong1",
+          "near": "仓",
+          "id": "remote-her-l034-t009"
+        },
+        {
+          "text": "桑",
+          "phonetic": "song1",
+          "near": "桑",
+          "id": "remote-her-l034-t010"
+        },
+        {
+          "text": "變",
+          "phonetic": "bin3",
+          "near": "变",
+          "id": "remote-her-l034-t011"
+        },
+        {
+          "text": "化",
+          "phonetic": "faa3",
+          "near": "发",
+          "id": "remote-her-l034-t012"
+        }
+      ],
+      "id": "remote-her-l034"
+    }
+  ],
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": null,
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  }
+}

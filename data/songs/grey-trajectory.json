@@ -1,0 +1,1869 @@
+{
+  "id": "grey-trajectory",
+  "title": "灰色軌跡",
+  "initial": "H",
+  "artist": "Beyond",
+  "language": "粤语",
+  "system": "粤拼 Jyutping",
+  "version": "1990 年录音室版",
+  "album": "天若有情",
+  "cover": "/covers/tin-jo-jau-cing.jpeg",
+  "year": 1990,
+  "source": "JOOX 完整歌词；Apple Music 发行信息；GoCantonese 与翡翠粤语歌词交叉核音",
+  "url": "https://www.joox.com/hk/single/FF5Z%2Ba8OHJLgwcx6P4Pngg%3D%3D",
+  "note": "按 1990 年录音室版标注；保留繁体歌词与演唱重复顺序。来源对个别字音标注不一，依实际词义及标准粤拼校正；间奏中的 Woo 为无固定音节的衬声，未作字符级近音。",
+  "lines": [
+    {
+      "tokens": [
+        {
+          "text": "酒",
+          "phonetic": "zau2",
+          "near": "走",
+          "id": "grey-trajectory-l001-t001"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "grey-trajectory-l001-t002"
+        },
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "grey-trajectory-l001-t003"
+        },
+        {
+          "text": "沉",
+          "phonetic": "cam4",
+          "near": "沉",
+          "id": "grey-trajectory-l001-t004"
+        },
+        {
+          "text": "溺",
+          "phonetic": "nik6",
+          "near": "尼",
+          "id": "grey-trajectory-l001-t005"
+        },
+        {
+          "text": "何",
+          "phonetic": "ho4",
+          "near": "河",
+          "id": "grey-trajectory-l001-t006"
+        },
+        {
+          "text": "時",
+          "phonetic": "si4",
+          "near": "时",
+          "id": "grey-trajectory-l001-t007"
+        },
+        {
+          "text": "麻",
+          "phonetic": "maa4",
+          "near": "妈",
+          "id": "grey-trajectory-l001-t008"
+        },
+        {
+          "text": "醉",
+          "phonetic": "zeoi3",
+          "near": "追",
+          "id": "grey-trajectory-l001-t009"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "grey-trajectory-l001-t010"
+        },
+        {
+          "text": "抑",
+          "phonetic": "jik1",
+          "near": "亿",
+          "id": "grey-trajectory-l001-t011"
+        },
+        {
+          "text": "鬱",
+          "phonetic": "wat1",
+          "near": "挖",
+          "id": "grey-trajectory-l001-t012"
+        }
+      ],
+      "id": "grey-trajectory-l001"
+    },
+    {
+      "tokens": [
+        {
+          "text": "過",
+          "phonetic": "gwo3",
+          "near": "果",
+          "id": "grey-trajectory-l002-t001"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "grey-trajectory-l002-t002"
+        },
+        {
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "聊",
+          "id": "grey-trajectory-l002-t003"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l002-t004"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "grey-trajectory-l002-t005"
+        },
+        {
+          "text": "切",
+          "phonetic": "cai3",
+          "near": "猜",
+          "id": "grey-trajectory-l002-t006"
+        },
+        {
+          "text": "會",
+          "phonetic": "wui6",
+          "near": "回",
+          "id": "grey-trajectory-l002-t007"
+        },
+        {
+          "text": "平",
+          "phonetic": "ping4",
+          "near": "平",
+          "id": "grey-trajectory-l002-t008"
+        },
+        {
+          "text": "息",
+          "phonetic": "sik1",
+          "near": "西",
+          "id": "grey-trajectory-l002-t009"
+        }
+      ],
+      "id": "grey-trajectory-l002"
+    },
+    {
+      "tokens": [
+        {
+          "text": "衝",
+          "phonetic": "cung1",
+          "near": "葱",
+          "id": "grey-trajectory-l003-t001"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l003-t002"
+        },
+        {
+          "text": "破",
+          "phonetic": "po3",
+          "near": "坡",
+          "id": "grey-trajectory-l003-t003"
+        },
+        {
+          "text": "牆",
+          "phonetic": "coeng4",
+          "near": "昌",
+          "id": "grey-trajectory-l003-t004"
+        },
+        {
+          "text": "壁",
+          "phonetic": "bik1",
+          "near": "比",
+          "id": "grey-trajectory-l003-t005"
+        },
+        {
+          "text": "前",
+          "phonetic": "cin4",
+          "near": "千",
+          "id": "grey-trajectory-l003-t006"
+        },
+        {
+          "text": "路",
+          "phonetic": "lou6",
+          "near": "楼",
+          "id": "grey-trajectory-l003-t007"
+        },
+        {
+          "text": "沒",
+          "phonetic": "mut6",
+          "near": "木",
+          "id": "grey-trajectory-l003-t008"
+        },
+        {
+          "text": "法",
+          "phonetic": "faat3",
+          "near": "发",
+          "id": "grey-trajectory-l003-t009"
+        },
+        {
+          "text": "看",
+          "phonetic": "hon3",
+          "near": "汉",
+          "id": "grey-trajectory-l003-t010"
+        },
+        {
+          "text": "得",
+          "phonetic": "dak1",
+          "near": "德",
+          "id": "grey-trajectory-l003-t011"
+        },
+        {
+          "text": "清",
+          "phonetic": "cing1",
+          "near": "青",
+          "id": "grey-trajectory-l003-t012"
+        }
+      ],
+      "id": "grey-trajectory-l003"
+    },
+    {
+      "tokens": [
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "grey-trajectory-l004-t001"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "grey-trajectory-l004-t002"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "拿",
+          "id": "grey-trajectory-l004-t003"
+        },
+        {
+          "text": "些",
+          "phonetic": "se1",
+          "near": "些",
+          "id": "grey-trajectory-l004-t004"
+        },
+        {
+          "text": "掙",
+          "phonetic": "zaang1",
+          "near": "张",
+          "id": "grey-trajectory-l004-t005"
+        },
+        {
+          "text": "扎",
+          "phonetic": "zaat3",
+          "near": "扎",
+          "id": "grey-trajectory-l004-t006"
+        },
+        {
+          "text": "與",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "grey-trajectory-l004-t007"
+        },
+        {
+          "text": "被",
+          "phonetic": "bei6",
+          "near": "贝",
+          "id": "grey-trajectory-l004-t008"
+        },
+        {
+          "text": "迫",
+          "phonetic": "bik1",
+          "near": "比",
+          "id": "grey-trajectory-l004-t009"
+        }
+      ],
+      "id": "grey-trajectory-l004"
+    },
+    {
+      "tokens": [
+        {
+          "text": "踏",
+          "phonetic": "daap6",
+          "near": "搭",
+          "id": "grey-trajectory-l005-t001"
+        },
+        {
+          "text": "著",
+          "phonetic": "zoek6",
+          "near": "桌",
+          "id": "grey-trajectory-l005-t002"
+        },
+        {
+          "text": "灰",
+          "phonetic": "fui1",
+          "near": "飞",
+          "id": "grey-trajectory-l005-t003"
+        },
+        {
+          "text": "色",
+          "phonetic": "sik1",
+          "near": "西",
+          "id": "grey-trajectory-l005-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l005-t005"
+        },
+        {
+          "text": "軌",
+          "phonetic": "gwai2",
+          "near": "乖",
+          "id": "grey-trajectory-l005-t006"
+        },
+        {
+          "text": "跡",
+          "phonetic": "zik1",
+          "near": "基",
+          "id": "grey-trajectory-l005-t007"
+        }
+      ],
+      "id": "grey-trajectory-l005"
+    },
+    {
+      "tokens": [
+        {
+          "text": "盡",
+          "phonetic": "zeon6",
+          "near": "准",
+          "id": "grey-trajectory-l006-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "grey-trajectory-l006-t002"
+        },
+        {
+          "text": "深",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "grey-trajectory-l006-t003"
+        },
+        {
+          "text": "淵",
+          "phonetic": "jyun1",
+          "near": "冤",
+          "id": "grey-trajectory-l006-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l006-t005"
+        },
+        {
+          "text": "水",
+          "phonetic": "seoi2",
+          "near": "虽",
+          "id": "grey-trajectory-l006-t006"
+        },
+        {
+          "text": "影",
+          "phonetic": "jing2",
+          "near": "英",
+          "id": "grey-trajectory-l006-t007"
+        }
+      ],
+      "id": "grey-trajectory-l006"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "grey-trajectory-l007-t001"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "grey-trajectory-l007-t002"
+        },
+        {
+          "text": "背",
+          "phonetic": "bui6",
+          "near": "杯",
+          "id": "grey-trajectory-l007-t003"
+        },
+        {
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商",
+          "id": "grey-trajectory-l007-t004"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "grey-trajectory-l007-t005"
+        },
+        {
+          "text": "身",
+          "phonetic": "san1",
+          "near": "森",
+          "id": "grey-trajectory-l007-t006"
+        },
+        {
+          "text": "苦",
+          "phonetic": "fu2",
+          "near": "夫",
+          "id": "grey-trajectory-l007-t007"
+        },
+        {
+          "text": "困",
+          "phonetic": "kwan3",
+          "near": "宽",
+          "id": "grey-trajectory-l007-t008"
+        },
+        {
+          "text": "後",
+          "phonetic": "hau6",
+          "near": "好",
+          "id": "grey-trajectory-l007-t009"
+        },
+        {
+          "text": "悔",
+          "phonetic": "fui3",
+          "near": "飞",
+          "id": "grey-trajectory-l007-t010"
+        },
+        {
+          "text": "與",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "grey-trajectory-l007-t011"
+        },
+        {
+          "text": "唏",
+          "phonetic": "hei1",
+          "near": "希",
+          "id": "grey-trajectory-l007-t012"
+        },
+        {
+          "text": "噓",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "grey-trajectory-l007-t013"
+        }
+      ],
+      "id": "grey-trajectory-l007"
+    },
+    {
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l008-t001"
+        },
+        {
+          "text": "眼",
+          "phonetic": "ngaan5",
+          "near": "安",
+          "id": "grey-trajectory-l008-t002"
+        },
+        {
+          "text": "裡",
+          "phonetic": "leoi5",
+          "near": "雷",
+          "id": "grey-trajectory-l008-t003"
+        },
+        {
+          "text": "卻",
+          "phonetic": "koek3",
+          "near": "阔",
+          "id": "grey-trajectory-l008-t004"
+        },
+        {
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "grey-trajectory-l008-t005"
+        },
+        {
+          "text": "刻",
+          "phonetic": "hak1",
+          "near": "黑",
+          "id": "grey-trajectory-l008-t006"
+        },
+        {
+          "text": "充",
+          "phonetic": "cung1",
+          "near": "葱",
+          "id": "grey-trajectory-l008-t007"
+        },
+        {
+          "text": "滿",
+          "phonetic": "mun5",
+          "near": "门",
+          "id": "grey-trajectory-l008-t008"
+        },
+        {
+          "text": "淚",
+          "phonetic": "leoi6",
+          "near": "雷",
+          "id": "grey-trajectory-l008-t009"
+        }
+      ],
+      "id": "grey-trajectory-l008"
+    },
+    {
+      "tokens": [
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "grey-trajectory-l009-t001"
+        },
+        {
+          "text": "個",
+          "phonetic": "go3",
+          "near": "哥",
+          "id": "grey-trajectory-l009-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "sai3",
+          "near": "塞",
+          "id": "grey-trajectory-l009-t003"
+        },
+        {
+          "text": "界",
+          "phonetic": "gaai3",
+          "near": "街",
+          "id": "grey-trajectory-l009-t004"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "grey-trajectory-l009-t005"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l009-t006"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "grey-trajectory-l009-t007"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l009-t008"
+        },
+        {
+          "text": "覺",
+          "phonetic": "gok3",
+          "near": "郭",
+          "id": "grey-trajectory-l009-t009"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l009-t010"
+        },
+        {
+          "text": "空",
+          "phonetic": "hung1",
+          "near": "轰",
+          "id": "grey-trajectory-l009-t011"
+        },
+        {
+          "text": "虛",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "grey-trajectory-l009-t012"
+        }
+      ],
+      "id": "grey-trajectory-l009"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l010-t001"
+        },
+        {
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商",
+          "id": "grey-trajectory-l010-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l010-t003"
+        },
+        {
+          "text": "別",
+          "phonetic": "bit6",
+          "near": "别",
+          "id": "grey-trajectory-l010-t004"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "grey-trajectory-l010-t005"
+        }
+      ],
+      "id": "grey-trajectory-l010"
+    },
+    {
+      "tokens": [
+        {
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "grey-trajectory-l011-t001"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "grey-trajectory-l011-t002"
+        },
+        {
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在",
+          "id": "grey-trajectory-l011-t003"
+        },
+        {
+          "text": "回",
+          "phonetic": "wui4",
+          "near": "回",
+          "id": "grey-trajectory-l011-t004"
+        },
+        {
+          "text": "憶",
+          "phonetic": "jik1",
+          "near": "亿",
+          "id": "grey-trajectory-l011-t005"
+        },
+        {
+          "text": "誰",
+          "phonetic": "seoi4",
+          "near": "虽",
+          "id": "grey-trajectory-l011-t006"
+        },
+        {
+          "text": "能",
+          "phonetic": "nang4",
+          "near": "能",
+          "id": "grey-trajectory-l011-t007"
+        },
+        {
+          "text": "為",
+          "phonetic": "wai6",
+          "near": "威",
+          "id": "grey-trajectory-l011-t008"
+        },
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "grey-trajectory-l011-t009"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "grey-trajectory-l011-t010"
+        },
+        {
+          "text": "掩",
+          "phonetic": "jim2",
+          "near": "淹",
+          "id": "grey-trajectory-l011-t011"
+        },
+        {
+          "text": "飾",
+          "phonetic": "sik1",
+          "near": "西",
+          "id": "grey-trajectory-l011-t012"
+        }
+      ],
+      "id": "grey-trajectory-l011"
+    },
+    {
+      "tokens": [
+        {
+          "text": "到",
+          "phonetic": "dou3",
+          "near": "都",
+          "id": "grey-trajectory-l012-t001"
+        },
+        {
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "拿",
+          "id": "grey-trajectory-l012-t002"
+        },
+        {
+          "text": "裡",
+          "phonetic": "leoi5",
+          "near": "雷",
+          "id": "grey-trajectory-l012-t003"
+        },
+        {
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都",
+          "id": "grey-trajectory-l012-t004"
+        },
+        {
+          "text": "跟",
+          "phonetic": "gan1",
+          "near": "根",
+          "id": "grey-trajectory-l012-t005"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l012-t006"
+        },
+        {
+          "text": "要",
+          "phonetic": "jiu3",
+          "near": "腰",
+          "id": "grey-trajectory-l012-t007"
+        },
+        {
+          "text": "認",
+          "phonetic": "jing6",
+          "near": "英",
+          "id": "grey-trajectory-l012-t008"
+        },
+        {
+          "text": "識",
+          "phonetic": "sik1",
+          "near": "西",
+          "id": "grey-trajectory-l012-t009"
+        }
+      ],
+      "id": "grey-trajectory-l012"
+    },
+    {
+      "tokens": [
+        {
+          "text": "洗",
+          "phonetic": "sai2",
+          "near": "塞",
+          "id": "grey-trajectory-l013-t001"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l013-t002"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "grey-trajectory-l013-t003"
+        },
+        {
+          "text": "痕",
+          "phonetic": "han4",
+          "near": "很",
+          "id": "grey-trajectory-l013-t004"
+        },
+        {
+          "text": "跡",
+          "phonetic": "zik1",
+          "near": "基",
+          "id": "grey-trajectory-l013-t005"
+        },
+        {
+          "text": "何",
+          "phonetic": "ho4",
+          "near": "河",
+          "id": "grey-trajectory-l013-t006"
+        },
+        {
+          "text": "妨",
+          "phonetic": "fong4",
+          "near": "方",
+          "id": "grey-trajectory-l013-t007"
+        },
+        {
+          "text": "面",
+          "phonetic": "min6",
+          "near": "棉",
+          "id": "grey-trajectory-l013-t008"
+        },
+        {
+          "text": "對",
+          "phonetic": "deoi3",
+          "near": "堆",
+          "id": "grey-trajectory-l013-t009"
+        },
+        {
+          "text": "要",
+          "phonetic": "jiu3",
+          "near": "腰",
+          "id": "grey-trajectory-l013-t010"
+        },
+        {
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "河",
+          "id": "grey-trajectory-l013-t011"
+        },
+        {
+          "text": "惜",
+          "phonetic": "sik1",
+          "near": "西",
+          "id": "grey-trajectory-l013-t012"
+        }
+      ],
+      "id": "grey-trajectory-l013"
+    },
+    {
+      "tokens": [
+        {
+          "text": "各",
+          "phonetic": "gok3",
+          "near": "郭",
+          "id": "grey-trajectory-l014-t001"
+        },
+        {
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油",
+          "id": "grey-trajectory-l014-t002"
+        },
+        {
+          "text": "各",
+          "phonetic": "gok3",
+          "near": "郭",
+          "id": "grey-trajectory-l014-t003"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l014-t004"
+        },
+        {
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方",
+          "id": "grey-trajectory-l014-t005"
+        },
+        {
+          "text": "向",
+          "phonetic": "hoeng3",
+          "near": "香",
+          "id": "grey-trajectory-l014-t006"
+        },
+        {
+          "text": "與",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "grey-trajectory-l014-t007"
+        },
+        {
+          "text": "目",
+          "phonetic": "muk6",
+          "near": "木",
+          "id": "grey-trajectory-l014-t008"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l014-t009"
+        }
+      ],
+      "id": "grey-trajectory-l014"
+    },
+    {
+      "tokens": [
+        {
+          "text": "踏",
+          "phonetic": "daap6",
+          "near": "搭",
+          "id": "grey-trajectory-l015-t001"
+        },
+        {
+          "text": "著",
+          "phonetic": "zoek6",
+          "near": "桌",
+          "id": "grey-trajectory-l015-t002"
+        },
+        {
+          "text": "灰",
+          "phonetic": "fui1",
+          "near": "飞",
+          "id": "grey-trajectory-l015-t003"
+        },
+        {
+          "text": "色",
+          "phonetic": "sik1",
+          "near": "西",
+          "id": "grey-trajectory-l015-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l015-t005"
+        },
+        {
+          "text": "軌",
+          "phonetic": "gwai2",
+          "near": "乖",
+          "id": "grey-trajectory-l015-t006"
+        },
+        {
+          "text": "跡",
+          "phonetic": "zik1",
+          "near": "基",
+          "id": "grey-trajectory-l015-t007"
+        }
+      ],
+      "id": "grey-trajectory-l015"
+    },
+    {
+      "tokens": [
+        {
+          "text": "盡",
+          "phonetic": "zeon6",
+          "near": "准",
+          "id": "grey-trajectory-l016-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "grey-trajectory-l016-t002"
+        },
+        {
+          "text": "深",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "grey-trajectory-l016-t003"
+        },
+        {
+          "text": "淵",
+          "phonetic": "jyun1",
+          "near": "冤",
+          "id": "grey-trajectory-l016-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l016-t005"
+        },
+        {
+          "text": "水",
+          "phonetic": "seoi2",
+          "near": "虽",
+          "id": "grey-trajectory-l016-t006"
+        },
+        {
+          "text": "影",
+          "phonetic": "jing2",
+          "near": "英",
+          "id": "grey-trajectory-l016-t007"
+        }
+      ],
+      "id": "grey-trajectory-l016"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "grey-trajectory-l017-t001"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "grey-trajectory-l017-t002"
+        },
+        {
+          "text": "背",
+          "phonetic": "bui6",
+          "near": "杯",
+          "id": "grey-trajectory-l017-t003"
+        },
+        {
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商",
+          "id": "grey-trajectory-l017-t004"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "grey-trajectory-l017-t005"
+        },
+        {
+          "text": "身",
+          "phonetic": "san1",
+          "near": "森",
+          "id": "grey-trajectory-l017-t006"
+        },
+        {
+          "text": "苦",
+          "phonetic": "fu2",
+          "near": "夫",
+          "id": "grey-trajectory-l017-t007"
+        },
+        {
+          "text": "困",
+          "phonetic": "kwan3",
+          "near": "宽",
+          "id": "grey-trajectory-l017-t008"
+        },
+        {
+          "text": "後",
+          "phonetic": "hau6",
+          "near": "好",
+          "id": "grey-trajectory-l017-t009"
+        },
+        {
+          "text": "悔",
+          "phonetic": "fui3",
+          "near": "飞",
+          "id": "grey-trajectory-l017-t010"
+        },
+        {
+          "text": "與",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "grey-trajectory-l017-t011"
+        },
+        {
+          "text": "唏",
+          "phonetic": "hei1",
+          "near": "希",
+          "id": "grey-trajectory-l017-t012"
+        },
+        {
+          "text": "噓",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "grey-trajectory-l017-t013"
+        }
+      ],
+      "id": "grey-trajectory-l017"
+    },
+    {
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l018-t001"
+        },
+        {
+          "text": "眼",
+          "phonetic": "ngaan5",
+          "near": "安",
+          "id": "grey-trajectory-l018-t002"
+        },
+        {
+          "text": "裡",
+          "phonetic": "leoi5",
+          "near": "雷",
+          "id": "grey-trajectory-l018-t003"
+        },
+        {
+          "text": "卻",
+          "phonetic": "koek3",
+          "near": "阔",
+          "id": "grey-trajectory-l018-t004"
+        },
+        {
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "grey-trajectory-l018-t005"
+        },
+        {
+          "text": "刻",
+          "phonetic": "hak1",
+          "near": "黑",
+          "id": "grey-trajectory-l018-t006"
+        },
+        {
+          "text": "充",
+          "phonetic": "cung1",
+          "near": "葱",
+          "id": "grey-trajectory-l018-t007"
+        },
+        {
+          "text": "滿",
+          "phonetic": "mun5",
+          "near": "门",
+          "id": "grey-trajectory-l018-t008"
+        },
+        {
+          "text": "淚",
+          "phonetic": "leoi6",
+          "near": "雷",
+          "id": "grey-trajectory-l018-t009"
+        }
+      ],
+      "id": "grey-trajectory-l018"
+    },
+    {
+      "tokens": [
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "grey-trajectory-l019-t001"
+        },
+        {
+          "text": "個",
+          "phonetic": "go3",
+          "near": "哥",
+          "id": "grey-trajectory-l019-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "sai3",
+          "near": "塞",
+          "id": "grey-trajectory-l019-t003"
+        },
+        {
+          "text": "界",
+          "phonetic": "gaai3",
+          "near": "街",
+          "id": "grey-trajectory-l019-t004"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "grey-trajectory-l019-t005"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l019-t006"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "grey-trajectory-l019-t007"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l019-t008"
+        },
+        {
+          "text": "覺",
+          "phonetic": "gok3",
+          "near": "郭",
+          "id": "grey-trajectory-l019-t009"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l019-t010"
+        },
+        {
+          "text": "空",
+          "phonetic": "hung1",
+          "near": "轰",
+          "id": "grey-trajectory-l019-t011"
+        },
+        {
+          "text": "虛",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "grey-trajectory-l019-t012"
+        }
+      ],
+      "id": "grey-trajectory-l019"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l020-t001"
+        },
+        {
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商",
+          "id": "grey-trajectory-l020-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l020-t003"
+        },
+        {
+          "text": "別",
+          "phonetic": "bit6",
+          "near": "别",
+          "id": "grey-trajectory-l020-t004"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "grey-trajectory-l020-t005"
+        }
+      ],
+      "id": "grey-trajectory-l020"
+    },
+    {
+      "tokens": [
+        {
+          "text": "踏",
+          "phonetic": "daap6",
+          "near": "搭",
+          "id": "grey-trajectory-l021-t001"
+        },
+        {
+          "text": "著",
+          "phonetic": "zoek6",
+          "near": "桌",
+          "id": "grey-trajectory-l021-t002"
+        },
+        {
+          "text": "灰",
+          "phonetic": "fui1",
+          "near": "飞",
+          "id": "grey-trajectory-l021-t003"
+        },
+        {
+          "text": "色",
+          "phonetic": "sik1",
+          "near": "西",
+          "id": "grey-trajectory-l021-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l021-t005"
+        },
+        {
+          "text": "軌",
+          "phonetic": "gwai2",
+          "near": "乖",
+          "id": "grey-trajectory-l021-t006"
+        },
+        {
+          "text": "跡",
+          "phonetic": "zik1",
+          "near": "基",
+          "id": "grey-trajectory-l021-t007"
+        }
+      ],
+      "id": "grey-trajectory-l021"
+    },
+    {
+      "tokens": [
+        {
+          "text": "盡",
+          "phonetic": "zeon6",
+          "near": "准",
+          "id": "grey-trajectory-l022-t001"
+        },
+        {
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时",
+          "id": "grey-trajectory-l022-t002"
+        },
+        {
+          "text": "深",
+          "phonetic": "sam1",
+          "near": "森",
+          "id": "grey-trajectory-l022-t003"
+        },
+        {
+          "text": "淵",
+          "phonetic": "jyun1",
+          "near": "冤",
+          "id": "grey-trajectory-l022-t004"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l022-t005"
+        },
+        {
+          "text": "水",
+          "phonetic": "seoi2",
+          "near": "虽",
+          "id": "grey-trajectory-l022-t006"
+        },
+        {
+          "text": "影",
+          "phonetic": "jing2",
+          "near": "英",
+          "id": "grey-trajectory-l022-t007"
+        }
+      ],
+      "id": "grey-trajectory-l022"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "grey-trajectory-l023-t001"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "grey-trajectory-l023-t002"
+        },
+        {
+          "text": "背",
+          "phonetic": "bui6",
+          "near": "杯",
+          "id": "grey-trajectory-l023-t003"
+        },
+        {
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商",
+          "id": "grey-trajectory-l023-t004"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "grey-trajectory-l023-t005"
+        },
+        {
+          "text": "身",
+          "phonetic": "san1",
+          "near": "森",
+          "id": "grey-trajectory-l023-t006"
+        },
+        {
+          "text": "苦",
+          "phonetic": "fu2",
+          "near": "夫",
+          "id": "grey-trajectory-l023-t007"
+        },
+        {
+          "text": "困",
+          "phonetic": "kwan3",
+          "near": "宽",
+          "id": "grey-trajectory-l023-t008"
+        },
+        {
+          "text": "後",
+          "phonetic": "hau6",
+          "near": "好",
+          "id": "grey-trajectory-l023-t009"
+        },
+        {
+          "text": "悔",
+          "phonetic": "fui3",
+          "near": "飞",
+          "id": "grey-trajectory-l023-t010"
+        },
+        {
+          "text": "與",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "grey-trajectory-l023-t011"
+        },
+        {
+          "text": "唏",
+          "phonetic": "hei1",
+          "near": "希",
+          "id": "grey-trajectory-l023-t012"
+        },
+        {
+          "text": "噓",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "grey-trajectory-l023-t013"
+        }
+      ],
+      "id": "grey-trajectory-l023"
+    },
+    {
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l024-t001"
+        },
+        {
+          "text": "眼",
+          "phonetic": "ngaan5",
+          "near": "安",
+          "id": "grey-trajectory-l024-t002"
+        },
+        {
+          "text": "裡",
+          "phonetic": "leoi5",
+          "near": "雷",
+          "id": "grey-trajectory-l024-t003"
+        },
+        {
+          "text": "卻",
+          "phonetic": "koek3",
+          "near": "阔",
+          "id": "grey-trajectory-l024-t004"
+        },
+        {
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "grey-trajectory-l024-t005"
+        },
+        {
+          "text": "刻",
+          "phonetic": "hak1",
+          "near": "黑",
+          "id": "grey-trajectory-l024-t006"
+        },
+        {
+          "text": "充",
+          "phonetic": "cung1",
+          "near": "葱",
+          "id": "grey-trajectory-l024-t007"
+        },
+        {
+          "text": "滿",
+          "phonetic": "mun5",
+          "near": "门",
+          "id": "grey-trajectory-l024-t008"
+        },
+        {
+          "text": "淚",
+          "phonetic": "leoi6",
+          "near": "雷",
+          "id": "grey-trajectory-l024-t009"
+        }
+      ],
+      "id": "grey-trajectory-l024"
+    },
+    {
+      "tokens": [
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "grey-trajectory-l025-t001"
+        },
+        {
+          "text": "個",
+          "phonetic": "go3",
+          "near": "哥",
+          "id": "grey-trajectory-l025-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "sai3",
+          "near": "塞",
+          "id": "grey-trajectory-l025-t003"
+        },
+        {
+          "text": "界",
+          "phonetic": "gaai3",
+          "near": "街",
+          "id": "grey-trajectory-l025-t004"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "grey-trajectory-l025-t005"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l025-t006"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "grey-trajectory-l025-t007"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l025-t008"
+        },
+        {
+          "text": "覺",
+          "phonetic": "gok3",
+          "near": "郭",
+          "id": "grey-trajectory-l025-t009"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l025-t010"
+        },
+        {
+          "text": "空",
+          "phonetic": "hung1",
+          "near": "轰",
+          "id": "grey-trajectory-l025-t011"
+        },
+        {
+          "text": "虛",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "grey-trajectory-l025-t012"
+        }
+      ],
+      "id": "grey-trajectory-l025"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l026-t001"
+        },
+        {
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商",
+          "id": "grey-trajectory-l026-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l026-t003"
+        },
+        {
+          "text": "別",
+          "phonetic": "bit6",
+          "near": "别",
+          "id": "grey-trajectory-l026-t004"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "grey-trajectory-l026-t005"
+        }
+      ],
+      "id": "grey-trajectory-l026"
+    },
+    {
+      "tokens": [
+        {
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅",
+          "id": "grey-trajectory-l027-t001"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "grey-trajectory-l027-t002"
+        },
+        {
+          "text": "背",
+          "phonetic": "bui6",
+          "near": "杯",
+          "id": "grey-trajectory-l027-t003"
+        },
+        {
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商",
+          "id": "grey-trajectory-l027-t004"
+        },
+        {
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚",
+          "id": "grey-trajectory-l027-t005"
+        },
+        {
+          "text": "身",
+          "phonetic": "san1",
+          "near": "森",
+          "id": "grey-trajectory-l027-t006"
+        },
+        {
+          "text": "苦",
+          "phonetic": "fu2",
+          "near": "夫",
+          "id": "grey-trajectory-l027-t007"
+        },
+        {
+          "text": "困",
+          "phonetic": "kwan3",
+          "near": "宽",
+          "id": "grey-trajectory-l027-t008"
+        },
+        {
+          "text": "後",
+          "phonetic": "hau6",
+          "near": "好",
+          "id": "grey-trajectory-l027-t009"
+        },
+        {
+          "text": "悔",
+          "phonetic": "fui3",
+          "near": "飞",
+          "id": "grey-trajectory-l027-t010"
+        },
+        {
+          "text": "與",
+          "phonetic": "jyu5",
+          "near": "于",
+          "id": "grey-trajectory-l027-t011"
+        },
+        {
+          "text": "唏",
+          "phonetic": "hei1",
+          "near": "希",
+          "id": "grey-trajectory-l027-t012"
+        },
+        {
+          "text": "噓",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "grey-trajectory-l027-t013"
+        }
+      ],
+      "id": "grey-trajectory-l027"
+    },
+    {
+      "tokens": [
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l028-t001"
+        },
+        {
+          "text": "眼",
+          "phonetic": "ngaan5",
+          "near": "安",
+          "id": "grey-trajectory-l028-t002"
+        },
+        {
+          "text": "裡",
+          "phonetic": "leoi5",
+          "near": "雷",
+          "id": "grey-trajectory-l028-t003"
+        },
+        {
+          "text": "卻",
+          "phonetic": "koek3",
+          "near": "阔",
+          "id": "grey-trajectory-l028-t004"
+        },
+        {
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次",
+          "id": "grey-trajectory-l028-t005"
+        },
+        {
+          "text": "刻",
+          "phonetic": "hak1",
+          "near": "黑",
+          "id": "grey-trajectory-l028-t006"
+        },
+        {
+          "text": "充",
+          "phonetic": "cung1",
+          "near": "葱",
+          "id": "grey-trajectory-l028-t007"
+        },
+        {
+          "text": "滿",
+          "phonetic": "mun5",
+          "near": "门",
+          "id": "grey-trajectory-l028-t008"
+        },
+        {
+          "text": "淚",
+          "phonetic": "leoi6",
+          "near": "雷",
+          "id": "grey-trajectory-l028-t009"
+        }
+      ],
+      "id": "grey-trajectory-l028"
+    },
+    {
+      "tokens": [
+        {
+          "text": "這",
+          "phonetic": "ze5",
+          "near": "姐",
+          "id": "grey-trajectory-l029-t001"
+        },
+        {
+          "text": "個",
+          "phonetic": "go3",
+          "near": "哥",
+          "id": "grey-trajectory-l029-t002"
+        },
+        {
+          "text": "世",
+          "phonetic": "sai3",
+          "near": "塞",
+          "id": "grey-trajectory-l029-t003"
+        },
+        {
+          "text": "界",
+          "phonetic": "gaai3",
+          "near": "街",
+          "id": "grey-trajectory-l029-t004"
+        },
+        {
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣",
+          "id": "grey-trajectory-l029-t005"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l029-t006"
+        },
+        {
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "基",
+          "id": "grey-trajectory-l029-t007"
+        },
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l029-t008"
+        },
+        {
+          "text": "覺",
+          "phonetic": "gok3",
+          "near": "郭",
+          "id": "grey-trajectory-l029-t009"
+        },
+        {
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪",
+          "id": "grey-trajectory-l029-t010"
+        },
+        {
+          "text": "空",
+          "phonetic": "hung1",
+          "near": "轰",
+          "id": "grey-trajectory-l029-t011"
+        },
+        {
+          "text": "虛",
+          "phonetic": "heoi1",
+          "near": "灰",
+          "id": "grey-trajectory-l029-t012"
+        }
+      ],
+      "id": "grey-trajectory-l029"
+    },
+    {
+      "tokens": [
+        {
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不",
+          "id": "grey-trajectory-l030-t001"
+        },
+        {
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商",
+          "id": "grey-trajectory-l030-t002"
+        },
+        {
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内",
+          "id": "grey-trajectory-l030-t003"
+        },
+        {
+          "text": "別",
+          "phonetic": "bit6",
+          "near": "别",
+          "id": "grey-trajectory-l030-t004"
+        },
+        {
+          "text": "去",
+          "phonetic": "heoi3",
+          "near": "灰",
+          "id": "grey-trajectory-l030-t005"
+        }
+      ],
+      "id": "grey-trajectory-l030"
+    }
+  ],
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": null,
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  }
+}
