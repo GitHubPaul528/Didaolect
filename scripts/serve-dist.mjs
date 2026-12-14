@@ -76,5 +76,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(port, hostname, () => {
-  console.log(`VerseTongue 静态预览已启动：http://${hostname}:${port}/`);
+  console.log(`Didaolect 静态预览已启动：http://${hostname}:${port}/`);
 });

@@ -1,9 +1,10 @@
 # Changelog / 更新日志
 
-All notable changes to VerseTongue will be documented in this file.
+All notable changes to Didaolect will be documented in this file.
 
 ## [Unreleased]
 
+- Rebrand project to **Didaolect** (地道方言发音索引) across UI, package metadata, deployment docs, and templates while preserving existing localStorage compatibility. / 将项目品牌统一更名为 **Didaolect（地道）**，同步更新页面、配置、部署与共创文档（保留既有浏览器本地存储兼容）。
 - Add bilingual `README.md` / `README.en.md` with self-hosted Nginx pure static deployment guide, `CONTRIBUTING.md` co-creation handbook, GitHub Issue/PR templates, and MIT `LICENSE`. / 新增双语 README（含自建服务器 Nginx 纯静态部署指南）、`CONTRIBUTING.md` 共创手册、GitHub Issue/PR 模板及 MIT `LICENSE`。
 - Add full-catalog schema, ID uniqueness, and cover path-boundary validator (`npm run check:catalog`), unified `npm run check` gate, and GitHub Actions CI workflow. / 新增全库结构、全局 ID 唯一性与封面路径边界校验（`npm run check:catalog`）、统一 `npm run check` 门禁及 GitHub Actions CI 工作流。
 - Split monolithic `data/songs.json` into per-song files under `data/songs/<id>.json` for conflict-free multi-contributor editing. / 将单文件 `data/songs.json` 拆分为 `data/songs/<id>.json` 一歌一文件结构，避免多人共创合并冲突。

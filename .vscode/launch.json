@@ -2,7 +2,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "运行VerseTongue",
+      "name": "运行Didaolect",
       "type": "node-terminal",
       "request": "launch",
       "command": "python3 -u .vscode/preview.py --open",

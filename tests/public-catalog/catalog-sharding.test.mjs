@@ -44,7 +44,7 @@ function createSyntheticSong(id, canary) {
 }
 
 test('公开分片构建剥离内部审校证据与历史字段，且索引不含歌词行', t => {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'versetongue-public-'));
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'didaolect-public-'));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
 
   const dataDir = path.join(root, 'data');
@@ -81,7 +81,7 @@ test('公开分片构建剥离内部审校证据与历史字段，且索引不�
 });
 
 test('审校 CLI 支持一歌一文件目录模式（preview / apply / publish 与按歌备份）', async t => {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'versetongue-dir-editorial-'));
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'didaolect-dir-editorial-'));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
 
   const scriptsDir = path.join(root, 'scripts');

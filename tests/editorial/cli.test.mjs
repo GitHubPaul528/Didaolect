@@ -33,7 +33,7 @@ function correction(tokenId = 't1') {
 
 // The CLI resolves data/songs.json relative to its own entry point.
 function workspace(t, songs = [exampleSong()]) {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'versetongue-editorial-'));
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'didaolect-editorial-'));
   t.after(() => fs.rmSync(root, {recursive: true, force: true}));
   const scripts = path.join(root, 'scripts');
   fs.mkdirSync(scripts);

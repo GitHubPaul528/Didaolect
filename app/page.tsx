@@ -151,9 +151,9 @@ export default function Home() {
     <main>
       <header className="topbar">
         <a className="brand" href="#library">
-          <b>歌</b>VerseTongue
+          <b>道</b>Didaolect
         </a>
-        <p>粤语 · 闽南语发音索引</p>
+        <p>地道 · 粤语与闽南语发音索引</p>
       </header>
       <section className={`workspace ${reading ? 'isReading' : 'isBrowsing'}`} id="library">
         <aside className="catalog">

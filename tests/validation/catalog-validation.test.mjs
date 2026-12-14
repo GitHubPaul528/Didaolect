@@ -40,7 +40,7 @@ function makeValidSong(id = 'sample-song') {
 }
 
 function createFixture(t, files) {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'versetongue-validate-'));
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'didaolect-validate-'));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
   const dataDir = path.join(root, 'data');
   const songsDir = path.join(dataDir, 'songs');

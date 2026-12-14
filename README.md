@@ -1,6 +1,6 @@
 简体中文 | [English](./README.en.md)
 
-# VerseTongue
+# Didaolect（地道）
 
 粤语与闽南语歌曲逐字发音索引。每句歌词同时对照呈现**原词、标准注音（粤拼 Jyutping / 台罗 Tâi-lô）与普通话近音**，面向想快速上手跟唱方言歌曲的读者，以及共同维护曲库的协作者。
 
@@ -62,7 +62,7 @@ server {
     listen 80;
     server_name your-domain.example.com;
 
-    root /path/to/VerseTongue/dist;
+    root /path/to/Didaolect/dist;
     index index.html;
 
     # 入口页与曲库目录索引禁用强缓存，确保新歌发布后立刻生效

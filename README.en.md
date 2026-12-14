@@ -1,6 +1,6 @@
 [简体中文](./README.md) | English
 
-# VerseTongue
+# Didaolect
 
 A character-aligned pronunciation index for Cantonese and Hokkien songs. Each lyric line aligns **original lyrics, standard romanization (Jyutping / Tâi-lô), and Mandarin near-sound hints** in three rows, designed for learners and collaborative catalog maintainers.
 

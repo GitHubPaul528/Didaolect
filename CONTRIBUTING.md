@@ -1,6 +1,6 @@
-# VerseTongue 共创与维护指南
+# Didaolect 共创与维护指南
 
-欢迎一起维护 VerseTongue 曲库！本仓库采用 **一歌一文件（`data/songs/<id>.json`）+ 自动化校验** 的协作方式，让加歌、改词与部署尽可能简单、无冲突。
+欢迎一起维护 Didaolect 曲库！本仓库采用 **一歌一文件（`data/songs/<id>.json`）+ 自动化校验** 的协作方式，让加歌、改词与部署尽可能简单、无冲突。
 
 ---
 
