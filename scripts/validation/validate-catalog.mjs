@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { listSongFiles } from '../catalog-io.mjs';
 import { validatePublication } from '../editorial.mjs';
+import { validateTokenAlignment } from './phonetics.mjs';
 
 const VALID_LANGUAGES = new Set(['粤语', '闽南语']);
 const VALID_SINGERS = new Set(['女', '男', '合']);
@@ -171,6 +172,11 @@ export function validateCatalog({ dataDir, publicDir }) {
           }
           if (typeof token?.phonetic !== 'string' || typeof token?.near !== 'string') {
             errors.push(`${label}: 第 ${lineIdx + 1} 行第 ${tokenIdx + 1} 个字词 phonetic/near 必须是字符串`);
+          } else if (VALID_LANGUAGES.has(song.language)) {
+            const alignmentIssues = validateTokenAlignment(song.language, token);
+            for (const issue of alignmentIssues) {
+              errors.push(`${label}: 第 ${lineIdx + 1} 行第 ${tokenIdx + 1} 个字词 ${issue}`);
+            }
           }
         });
       });

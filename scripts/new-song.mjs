@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { validateTokenAlignment, verifySourceTextAlignment } from './validation/phonetics.mjs';
 
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const INITIAL_PATTERN = /^[A-Z]$/;
@@ -99,6 +100,25 @@ export function buildSongFromDraft(draft) {
 
     return lineObj;
   });
+
+  if (draft.sourceText !== undefined || draft.sourceLines !== undefined) {
+    const mismatch = verifySourceTextAlignment(lines, draft.sourceLines ?? draft.sourceText);
+    if (mismatch) {
+      throw new Error(`原歌词回拼校验失败：${mismatch}`);
+    }
+  }
+
+  const phoneticErrors = [];
+  lines.forEach((line, lineIdx) => {
+    line.tokens.forEach((token, tokenIdx) => {
+      for (const issue of validateTokenAlignment(language, token)) {
+        phoneticErrors.push(`第 ${lineIdx + 1} 行第 ${tokenIdx + 1} 字：${issue}`);
+      }
+    });
+  });
+  if (phoneticErrors.length > 0) {
+    throw new Error(`注音与对齐校验失败（共 ${phoneticErrors.length} 项）：\n- ${phoneticErrors.slice(0, 10).join('\n- ')}`);
+  }
 
   const song = {
     id,

@@ -4,6 +4,7 @@ All notable changes to Didaolect will be documented in this file.
 
 ## [Unreleased]
 
+- Enforce strict Jyutping/Tâi-lô syllable & entering-tone rules, 1-Han-character-per-token alignment checks, and optional `sourceText` round-trip verification in `scripts/validation/phonetics.mjs`, `validate-catalog.mjs`, and `new-song.mjs`. / 新增粤拼/台罗声韵调与入声规则硬校验、一字一音节粒度锁及 `sourceText` 原歌词回拼防漏字校验。
 - Add standardized AI-assisted song onboarding workflow (`workflows/add-song/SKILL.md`), repo-level agent instructions (`.github/copilot-instructions.md`), and deterministic song generator CLI (`scripts/new-song.mjs` / `npm run new:song`) with unit tests. / 新增标准化 AI 对话式新歌入库工作流（`workflows/add-song/SKILL.md`）、仓库级 Agent 指引与标准单曲生成脚本（`npm run new:song`）及单元测试。
 
 ## [v0.1.0] - 2026-12-14

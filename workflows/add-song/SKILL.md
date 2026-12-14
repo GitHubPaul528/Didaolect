@@ -68,7 +68,7 @@ description: >-
 
 ## Step 5 · 调用 `scripts/new-song.mjs` 生成标准单曲文件
 
-将整理好的紧凑草稿写入临时文件（例如 `/tmp/didaolect-draft.json`，**不要留在仓库内**）：
+将整理好的紧凑草稿写入临时文件（例如 `/tmp/didaolect-draft.json`，**不要留在仓库内**）。强烈建议填入 `sourceText`（原始完整歌词按行换行），生成器会自动将拆分出的 `lines` 回拼并与原歌词逐行核对，确保零漏字、零错位，同时校验每个汉字的粤拼/台罗音节与入声调号：
 
 ```json
 {
@@ -86,6 +86,7 @@ description: >-
   "url": "https://example.com/song",
   "note": "本曲注音与版本说明。",
   "textPermission": "用户提供",
+  "sourceText": "歌詞",
   "lines": [
     {
       "singer": "男",
