@@ -1,4 +1,5 @@
 'use client';
+import { ArtistFilter } from './ArtistFilter';
 import Image from 'next/image';
 import { AlbumHeader } from './AlbumHeader';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
@@ -13,6 +14,10 @@ function normalizeLyricLine(line: LyricLine): LyricLine {
   const prefix = line.tokens.slice(0, 3).map(token => token.text).join('');
   const matched = prefix.match(singerPrefixPattern);
   return matched ? { id: line.id, singer: matched[1] as Singer, tokens: line.tokens.slice(3) } : line;
+}
+
+function compareSongs(a: CatalogIndexEntry, b: CatalogIndexEntry) {
+  return a.initial.localeCompare(b.initial) || a.title.localeCompare(b.title, 'zh-CN');
 }
 
 export default function Home() {
@@ -64,14 +69,42 @@ export default function Home() {
   }, [songs, lang]);
 
   const filtered = useMemo(
-    () =>
-      filterSongs(songs, { q, lang, artist }).sort(
-        (a, b) => a.initial.localeCompare(b.initial) || a.title.localeCompare(b.title, 'zh-CN'),
-      ),
+    () => filterSongs(songs, { q, lang, artist }).sort(compareSongs),
     [songs, q, lang, artist],
   );
 
-  const letters = useMemo(() => [...new Set(filtered.map(s => s.initial))], [filtered]);
+  const groups = useMemo(() => {
+    const byInitial = new Map<string, CatalogIndexEntry[]>();
+    for (const song of filtered) {
+      const group = byInitial.get(song.initial);
+      if (group) group.push(song);
+      else byInitial.set(song.initial, [song]);
+    }
+    return [...byInitial];
+  }, [filtered]);
+  const listRef = useRef<HTMLDivElement>(null);
+  const searchRef = useRef<HTMLInputElement>(null);
+  const filtering = !!q || lang !== '全部' || !!artist;
+
+  useLayoutEffect(() => {
+    listRef.current?.scrollTo(0, 0);
+  }, [filtered]);
+
+  function resetFilters() {
+    setQ('');
+    setLang('全部');
+    setArtist(null);
+    searchRef.current?.focus();
+  }
+
+  function jumpTo(initial: string) {
+    const group = document.getElementById(`song-group-${initial}`);
+    const list = listRef.current;
+    if (!group || !list) return;
+    list.scrollTop += group.getBoundingClientRect().top - list.getBoundingClientRect().top - 4;
+    group.querySelector('button')?.focus({ preventScroll: true });
+  }
+
   const selectedEntry = selectSong(filtered, id);
   const selectedId = selectedEntry?.id ?? null;
 
@@ -142,12 +175,10 @@ export default function Home() {
     }
   }, [selectedId, reading]);
 
-  const chooseArtist = (name: string) => {
-    const next = artist === name ? null : name;
-    setArtist(next);
-    if (next) {
-      const first = filterSongs(songs, { lang, q, artist: next })
-        .sort((a, b) => a.initial.localeCompare(b.initial))[0];
+  const chooseArtist = (name: string | null) => {
+    setArtist(name);
+    if (name) {
+      const first = filterSongs(songs, { lang, q, artist: name }).sort(compareSongs)[0];
       if (first) setId(first.id);
     }
   };
@@ -167,83 +198,72 @@ export default function Home() {
         <aside className="catalog" aria-label="歌曲目录">
           <div className="catalogHeading">
             <h1>曲库</h1>
-            {catalogStatus === 'ready' && <span role="status">{filtered.length} 首歌曲</span>}
+            {catalogStatus === 'ready' && <span role="status">{filtered.length} 首</span>}
+            {filtering && <button onClick={resetFilters}>重置筛选</button>}
           </div>
           <label className="searchBox">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
             </svg>
-            <input type="search" value={q} onChange={e => setQ(e.target.value)}
+            <input ref={searchRef} type="search" value={q} onChange={e => setQ(e.target.value)}
               aria-label="搜索歌名或歌手" placeholder="搜索歌名或歌手" />
           </label>
-          <div className="filters" role="group" aria-label="语言">
-            {(['全部', '粤语', '闽南语'] as const).map(x => (
-              <button
-                aria-pressed={lang === x}
-                className={lang === x ? 'active' : ''}
-                onClick={() => {
-                  setLang(x);
-                  setArtist(null);
-                }}
-                key={x}
-              >
-                {x}
-              </button>
-            ))}
+          <div className="filterRow">
+            <div className="filters" role="group" aria-label="语言">
+              {(['全部', '粤语', '闽南语'] as const).map(x => (
+                <button
+                  aria-pressed={lang === x}
+                  className={lang === x ? 'active' : ''}
+                  onClick={() => {
+                    if (x === lang) return;
+                    setLang(x);
+                    setArtist(null);
+                  }}
+                  key={x}
+                >
+                  {x}
+                </button>
+              ))}
+            </div>
+            <ArtistFilter artists={rankedArtists} value={artist} onChange={chooseArtist} />
           </div>
-          <div className="artistTags" role="group" aria-label="按收录歌曲数排列的歌手">
-            {rankedArtists.map(item => (
-              <button
-                aria-pressed={artist === item.name}
-                className={artist === item.name ? 'active' : ''}
-                onClick={() => chooseArtist(item.name)}
-                key={item.name}
-              >
-                {item.name}
-                {item.count > 1 && <small>{item.count}</small>}
-              </button>
-            ))}
-          </div>
-          {!!letters.length && (
+          {groups.length > 1 && (
             <nav className="letterIndex" aria-label="按歌名首字母索引">
-              <span>首字母</span>
-              {letters.map(letter => (
-                <a href={`#song-group-${letter}`} key={letter}>
+              {groups.map(([letter]) => (
+                <button onClick={() => jumpTo(letter)} key={letter} aria-label={`跳到 ${letter}`}>
                   {letter}
-                </a>
+                </button>
               ))}
             </nav>
           )}
-          <div className="songList">
+          <div className="songList" ref={listRef}>
             {catalogStatus === 'loading' && <p role="status">正在加载曲库…</p>}
             {catalogStatus === 'error' && <p role="status">曲库加载失败，请刷新重试。</p>}
             {catalogStatus === 'ready' &&
-              letters.map(letter => (
+              groups.map(([letter, entries]) => (
                 <section className="songGroup" id={`song-group-${letter}`} key={letter}>
                   <b className="songGroupLetter">{letter}</b>
-                  {filtered
-                    .filter(s => s.initial === letter)
-                    .map(s => (
-                      <button
-                        aria-current={selectedId === s.id ? 'true' : undefined}
-                        className={`songCard ${selectedId === s.id ? 'selected' : ''}`}
-                        onClick={() => {
-                          setId(s.id);
-                          setReading(true);
-                        }}
-                        key={s.id}
-                      >
-                        <Image src={s.cover} width={44} height={44} unoptimized alt="" />
-                        <span className="songInfo">
-                          <strong>{s.title}</strong>
-                          <span title={s.album}>{s.artist} · {s.year}</span>
-                        </span>
-                        <span className="language">{s.language}</span>
-                      </button>
-                    ))}
+                  {entries.map(s => (
+                    <button
+                      aria-current={selectedId === s.id ? 'true' : undefined}
+                      className={`songCard ${selectedId === s.id ? 'selected' : ''}`}
+                      onClick={() => {
+                        setId(s.id);
+                        setReading(true);
+                      }}
+                      key={s.id}
+                    >
+                      <Image src={s.cover} width={44} height={44} unoptimized alt="" />
+                      <span className="songInfo">
+                        <strong>{s.title}</strong>
+                        <span title={s.album}>{s.artist} · {s.year}</span>
+                      </span>
+                      {lang === '全部' && <span className="language">{s.language}</span>}
+                    </button>
+                  ))}
                 </section>
               ))}
-            {catalogStatus === 'ready' && !filtered.length && <p>没有找到匹配歌曲。</p>}
+            {catalogStatus === 'ready' && !filtered.length && <p>{songs.length ? '没有找到匹配歌曲' : '曲库暂无歌曲'}</p>}
           </div>
         </aside>
         <article
