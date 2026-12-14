@@ -36,3 +36,14 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# local editorial backups and transient lock/temp files
+/data/editorial-backups/
+/data/*.tmp
+/data/*.lock
+
+# local-only multi-agent workflow docs (kept on local disk, never pushed to GitHub)
+/AGENTS.md
+/docs/*.md
+/docs/work-orders/
+/docs/design/
