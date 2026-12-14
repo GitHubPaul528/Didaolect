@@ -5,7 +5,7 @@ import { AlbumHeader } from './AlbumHeader';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { artistNames, filterSongs, selectSong, checkedPreferences } from '../lib/catalog.mjs';
 import type { CatalogIndexEntry, Lang, LyricLine, PublicSong, Singer } from './catalog-data/types';
-import { ReadingHelp, Corrections } from './ReadingTools';
+import { ReadingHelp } from './ReadingTools';
 
 const singerPrefixPattern = /^[（(](女|男|合)[）)]$/;
 
@@ -18,6 +18,17 @@ function normalizeLyricLine(line: LyricLine): LyricLine {
 
 function compareSongs(a: CatalogIndexEntry, b: CatalogIndexEntry) {
   return a.initial.localeCompare(b.initial) || a.title.localeCompare(b.title, 'zh-CN');
+}
+
+function SoundWave() {
+  const heights = [4, 7, 5, 11, 9, 6, 16, 23, 12, 8, 19, 36, 22, 14, 8, 16, 10, 6, 12, 24, 42, 62, 37, 19, 29, 16, 9, 6, 11, 18, 32, 20, 13, 7, 4];
+  return (
+    <svg className="soundWave" viewBox="0 0 280 68" aria-hidden="true">
+      {heights.map((height, i) => (
+        <path key={i} d={`M${4 + 8 * i} ${34 - height / 2}v${height}`} opacity={0.16 + i / 48} />
+      ))}
+    </svg>
+  );
 }
 
 export default function Home() {
@@ -43,7 +54,6 @@ export default function Home() {
       .then(list => {
         if (cancelled) return;
         setSongs(list);
-        setId(prev => prev || list[0]?.id || '');
         setCatalogStatus('ready');
       })
       .catch(() => {
@@ -105,7 +115,8 @@ export default function Home() {
     group.querySelector('button')?.focus({ preventScroll: true });
   }
 
-  const selectedEntry = selectSong(filtered, id);
+  const [reading, setReading] = useState(false);
+  const selectedEntry = reading ? selectSong(filtered, id) : null;
   const selectedId = selectedEntry?.id ?? null;
 
   useEffect(() => {
@@ -167,13 +178,44 @@ export default function Home() {
     }
   };
 
-  const [reading, setReading] = useState(false);
-  useLayoutEffect(() => {
-    if (reading && window.matchMedia('(max-width: 900px)').matches) {
-      detailRef.current?.focus({ preventScroll: true });
-      detailRef.current?.scrollIntoView({ block: 'start' });
+  const homeScroll = useRef(0);
+  const returnTo = useRef<string | null>(null);
+
+  useEffect(() => {
+    function navigate() {
+      setReading(Boolean(window.history.state?.didaolectReader));
     }
-  }, [selectedId, reading]);
+    window.addEventListener('popstate', navigate);
+    return () => window.removeEventListener('popstate', navigate);
+  }, []);
+
+  function openSong(songId: string) {
+    if (!reading) {
+      homeScroll.current = window.scrollY;
+      window.history.pushState({ didaolectReader: true }, '', location.href);
+    }
+    returnTo.current = songId;
+    setId(songId);
+    setReading(true);
+    window.scrollTo(0, 0);
+  }
+
+  function goHome() {
+    if (window.history.state?.didaolectReader) window.history.back();
+    else setReading(false);
+  }
+
+  useLayoutEffect(() => {
+    if (reading) {
+      detailRef.current?.focus({ preventScroll: true });
+      listRef.current?.querySelector('.selected')?.scrollIntoView({ block: 'nearest' });
+      window.scrollTo(0, 0);
+    } else if (returnTo.current) {
+      window.scrollTo(0, homeScroll.current);
+      const last = document.getElementById('cover-' + returnTo.current);
+      (last ?? searchRef.current)?.focus({ preventScroll: true });
+    }
+  }, [reading]);
 
   const chooseArtist = (name: string | null) => {
     setArtist(name);
@@ -186,28 +228,38 @@ export default function Home() {
   return (
     <main>
       <header className="topbar">
-        <a className="brand" href="#library">
+        <button className="brand" aria-label="地道 Didaolect 首页" onClick={() => {
+          if (reading) goHome();
+          else {
+            resetFilters();
+            window.scrollTo(0, 0);
+          }
+        }}>
           <svg viewBox="0 0 40 40" aria-hidden="true">
             <path d="M4 17v6m8-13v20m8-26v32m8-24v16m8-11v6" />
           </svg>
           地道 <span>Didaolect</span>
-        </a>
-        <p>粤语与闽南语歌曲发音索引</p>
+        </button>
+        {reading ? <button className="homeLink" onClick={goHome}>返回首页</button> : <p>粤语与闽南语歌曲发音索引</p>}
       </header>
-      <section className={`workspace ${reading ? 'isReading' : 'isBrowsing'}`} id="library">
-        <aside className="catalog" aria-label="歌曲目录">
+      <section className={reading ? "workspace isReading" : "shelf"} id="library">
+        <aside className={reading ? "catalog" : "collection"} aria-label="歌曲目录">
           <div className="catalogHeading">
             <h1>曲库</h1>
             {catalogStatus === 'ready' && <span role="status">{filtered.length} 首</span>}
             {filtering && <button onClick={resetFilters}>重置筛选</button>}
           </div>
-          <label className="searchBox">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
-            </svg>
-            <input ref={searchRef} type="search" value={q} onChange={e => setQ(e.target.value)}
-              aria-label="搜索歌名或歌手" placeholder="搜索歌名或歌手" />
-          </label>
+          <div className="searchStrip">
+            {!reading && <SoundWave />}
+            <label className="searchBox">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10" cy="10" r="7" /><path d="m15 15 6 6" />
+              </svg>
+              <input ref={searchRef} type="search" value={q} onChange={e => setQ(e.target.value)}
+                aria-label="搜索歌名或歌手" placeholder="搜索歌名或歌手" />
+            </label>
+            {!reading && <SoundWave />}
+          </div>
           <div className="filterRow">
             <div className="filters" role="group" aria-label="语言">
               {(['全部', '粤语', '闽南语'] as const).map(x => (
@@ -227,7 +279,7 @@ export default function Home() {
             </div>
             <ArtistFilter artists={rankedArtists} value={artist} onChange={chooseArtist} />
           </div>
-          {groups.length > 1 && (
+          {reading && groups.length > 1 && (
             <nav className="letterIndex" aria-label="按歌名首字母索引">
               {groups.map(([letter]) => (
                 <button onClick={() => jumpTo(letter)} key={letter} aria-label={`跳到 ${letter}`}>
@@ -236,21 +288,18 @@ export default function Home() {
               ))}
             </nav>
           )}
-          <div className="songList" ref={listRef}>
+          <div className={reading ? "songList" : "coverGrid"} ref={listRef}>
             {catalogStatus === 'loading' && <p role="status">正在加载曲库…</p>}
             {catalogStatus === 'error' && <p role="status">曲库加载失败，请刷新重试。</p>}
             {catalogStatus === 'ready' &&
-              groups.map(([letter, entries]) => (
+              reading && groups.map(([letter, entries]) => (
                 <section className="songGroup" id={`song-group-${letter}`} key={letter}>
                   <b className="songGroupLetter">{letter}</b>
                   {entries.map(s => (
                     <button
                       aria-current={selectedId === s.id ? 'true' : undefined}
                       className={`songCard ${selectedId === s.id ? 'selected' : ''}`}
-                      onClick={() => {
-                        setId(s.id);
-                        setReading(true);
-                      }}
+                      onClick={() => { setId(s.id); window.scrollTo(0, 0); }}
                       key={s.id}
                     >
                       <Image src={s.cover} width={44} height={44} unoptimized alt="" />
@@ -263,27 +312,23 @@ export default function Home() {
                   ))}
                 </section>
               ))}
+            {!reading && filtered.map((song, index) => (
+              <button key={song.id} id={'cover-' + song.id} className="coverItem" onClick={() => openSong(song.id)}>
+                <Image src={song.cover} width={240} height={240} loading={index < 6 ? 'eager' : 'lazy'} unoptimized alt="" />
+                <strong>{song.title}</strong>
+                <span>{song.artist}</span>
+              </button>
+            ))}
             {catalogStatus === 'ready' && !filtered.length && <p>{songs.length ? '没有找到匹配歌曲' : '曲库暂无歌曲'}</p>}
           </div>
         </aside>
-        <article
+        {reading && <article
           className={`detail ${!prefs.phonetic ? 'hidePhonetic' : ''} ${!prefs.near ? 'hideNear' : ''}`}
           style={{ '--reading-scale': prefs.scale } as React.CSSProperties}
           ref={detailRef}
           tabIndex={-1}
           aria-label={selectedEntry ? `${selectedEntry.title}发音阅读` : '没有匹配歌曲'}
         >
-          <button
-            className="backToCatalog"
-            onClick={() => {
-              setReading(false);
-              requestAnimationFrame(() =>
-                document.querySelector<HTMLButtonElement>('.songCard.selected')?.focus(),
-              );
-            }}
-          >
-            ← 返回歌单
-          </button>
           {catalogStatus === 'loading' ? (
             <p role="status">正在加载歌曲内容…</p>
           ) : selectedEntry ? (
@@ -319,36 +364,26 @@ export default function Home() {
                     普通话近音
                   </label>
                 </div>
-                {activeSong && <ReadingHelp song={activeSong} />}
+                {activeSong && <ReadingHelp key={activeSong.id} song={activeSong} />}
               </div>
               {prefError && <p role="status">{prefError}</p>}
               {songError && <p role="status">{songError}</p>}
               {activeSong ? (
-                <>
-                  {activeSong.lines.map(normalizeLyricLine).map((line, n) => (
-                    <section className="lyricBlock alignedBlock" key={line.id}>
-                      {line.singer && <span className={`singerTag singer-${line.singer}`}>{line.singer}</span>}
-                      <small>{String(n + 1).padStart(2, '0')}</small>
-                      <div className="tokenLine">
-                        {line.tokens.map(token => (
-                          <div className={`tokenCell ${!token.phonetic ? 'punctuation' : ''}`} key={token.id}>
-                            <span className="tokenLyric">{token.text}</span>
-                            <span className="tokenPhonetic">{token.phonetic || '\u00a0'}</span>
-                            <span className="tokenNear">{token.near || '\u00a0'}</span>
-                          </div>
-                        ))}
-                      </div>
-                    </section>
-                  ))}
-                  <footer>
-                    <a href={activeSong.url} target="_blank" rel="noreferrer">
-                      版本来源：{activeSong.source} ↗
-                    </a>
-                  </footer>
-                  {activeSong.lines.length > 0 && activeSong.lines[0].tokens.length > 0 && (
-                    <Corrections key={activeSong.id} song={activeSong} />
-                  )}
-                </>
+                activeSong.lines.map(normalizeLyricLine).map((line, n) => (
+                  <section className="lyricBlock alignedBlock" key={line.id}>
+                    {line.singer && <span className={`singerTag singer-${line.singer}`}>{line.singer}</span>}
+                    <small>{String(n + 1).padStart(2, '0')}</small>
+                    <div className="tokenLine">
+                      {line.tokens.map(token => (
+                        <div className={`tokenCell ${!token.phonetic ? 'punctuation' : ''}`} key={token.id}>
+                          <span className="tokenLyric">{token.text}</span>
+                          <span className="tokenPhonetic">{token.phonetic || '\u00a0'}</span>
+                          <span className="tokenNear">{token.near || '\u00a0'}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </section>
+                ))
               ) : (
                 !songError && <p role="status">正在加载《{selectedEntry.title}》逐字注音…</p>
               )}
@@ -356,7 +391,7 @@ export default function Home() {
           ) : (
             <p role="status">没有匹配歌曲，请调整搜索或筛选。</p>
           )}
-        </article>
+        </article>}
       </section>
     </main>
   );

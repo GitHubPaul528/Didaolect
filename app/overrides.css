@@ -165,7 +165,6 @@
 
 /* Album and reading controls */
 .detail { padding: 28px var(--gutter) 80px; outline: none; }
-.backToCatalog { display: none; }
 .detailHead {
   --cover-tone: #958c88;
   --cover: clamp(132px, 11.2vw, 168px);
@@ -210,7 +209,7 @@
 .toolbar, .readingSettings, .readingSettings label { display: flex; align-items: center; }
 .toolbar {
   justify-content: space-between;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 10px;
   padding: 17px 0;
   font-size: 14px;
@@ -219,16 +218,58 @@
 .readingSettings { gap: 22px; flex-wrap: wrap; }
 .readingSettings label { gap: 7px; cursor: pointer; min-height: 34px; }
 .readingSettings input { width: 16px; height: 16px; }
-select, .corrections input {
+select {
   background: white;
   padding: 6px 9px;
   border: 1px solid #d6d0ce;
   border-radius: 7px;
 }
-summary { color: var(--muted); padding: 7px 0; }
-.readingHelp[open] { width: 100%; }
-details p { margin: 8px 0; max-width: 42em; line-height: 1.8; }
-.detail a, .backToCatalog { color: var(--accent); }
+.readingHelp { position: relative; flex: none; }
+.helpTrigger {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: var(--muted);
+}
+.helpTrigger[aria-expanded=true] { color: var(--accent); background: var(--wash); }
+.helpBubble {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 1;
+  width: min(380px, 100vw - 28px);
+  padding-top: 8px;
+}
+.helpBubble::before {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 3px;
+  width: 10px;
+  height: 10px;
+  transform: rotate(45deg);
+  background: white;
+  border: solid var(--line);
+  border-width: 1px 0 0 1px;
+}
+.helpContent {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 8px 28px #39252117, 0 2px 6px #39252108;
+  padding: 16px 18px;
+  max-height: 55dvh;
+  overflow: auto;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.helpContent h3 { margin: 0; color: var(--muted); font-size: 12px; font-weight: 500; }
+.helpContent p { margin-top: 5px; }
+.helpContent .helpMeta { margin-top: 9px; color: var(--muted); font-size: 12px; }
+.helpContent section + section { border-top: 1px solid var(--line); margin-top: 13px; padding-top: 12px; }
+.detail a, .homeLink { color: var(--accent); }
 .detail a { text-decoration: underline; text-underline-offset: 4px; }
 
 /* Each column wraps as a whole, including when one reading is hidden. */
@@ -264,11 +305,7 @@ details p { margin: 8px 0; max-width: 42em; line-height: 1.8; }
 .tokenPhonetic { color: var(--accent); font: 550 1em/1.35 ui-monospace, Menlo, monospace; }
 .tokenNear { color: var(--muted); }
 .hidePhonetic .tokenPhonetic, .hideNear .tokenNear { display: none; }
-footer, .detail > p, .songList p { padding: 24px 0; }
-.corrections form { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin: 14px 0; }
-.corrections label { display: grid; gap: 6px; grid-template-columns: minmax(0,1fr); }
-.corrections button { border-radius: 8px; padding: 10px 16px; }
-.corrections button:enabled { background: var(--ink); color: white; }
+.detail > p, .songList p { padding: 24px 0; }
 
 @media (min-width: 901px), (max-width: 600px) {
   .songGroup { position: relative; padding-left: 23px; }
@@ -282,7 +319,6 @@ footer, .detail > p, .songList p { padding: 24px 0; }
   .isBrowsing .detail, .isReading .catalog { display: none; }
   .catalog { position: static; border: 0; padding: 18px 5% 0; }
   .detail { padding-top: 0; }
-  .backToCatalog { display: block; padding: 14px 0; }
   .songGroup { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
   .songGroupLetter { grid-column: 1 / -1; }
 }
@@ -293,7 +329,7 @@ footer, .detail > p, .songList p { padding: 24px 0; }
   .topbar p { font-size: 11px; letter-spacing: 0; }
   .workspace { --gutter: 14px; }
   .songGroupLetter { grid-column: auto; }
-  .songGroup, .corrections form { grid-template-columns: minmax(0,1fr); }
+  .songGroup { grid-template-columns: minmax(0,1fr); }
   .detailHead { --cover: clamp(88px, 26vw, 122px); border-radius: 12px; padding: 12px; gap: 14px; }
   .detailTitle h2 { font-size: 24px; }
   .artistName { font-size: 14px; margin-top: 4px; }
@@ -301,8 +337,9 @@ footer, .detail > p, .songList p { padding: 24px 0; }
   .notation { margin-top: 7px; gap: 4px; }
   .notation span { padding: 2px 6px; }
   .toolbar { font-size: 13px; padding: 12px 0 6px; gap: 2px; }
-  .readingSettings { width: 100%; gap: 6px; justify-content: space-between; }
+  .readingSettings { flex: 1; gap: 6px; justify-content: space-between; }
   .readingSettings label { gap: 4px; }
+  .readingSettings select { padding-inline: 4px; }
   .lyricBlock { grid-template-columns: 24px minmax(0,1fr); padding: 14px 0; }
   .lyricBlock small { justify-self: start; }
   .tokenLine { display: block; text-wrap: balance; line-height: 0; }
@@ -311,4 +348,87 @@ footer, .detail > p, .songList p { padding: 24px 0; }
 }
 @media (min-width: 901px) {
   html { scroll-padding-top: var(--bar); }
+}
+
+/* Home shares the reader's search and filters without selecting a song. */
+.homeLink { padding: 10px 0 10px 12px; font-size: 14px; }
+.catalog .searchStrip { display: contents; }
+.shelf { max-width: 1312px; margin: auto; padding: 0 40px 64px; }
+.collection {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 22px 32px;
+}
+.collection .searchStrip {
+  grid-area: 1 / 1 / 2 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3%;
+  padding: clamp(30px, 4vw, 60px) 0 clamp(14px, 2vw, 32px);
+}
+.soundWave { stroke: #d63643; stroke-width: 3.5; width: 24%; }
+.soundWave:last-child { transform: scaleX(-1); }
+.collection .searchBox {
+  flex: 1;
+  max-width: 580px;
+  min-width: 0;
+  border-radius: 32px;
+  padding: 0 22px;
+  box-shadow: 0 4px 16px #41262309;
+}
+.collection .searchBox input { height: 58px; font-size: 17px; }
+.collection .searchBox input::placeholder { font-size: 16px; }
+.collection .searchBox svg { color: var(--accent); width: 22px; }
+.collection .catalogHeading h1 { font-size: 25px; }
+.collection .filterRow { grid-template-columns: minmax(0, 212px) 150px; justify-content: space-between; }
+.collection .filters { background: none; gap: 4px; padding: 0; }
+.collection .filters button { border-radius: 20px; line-height: 38px; }
+.collection .filters .active { background: var(--wash); color: var(--accent); }
+.collection .artistPanel { left: auto; width: min(310px, 90vw); }
+.coverGrid {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  gap: 32px clamp(18px, 2vw, 28px);
+  align-items: start;
+}
+.coverGrid p { grid-column: 1 / -1; padding: 50px 0; text-align: center; color: var(--muted); }
+.coverItem { text-align: left; border-radius: 10px; }
+.coverItem img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 9px;
+  box-shadow: 0 2px 6px #35252712;
+}
+.coverItem strong { display: block; margin-top: 11px; font-size: 17px; font-weight: 650; }
+.coverItem span { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+@media (hover: hover) {
+  .coverItem:hover strong, .collection .filters button:hover { color: var(--accent); }
+  .coverItem:hover img { box-shadow: 0 5px 16px #35252726; }
+}
+@media (max-width: 1050px) {
+  .coverGrid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .shelf { padding-inline: 24px; }
+}
+@media (max-width: 760px) {
+  .collection { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .collection .searchStrip { padding: 22px 0 4px; }
+  .collection .searchBox input { height: 46px; }
+  .collection .catalogHeading h1 { font-size: 21px; }
+  .collection .filterRow { grid-template-columns: minmax(0, 200px) 35%; }
+  .coverGrid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px 16px; }
+  .soundWave { width: 17%; }
+}
+@media (max-width: 540px) {
+  .shelf { padding-inline: 16px; }
+  .soundWave { display: none; }
+  .collection .searchBox { padding-inline: 16px; }
+  .coverGrid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .coverItem strong { margin-top: 8px; font-size: 16px; }
+  .coverItem span { font-size: 13px; }
 }
