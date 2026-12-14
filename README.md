@@ -88,7 +88,8 @@ server {
 
 ## 共创与维护
 
-如何新增歌曲、修改字词注音、使用本地审校 CLI 及遵循歌词版权边界，请参阅 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+- **AI 对话式加歌（推荐）**：仓库内置标准化 Agent 入库工作流 [`workflows/add-song/SKILL.md`](./workflows/add-song/SKILL.md) 与生成器 `npm run new:song`。协作者拉取仓库后，直接对自己的 AI 助手说「帮我加一首《歌名》- 歌手」，即可按规范自动查重、提示补齐歌词/封面、生成逐字注音并通过 `npm run check` 校验。
+- 详细加歌模板、手动审校 CLI 及歌词版权红线，请参阅 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
 ## 内容与版权边界
 

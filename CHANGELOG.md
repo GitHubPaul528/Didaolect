@@ -4,6 +4,8 @@ All notable changes to Didaolect will be documented in this file.
 
 ## [Unreleased]
 
+- Add standardized AI-assisted song onboarding workflow (`workflows/add-song/SKILL.md`), repo-level agent instructions (`.github/copilot-instructions.md`), and deterministic song generator CLI (`scripts/new-song.mjs` / `npm run new:song`) with unit tests. / 新增标准化 AI 对话式新歌入库工作流（`workflows/add-song/SKILL.md`）、仓库级 Agent 指引与标准单曲生成脚本（`npm run new:song`）及单元测试。
+
 ## [v0.1.0] - 2026-12-14
 
 ### Release Highlights / 版本亮点

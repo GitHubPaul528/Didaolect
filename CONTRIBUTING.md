@@ -12,7 +12,22 @@
 
 ---
 
-## 二、5 分钟新增一首新歌
+## 二、推荐方式：用 AI 编程助手对话加歌（1 分钟上手）
+
+本仓库内置了面向协作者与各类 AI Agent（Antigravity、Claude Code、Codex、Cursor、GitHub Copilot 等）的标准化新歌入库工作流：
+
+- **操作规范**：[`workflows/add-song/SKILL.md`](./workflows/add-song/SKILL.md)
+- **标准生成器**：`npm run new:song -- <草稿.json>`（`scripts/new-song.mjs`，自动生成全局唯一稳定的行/字词 ID，避免手写出错）
+
+拉取仓库后，直接在你的 AI 编程助手中说：
+
+> 「按 `workflows/add-song/SKILL.md` 帮我加一首陈奕迅的《浮夸》」
+
+Agent 会自动完成：查重 → 核对专辑/年份/版本信息 → 如缺少合规歌词或封面则提示你补充 → 逐字生成粤拼/台罗与普通话近音 → 调用 `scripts/new-song.mjs` 生成 `data/songs/<id>.json` → 自动跑完 `npm run check` 质检。
+
+---
+
+## 三、手动新增一首新歌（5 分钟）
 
 ### 1. 准备封面图
 将正方形或常见比例的专辑封面放入 `public/covers/`，命名建议与歌曲 ID 一致，例如：
@@ -94,7 +109,7 @@ git push origin main
 
 ---
 
-## 三、修改既有歌曲与审校 CLI
+## 四、修改既有歌曲与审校 CLI
 
 - **小幅修正**：直接编辑对应的 `data/songs/<id>.json`，保持既有 `line.id` 和 `token.id` 不变，运行 `npm run check` 验证后提交。
 - **批量应用读者导出的纠错 JSON**：使用本地审校 CLI，自动完成原值比对、备份与历史记录：
@@ -112,7 +127,7 @@ node scripts/editorial.mjs publish <song-id>
 
 ---
 
-## 四、内容与版权红线
+## 五、内容与版权红线
 
 1. 不自动复制或批量抓取网络受版权保护的完整歌词；在线链接仅用于核对发行版本与校对短片段。
 2. 完整逐句标注应基于协作者自行提供或已获授权的文本，并在 `editorial.textPermission` 中如实记录来源依据。

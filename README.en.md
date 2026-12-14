@@ -44,7 +44,8 @@ Point Nginx `root` directly to `dist/` with `Cache-Control: no-cache` on `/index
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for how to add a new song, correct phonetics, run validation, and follow content/copyright boundaries.
+- **AI-assisted song onboarding**: This repo includes a standardized Agent playbook ([`workflows/add-song/SKILL.md`](./workflows/add-song/SKILL.md)) and generator (`npm run new:song`). Contributors can simply ask their coding agent to add a song by title and artist; the agent checks duplicates, prompts for missing lyrics/cover when needed, annotates phonetics, generates deterministic IDs, and verifies with `npm run check`.
+- See [CONTRIBUTING.md](./CONTRIBUTING.md) for manual templates, editorial CLI usage, and content/copyright boundaries.
 
 ## License
 

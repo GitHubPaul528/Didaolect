@@ -9,6 +9,7 @@
     "check:assets": "node scripts/check-song-assets.mjs",
     "check:catalog": "node scripts/validation/validate-catalog.mjs",
     "build:catalog": "node scripts/build-catalog.mjs",
+    "new:song": "node scripts/new-song.mjs",
     "typecheck": "tsc --noEmit --incremental false",
     "test": "node --test",
     "check": "npm run check:catalog && npm run typecheck && npm run lint && npm test && npm run build",
