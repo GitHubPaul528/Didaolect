@@ -1,12 +1,20 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateTokenAlignment, verifySourceTextAlignment } from './validation/phonetics.mjs';
+import {
+  checkNearQuality,
+  loadNearMap,
+  resolveNearHint,
+  stripToneDigits,
+  validateTokenAlignment,
+  verifySourceTextAlignment,
+} from './validation/phonetics.mjs';
 
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const INITIAL_PATTERN = /^[A-Z]$/;
 const VALID_LANGUAGES = new Set(['粤语', '闽南语']);
 const VALID_SINGERS = new Set(['女', '男', '合']);
+const HAN_CHAR_RE = /^\p{Script=Han}$/u;
 
 const SYSTEM_BY_LANGUAGE = {
   粤语: '粤拼 Jyutping',
@@ -24,7 +32,7 @@ function assertNonEmptyString(value, name) {
   return value.trim();
 }
 
-export function buildSongFromDraft(draft) {
+export function buildSongFromDraft(draft, options = {}) {
   if (!draft || typeof draft !== 'object' || Array.isArray(draft)) {
     throw new Error('草稿顶层必须是 JSON 对象');
   }
@@ -58,6 +66,9 @@ export function buildSongFromDraft(draft) {
     throw new Error('lines 必须是非空数组');
   }
 
+  const nearMap = options.nearMap ?? { 粤语: {}, 闽南语: {} };
+  const stats = { hanTokens: 0, mapped: 0, supplied: 0, pinyinFallback: 0, unmappedSyllables: new Set(), warnings: [] };
+
   const lines = draft.lines.map((rawLine, lineIndex) => {
     if (!rawLine || typeof rawLine !== 'object') {
       throw new Error(`第 ${lineIndex + 1} 行格式无效`);
@@ -78,24 +89,40 @@ export function buildSongFromDraft(draft) {
 
     lineObj.tokens = rawLine.tokens.map((rawToken, tokenIndex) => {
       const tokenId = `${lineId}-t${pad2(tokenIndex + 1)}`;
+      let text = '';
+      let phonetic = '';
+      let rawNear = '';
+
       if (Array.isArray(rawToken)) {
-        const [text, phonetic = '', near = ''] = rawToken;
-        return {
-          id: tokenId,
-          text: assertNonEmptyString(text, `第 ${lineIndex + 1} 行第 ${tokenIndex + 1} 个字词 text`),
-          phonetic: String(phonetic),
-          near: String(near),
-        };
+        text = assertNonEmptyString(rawToken[0], `第 ${lineIndex + 1} 行第 ${tokenIndex + 1} 个字词 text`);
+        phonetic = rawToken[1] !== undefined && rawToken[1] !== null ? String(rawToken[1]).trim() : '';
+        rawNear = rawToken[2] !== undefined && rawToken[2] !== null ? String(rawToken[2]).trim() : '';
+      } else if (rawToken && typeof rawToken === 'object') {
+        text = assertNonEmptyString(rawToken.text, `第 ${lineIndex + 1} 行第 ${tokenIndex + 1} 个字词 text`);
+        phonetic = typeof rawToken.phonetic === 'string' ? rawToken.phonetic.trim() : '';
+        rawNear = typeof rawToken.near === 'string' ? rawToken.near.trim() : '';
+      } else {
+        throw new Error(`第 ${lineIndex + 1} 行第 ${tokenIndex + 1} 个字词格式无效`);
       }
-      if (rawToken && typeof rawToken === 'object') {
-        return {
-          id: tokenId,
-          text: assertNonEmptyString(rawToken.text, `第 ${lineIndex + 1} 行第 ${tokenIndex + 1} 个字词 text`),
-          phonetic: typeof rawToken.phonetic === 'string' ? rawToken.phonetic : '',
-          near: typeof rawToken.near === 'string' ? rawToken.near : '',
-        };
+
+      let near = rawNear;
+      if (HAN_CHAR_RE.test(text) && phonetic) {
+        stats.hanTokens += 1;
+        const resolved = resolveNearHint(language, phonetic, rawNear, nearMap);
+        near = resolved.near;
+        if (resolved.source === 'map') stats.mapped += 1;
+        else if (resolved.source === 'supplied') stats.supplied += 1;
+        else {
+          stats.pinyinFallback += 1;
+          stats.unmappedSyllables.add(`${stripToneDigits(phonetic)} -> ${near}`);
+        }
       }
-      throw new Error(`第 ${lineIndex + 1} 行第 ${tokenIndex + 1} 个字词格式无效`);
+
+      const token = { id: tokenId, text, phonetic, near };
+      for (const warning of checkNearQuality(language, token)) {
+        stats.warnings.push(`第 ${lineIndex + 1} 行第 ${tokenIndex + 1} 字：${warning}`);
+      }
+      return token;
     });
 
     return lineObj;
@@ -155,11 +182,15 @@ export function buildSongFromDraft(draft) {
     song.aliases = draft.aliases.map(item => assertNonEmptyString(item, 'aliases[]'));
   }
 
+  if (options.returnMeta) {
+    return { song, stats };
+  }
   return song;
 }
 
-export function writeSongFromDraft({ draft, dataDir, force = false }) {
-  const song = buildSongFromDraft(draft);
+export function writeSongFromDraft({ draft, dataDir, force = false, nearMap }) {
+  const resolvedNearMap = nearMap ?? loadNearMap(dataDir);
+  const { song, stats } = buildSongFromDraft(draft, { nearMap: resolvedNearMap, returnMeta: true });
   const songsDir = path.join(dataDir, 'songs');
   fs.mkdirSync(songsDir, { recursive: true });
   const targetFile = path.join(songsDir, `${song.id}.json`);
@@ -169,7 +200,7 @@ export function writeSongFromDraft({ draft, dataDir, force = false }) {
   }
 
   fs.writeFileSync(targetFile, JSON.stringify(song, null, 2) + '\n', 'utf8');
-  return { file: targetFile, song };
+  return { file: targetFile, song, stats };
 }
 
 function parseCliArgs(argv) {
@@ -200,14 +231,28 @@ if (
     }
     const projectRoot = fileURLToPath(new URL('..', import.meta.url));
     const draft = JSON.parse(fs.readFileSync(inputFile, 'utf8'));
-    const { song } = writeSongFromDraft({
+    const { song, stats } = writeSongFromDraft({
       draft,
       dataDir: path.join(projectRoot, 'data'),
       force,
     });
+    const totalTokens = song.lines.reduce((sum, l) => sum + l.tokens.length, 0);
+    console.log(`已生成单曲文件：data/songs/${song.id}.json（${song.lines.length} 行，${totalTokens} 字词）`);
     console.log(
-      `已生成单曲文件：data/songs/${song.id}.json（${song.lines.length} 行，${song.lines.reduce((sum, l) => sum + l.tokens.length, 0)} 字词）`,
+      `近音填充统计：标准映射表命中 ${stats.mapped}，草稿自定义 ${stats.supplied}，拼音自动拼写 ${stats.pinyinFallback}`,
     );
+    if (stats.unmappedSyllables.size > 0) {
+      console.log(`新音节（可按需补充至 data/near-map.json）：${[...stats.unmappedSyllables].join('、')}`);
+    }
+    if (stats.warnings.length > 0) {
+      console.log(`近音人工复核提示（${stats.warnings.length} 项）：\n- ${stats.warnings.slice(0, 8).join('\n- ')}`);
+    }
+    console.log('\n前 3 行三行对照抽检：');
+    for (const line of song.lines.slice(0, 3)) {
+      console.log(`  词：${line.tokens.map(t => t.text).join(' ')}`);
+      console.log(`  音：${line.tokens.map(t => t.phonetic || '·').join(' ')}`);
+      console.log(`  近：${line.tokens.map(t => t.near || '·').join(' ')}\n`);
+    }
     console.log(`请确保封面文件存在：public${song.cover}，然后运行 npm run check 验证。`);
   } catch (error) {
     console.error(error.message);

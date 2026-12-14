@@ -1,47 +1,69 @@
-# Didaolect 共创与维护指南
+# Didaolect 共创与加歌指南
 
-欢迎一起维护 Didaolect 曲库！本仓库采用 **一歌一文件（`data/songs/<id>.json`）+ 自动化校验** 的协作方式，让加歌、改词与部署尽可能简单、无冲突。
-
----
-
-## 一、协作权限与提交流程
-
-- **当前阶段（核心成员共创）**：协作者拥有同等写入权限，可直接向 `main` 分支推送新歌或纠错改动，无需等待人工审核。
-- **自动安全网**：每次推送到 GitHub 后，GitHub Actions CI 会自动执行全量检查（JSON 格式、全局 ID 唯一性、封面存在性、TypeScript、Lint、测试与静态构建）。确认 CI 为绿灯后，即可通知运维在服务器拉取构建上线。
-- **未来扩展**：当引入更多外部贡献者时，可在 GitHub 仓库设置中为 `main` 开启分支保护（要求通过 Pull Request + 审核合入），现有文件结构与 CI 无需任何改造。
+欢迎一起共建 **Didaolect（地道）** 曲库！本仓库采用 **「一歌一文件 + 标准近音映射表 + AI 对话式入库 + 自动质检」**，让你几乎不用手写 JSON，几分钟就能准确加上一首新歌。
 
 ---
 
-## 二、推荐方式：用 AI 编程助手对话加歌（1 分钟上手）
+## 一、最快方式：用 AI 助手对话加歌（推荐）
 
-本仓库内置了面向协作者与各类 AI Agent（Antigravity、Claude Code、Codex、Cursor、GitHub Copilot 等）的标准化新歌入库工作流：
+只要你的电脑拉取了本仓库，用任意 AI 编程助手（**Antigravity、Claude Code、Codex、Cursor、GitHub Copilot** 等）打开项目目录，**直接发一句话就能加歌**：
 
-- **操作规范**：[`workflows/add-song/SKILL.md`](./workflows/add-song/SKILL.md)
-- **标准生成器**：`npm run new:song -- <草稿.json>`（`scripts/new-song.mjs`，自动生成全局唯一稳定的行/字词 ID，避免手写出错）
+### 第 1 步：拉取最新代码
+```bash
+git clone https://github.com/GitHubPaul528/Didaolect.git
+cd Didaolect
+npm ci
+```
+（以后每次加歌前先跑一次 `git pull` 即可。）
 
-拉取仓库后，直接在你的 AI 编程助手中说：
-
-> 「按 `workflows/add-song/SKILL.md` 帮我加一首陈奕迅的《浮夸》」
-
-Agent 会自动完成：查重 → 核对专辑/年份/版本信息 → 如缺少合规歌词或封面则提示你补充 → 逐字生成粤拼/台罗与普通话近音 → 调用 `scripts/new-song.mjs` 生成 `data/songs/<id>.json` → 自动跑完 `npm run check` 质检。
-
----
-
-## 三、手动新增一首新歌（5 分钟）
-
-### 1. 准备封面图
-将正方形或常见比例的专辑封面放入 `public/covers/`，命名建议与歌曲 ID 一致，例如：
-
+### 第 2 步：对你的 AI 助手说一句话（可直接复制）
 ```text
-public/covers/my-new-song.jpg
+请按 workflows/add-song/SKILL.md 帮我加一首陈奕迅的《浮夸》
+```
+如果你手里已经有歌词和封面图，也可以一次发给它：
+```text
+请按 workflows/add-song/SKILL.md 帮我加一首陈奕迅的《浮夸》，封面在 ~/Desktop/fukua.jpg，歌词如下：
+（粘贴歌词）
 ```
 
-支持 `.jpg`、`.jpeg`、`.png`、`.webp`、`.svg`。
+### 第 3 步：什么时候需要你人工辅助？
+整个入库流程几乎全自动，**只有以下两种情况 AI 会停下来请你帮忙**：
+1. **查不到合规歌词时**：把完整歌词文本直接粘贴给 AI 即可。
+2. **找不到专辑封面时**：把一张封面图发给 AI 或手动放进 `public/covers/<歌曲ID>.jpg`。
 
-### 2. 新建单曲 JSON 文件
-在 `data/songs/` 下新建 `<song-id>.json`（**文件名必须与 JSON 里的 `id` 完全一致**，仅允许小写字母、数字和连字符 `-`）。
+**其余全部由自动化机制完成**：
+- 自动查重，防止重复收录；
+- 自动逐字标注粤拼（Jyutping）或台罗（Tâi-lô）；
+- 自动查询 [`data/near-map.json`](./data/near-map.json) 填入全站统一的普通话近音（普通话无相近汉字时自动用最接近的拼音拼写）；
+- 自动将拆分出的字词回拼并与原始歌词逐行比对，**杜绝漏字、多字或错位**；
+- 自动调用 `npm run new:song` 生成全局唯一稳定的行/字词 ID；
+- 自动运行 `npm run check`（校验粤拼/台罗合法音节与入声调号、封面存在性、测试与纯静态构建）。
 
-最小结构示例：
+### 第 4 步：抽查绿灯后推送上线
+AI 跑完 `npm run check` 后会在终端打印前 3 行三行对照预览。你确认没问题（也可以跑 `npm run dev` 在浏览器看一眼），直接推送即可：
+
+```bash
+git add data/songs/<歌曲ID>.json public/covers/<歌曲ID>.jpg
+git commit -m "feat(catalog): add <歌曲ID> / 新增《<歌名>》"
+git push origin main
+```
+
+> **关于权限**：当前核心共创成员拥有同等写权限，可直接推送到 `main`，由 GitHub Actions CI 自动兜底质检；确认 Actions 绿灯后即可通知运维更新线上站点。
+
+---
+
+## 二、标准近音映射表（`data/near-map.json`）
+
+为了保证几百首歌里同一个粤拼/台罗音节的普通话近音**统一且贴切**，仓库内置了 [`data/near-map.json`](./data/near-map.json)（已覆盖 420+ 常用粤闽音节）：
+- 优先使用无歧义的常见普通话单音字（避开 `行、乐、重、长` 等高频多音字）；
+- 普通话没有接近汉字的音节（如粤语 `ng`、`m`、闽南语入声等），直接用最接近听感的拼音拼写；
+- 如果你在听原唱时觉得表里某个音节的近音可以更准，直接改 `data/near-map.json` 对应那一行，后续所有新歌都会自动受益。
+
+---
+
+## 三、手动使用生成器（不依赖 AI 时）
+
+如果你想自己整理草稿，只需写一个紧凑 JSON（**不用手写任何 `line.id` / `token.id`，也不用逐字手填 `near`**）：
 
 ```json
 {
@@ -51,86 +73,53 @@ public/covers/my-new-song.jpg
   "artist": "歌手名",
   "aliases": ["常用繁体或别名"],
   "language": "粤语",
-  "system": "粤拼 Jyutping",
   "version": "官方录音室版",
   "album": "专辑名",
   "cover": "/covers/my-new-song.jpg",
   "year": 2024,
-  "source": "版本核对来源名称",
-  "url": "https://example.com/reference-link",
+  "source": "版本核对来源",
+  "url": "https://example.com/reference",
   "note": "本曲读音与版本备注。",
-  "editorial": {
-    "status": "legacy-unreviewed",
-    "versionConfirmed": false,
-    "textPermission": "用户提供",
-    "rulesVersion": "legacy-number-tones-v1",
-    "reviewedAt": null,
-    "reviewer": null,
-    "reviewEvidence": null,
-    "history": []
-  },
+  "textPermission": "用户提供",
+  "sourceText": "歌詞",
   "lines": [
     {
-      "id": "my-new-song-l01",
       "singer": "男",
       "tokens": [
-        { "id": "my-new-song-l01-t01", "text": "歌", "phonetic": "go1", "near": "哥" },
-        { "id": "my-new-song-l01-t02", "text": "词", "phonetic": "ci4", "near": "词" }
+        ["歌", "go1"],
+        ["詞", "ci4"]
       ]
     }
   ]
 }
 ```
 
-**字段要点**：
-- `initial`：歌名首字母大写 `A-Z`（用于左侧字母索引分组）。
-- `language`：仅填 `"粤语"` 或 `"闽南语"`。
-- `lines[].id` 与 `tokens[].id`：**全曲库唯一**，强烈建议以 `<song-id>-l01`、`<song-id>-l01-t01` 命名，避免和其他歌曲冲突；确定后不要随意改动已有 ID。
-- `lines[].singer`：可选字段，仅在男女合唱时填写 `"男"`、`"女"` 或 `"合"`。
-- 标点或空白占位可将 `phonetic` 与 `near` 设为空字符串 `""`，但 `text` 不能为空。
-- `near`（普通话近音）优先用常见普通话汉字；若普通话没有发音接近的对应汉字，直接用最接近听感的拼音方式拼出（如 `ng`、`m`、`gei`、`kiang`），不要留空或硬凑怪字。
-
-### 3. 本地校验与预览
+然后放入封面 `public/covers/my-new-song.jpg`，运行：
 
 ```bash
-# 一键检查新歌结构、ID 唯一性、封面路径与完整构建
+npm run new:song -- /tmp/my-new-song-draft.json
 npm run check
-
-# 启动本地页面查看排版效果
-npm run dev
 ```
 
-全部通过后提交并推送到 `main`：
-
-```bash
-git add data/songs/my-new-song.json public/covers/my-new-song.jpg
-git commit -m "feat(catalog): add <song-id> / 新增《示例歌曲》"
-git push origin main
-```
+生成器会自动查表补齐 `near`、校验音节与原词回拼、生成 `data/songs/my-new-song.json`。
 
 ---
 
 ## 四、修改既有歌曲与审校 CLI
 
-- **小幅修正**：直接编辑对应的 `data/songs/<id>.json`，保持既有 `line.id` 和 `token.id` 不变，运行 `npm run check` 验证后提交。
-- **批量应用读者导出的纠错 JSON**：使用本地审校 CLI，自动完成原值比对、备份与历史记录：
-
-```bash
-# 1. 预览改动差异（只读，不修改曲库）
-node scripts/editorial.mjs preview 纠错文件.json
-
-# 2. 整批应用修改（自动在 data/editorial-backups/ 生成写前备份）
-node scripts/editorial.mjs apply 纠错文件.json --reviewer 你的署名
-
-# 3. 补齐全部审校依据后标记为已审校
-node scripts/editorial.mjs publish <song-id>
-```
+- **小幅修正**：直接编辑对应的 `data/songs/<id>.json`，保持既有 `line.id` 与 `token.id` 不变，运行 `npm run check` 验证后提交。
+- **批量应用网页导出的纠错 JSON**：
+  ```bash
+  node scripts/editorial.mjs preview Didaolect-待审校.json
+  node scripts/editorial.mjs apply Didaolect-待审校.json --reviewer 你的署名
+  node scripts/editorial.mjs publish <song-id>
+  ```
 
 ---
 
 ## 五、内容与版权红线
 
-1. 不自动复制或批量抓取网络受版权保护的完整歌词；在线链接仅用于核对发行版本与校对短片段。
-2. 完整逐句标注应基于协作者自行提供或已获授权的文本，并在 `editorial.textPermission` 中如实记录来源依据。
-3. 尚未核实的信息保持 `null` 或 `false`，不编造审校记录。
-4. 提交中不要包含本机绝对路径、个人隐私信息或临时备份文件（`data/editorial-backups/` 已在 `.gitignore` 中忽略）。
+1. 不自动抓取或批量搬运网络受版权保护的完整歌词；公开链接仅用于核对版本与校对短片段。
+2. 完整歌词应使用协作者提供或已获授权的文本，并在 `editorial.textPermission` 如实标注来源。
+3. 未人工听原唱完整核对前，保持 `editorial.status: "legacy-unreviewed"`，不伪造审校记录。
+4. 提交前确保不含本机绝对路径或临时备份文件（`data/editorial-backups/` 已在 `.gitignore` 中忽略）。

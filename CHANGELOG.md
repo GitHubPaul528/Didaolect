@@ -4,6 +4,8 @@ All notable changes to Didaolect will be documented in this file.
 
 ## [Unreleased]
 
+- Add standardized Mandarin near-sound mapping table (`data/near-map.json`, 420+ Cantonese & Hokkien syllables) with automatic `near` filling, pinyin fallback, polyphone/false-friend warnings, and 3-row terminal preview in `scripts/new-song.mjs`. / 新增标准近音映射表（`data/near-map.json`，覆盖 420+ 高频粤闽音节），支持新歌生成时自动查表填近音、无相近汉字自动拼音拼写、多音字与反偷懒提示及终端三行对照抽检。
+- Polish bilingual `README.md` / `README.en.md` and `CONTRIBUTING.md` with visual three-row preview, badges, and copy-paste AI song onboarding instructions for collaborators. / 优化双语 README 与 `CONTRIBUTING.md`，加入三行对齐示例、状态徽章与协作者对话式加歌实操指南。
 - Clarify Mandarin near-sound (`near`) rule across Agent workflow, contributor guide, and reading help UI: use closest pinyin spelling when no matching Mandarin character exists. / 明确普通话近音（`near`）规范：对应普通话无相近汉字时直接用最接近听感的拼音拼写，同步更新至 Agent 工作流、共创指南与页面阅读说明。
 - Enforce strict Jyutping/Tâi-lô syllable & entering-tone rules, 1-Han-character-per-token alignment checks, and optional `sourceText` round-trip verification in `scripts/validation/phonetics.mjs`, `validate-catalog.mjs`, and `new-song.mjs`. / 新增粤拼/台罗声韵调与入声规则硬校验、一字一音节粒度锁及 `sourceText` 原歌词回拼防漏字校验。
 - Add standardized AI-assisted song onboarding workflow (`workflows/add-song/SKILL.md`), repo-level agent instructions (`.github/copilot-instructions.md`), and deterministic song generator CLI (`scripts/new-song.mjs` / `npm run new:song`) with unit tests. / 新增标准化 AI 对话式新歌入库工作流（`workflows/add-song/SKILL.md`）、仓库级 Agent 指引与标准单曲生成脚本（`npm run new:song`）及单元测试。

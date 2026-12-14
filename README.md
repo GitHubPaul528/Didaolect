@@ -1,71 +1,115 @@
-简体中文 | [English](./README.en.md)
+<div align="center">
 
-# Didaolect（地道）
+# 道 · Didaolect（地道）
 
-粤语与闽南语歌曲逐字发音索引。每句歌词同时对照呈现**原词、标准注音（粤拼 Jyutping / 台罗 Tâi-lô）与普通话近音**，面向想快速上手跟唱方言歌曲的读者，以及共同维护曲库的协作者。
+**粤语与闽南语歌曲逐字发音索引**
+
+*让普通话母语者也能唱出地道的粤语与闽南语韵味*
+
+[![CI](https://github.com/GitHubPaul528/Didaolect/actions/workflows/ci.yml/badge.svg)](https://github.com/GitHubPaul528/Didaolect/actions/workflows/ci.yml)
+![Node](https://img.shields.io/badge/Node-%E2%89%A522.13-184c43)
+![Deploy](https://img.shields.io/badge/Deploy-Pure%20Static%20dist%2F-dd6b3b)
+![License](https://img.shields.io/badge/License-MIT-587169)
+
+简体中文 · [English](./README.en.md) · [共创加歌指南](./CONTRIBUTING.md) · [更新日志](./CHANGELOG.md)
+
+</div>
+
+---
+
+## 阅读效果一览
+
+每句歌词按字词**三行精准对齐**：原词、标准注音（粤拼 Jyutping / 台罗 Tâi-lô）、普通话近音（无相近汉字时采用最接近听感的拼音）。自动按字词整体换行，桌面双栏与手机单视图均可流畅跟唱：
+
+```text
+原词   朋      友      我      当      你      一      秒      朋      友
+粤拼   pang4   jau5    ngo5    dong1   nei5    jat1    miu5    pang4   jau5
+近音   旁      友      我      当      你      一      秒      旁      友
+```
+
+---
 
 ## 核心特性
 
-- **逐字三行对齐**：歌词、标准注音、普通话近音按字词独立成组，自动换行不断字，桌面双栏、移动端单视图流畅阅读。
-- **灵活检索与阅读偏好**：支持按歌名/歌手检索（含常见繁简兼容）、按语言与歌手筛选、字号三档缩放与注音/近音显示开关。
-- **一歌一文件曲库**：每首歌独立存放于 `data/songs/<song-id>.json`，多人并行加歌或改词互不冲突。
-- **纯静态零后端架构**：构建期自动校验曲库、剥离内部审校记录，并导出完整静态站点到 `dist/`（含轻量目录索引与按需加载的单曲 JSON），可直接由 Nginx 静态目录托管，无需数据库或 Node 常驻进程。
-- **自动化质检门禁**：提供本地一键校验与 GitHub Actions CI，推送即自动检查 JSON 结构、全局 ID 唯一性、封面路径、TypeScript、ESLint、测试与静态构建。
+| 维度 | 能力说明 |
+|---|---|
+| **逐字三行对齐** | 歌词、标准注音、普通话近音原子绑定，支持字号三档调节与注音/近音独立开关 |
+| **一歌一文件曲库** | 每首歌独立保存为 `data/songs/<id>.json`，多人同时加歌或改词零合并冲突 |
+| **AI 一句话加歌** | 内置 Agent 工作流与标准近音映射表（`data/near-map.json`），对话即可加歌、自动查表填近音、自动生成全局唯一 ID |
+| **四层自动质检** | 强制校验粤拼/台罗声韵调与入声规则、一字一音节粒度锁、原歌词回拼防漏字、封面路径与构建边界 |
+| **纯静态零后端** | `npm run build` 自动剥离内部审校记录并导出纯静态 `dist/`（轻量目录索引 + 按需加载单曲 JSON），Nginx 直接托管 |
+
+---
+
+## 协作者如何加歌？（AI 对话即入库）
+
+拉取仓库后，用任意 AI 编程助手（Antigravity、Claude Code、Codex、Cursor、GitHub Copilot 等）打开本项目，直接对话即可：
+
+> 「帮我加一首陈奕迅的《浮夸》」
+
+- **只需人工协助 2 件事**：当 AI 查不到合规歌词或找不到专辑封面时，把歌词文本贴给它、把封面图放进 `public/covers/`。
+- **其余全自动完成**：查重 → 粤拼/台罗逐字标注 → 查 `data/near-map.json` 自动填近音（无对应汉字自动拼音拼写）→ 原歌词回拼防漏字 → `npm run check` 全量质检。
+
+完整步骤、复制即用的对话模板与手动加歌格式，请直接阅读 **[CONTRIBUTING.md（共创与加歌指南）](./CONTRIBUTING.md)**。
+
+---
 
 ## 本地开发与校验
 
 要求 Node.js `>= 22.13.0`。
 
 ```bash
-# 安装依赖
+# 1. 安装依赖
 npm ci
 
-# 启动本地开发预览（自动校验曲库并生成公开静态分片）
+# 2. 启动本地开发预览（自动校验曲库并生成公开静态分片）
 npm run dev
 
-# 一键执行全量本地质检（曲库校验 + 类型检查 + Lint + 测试 + 纯静态构建）
+# 3. 一键全量质检（曲库与音节校验 + 类型检查 + Lint + 单元测试 + 纯静态构建）
 npm run check
 
-# 本地预览纯静态 dist/ 构建产物
+# 4. 本地预览纯静态 dist/ 构建产物
 npm run start -- --hostname 127.0.0.1 --port 3000
 ```
 
-## 项目与数据目录
+---
+
+## 目录结构
 
 ```text
-data/songs/<id>.json      # 权威曲库源码（一歌一文件）
-public/covers/            # 歌曲专辑封面图片
-public/catalog/           # 构建期生成的公开分片（Git 忽略，自动生成）
-dist/                     # 最终纯静态部署产物（含 index.html 与 catalog/）
-scripts/                  # 曲库校验、静态分片构建、本地审校 CLI 与静态预览服务
-app/                      # React / Next.js 前端页面与阅读组件
-lib/                      # 检索、选歌与偏好校验逻辑
-tests/                    # Node 自动化回归测试
+data/songs/<id>.json         # 权威曲库源码（一歌一文件）
+data/near-map.json           # 标准粤拼/台罗无调音节 -> 普通话近音映射表
+public/covers/               # 专辑封面图片
+workflows/add-song/SKILL.md  # 面向协作者与 AI Agent 的标准化加歌手册
+scripts/                     # 新歌生成器、注音与结构校验、静态分片构建、本地审校 CLI
+dist/                        # 纯静态部署产物（含 index.html 与 catalog/ 静态曲库）
 ```
+
+---
 
 ## 自建服务器 Nginx 纯静态部署
 
-本项目构建产物为 **100% 纯静态文件**，不需要在服务器运行 Node 守护进程或配置数据库。曲库数据随构建自动生成在 `dist/catalog/` 目录中，由 Nginx 直接作为静态 JSON 提供访问。
+本项目构建产物为 **100% 纯静态文件**，不需要数据库，也不需要在服务器常驻 Node 进程。
 
-### 1. 服务器拉取并构建
+### 服务器拉取与构建
 
 ```bash
 git pull --ff-only origin main && npm ci && npm run build
 ```
 
-构建完成后，检查 `dist/index.html` 与 `dist/catalog/index.json` 已更新即可，无需重启 Nginx。
+构建完成后，确认 `dist/index.html` 与 `dist/catalog/index.json` 已更新即可，**无需重启 Nginx**。
 
-### 2. Nginx 参考配置
+### Nginx 参考配置
 
 ```nginx
 server {
     listen 80;
-    server_name your-domain.example.com;
+    server_name didaolect.yisa.art;
 
     root /path/to/Didaolect/dist;
     index index.html;
 
-    # 入口页与曲库目录索引禁用强缓存，确保新歌发布后立刻生效
+    # 入口页与曲库索引禁用强缓存，确保新歌合入后即时生效
     location = /index.html {
         add_header Cache-Control "no-cache";
     }
@@ -74,7 +118,7 @@ server {
         add_header Cache-Control "no-cache";
     }
 
-    # 静态资源与单曲 JSON 可按需缓存
+    # 哈希静态资源可长期缓存
     location /_next/static/ {
         expires 30d;
         add_header Cache-Control "public, immutable";
@@ -86,15 +130,9 @@ server {
 }
 ```
 
-## 共创与维护
+---
 
-- **AI 对话式加歌（推荐）**：仓库内置标准化 Agent 入库工作流 [`workflows/add-song/SKILL.md`](./workflows/add-song/SKILL.md) 与生成器 `npm run new:song`。协作者拉取仓库后，直接对自己的 AI 助手说「帮我加一首《歌名》- 歌手」，即可按规范自动查重、提示补齐歌词/封面、生成逐字注音并通过 `npm run check` 校验。
-- 详细加歌模板、手动审校 CLI 及歌词版权红线，请参阅 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+## 内容边界与许可证
 
-## 内容与版权边界
-
-本项目不自动抓取网络上的受版权保护完整歌词。公开来源链接用于核对歌曲版本与校对片段；完整逐句标注须使用协作者提供或已获授权的文本，并在曲目元数据中如实记录版本来源与文本可用依据。
-
-## 许可证
-
-本项目基于 [MIT License](./LICENSE) 开源。
+- 本项目不自动抓取网络受版权保护的完整歌词；在线链接仅用于核对版本，完整标注须使用协作者提供或已获授权的文本。
+- 基于 [MIT License](./LICENSE) 开源。

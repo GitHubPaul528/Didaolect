@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
 const JYUTPING_SYLLABLE_RE =
   /^(?:(?:b|p|m|f|d|t|n|l|g|k|ng|h|gw|kw|w|z|c|s|j)?(?:aa(?:[iu]|[mn]|ng|[ptk])?|a(?:[iu]|[mn]|ng|[ptk])|e(?:[iu]|[mn]|ng|[ptk])?|i(?:u|[mn]|ng|[ptk])?|o(?:[iu]|n|ng|[tk])?|oe(?:ng|[tk])?|eo[int]|u(?:i|n|ng|[tk])?|yu[nt]?)|m|ng)[1-6]$/;
 
@@ -7,6 +10,86 @@ const TAILO_SYLLABLE_RE =
 const HAN_CHAR_RE = /\p{Script=Han}/gu;
 const PUNCT_ONLY_RE = /^[\p{P}\p{S}\s]+$/u;
 const HAS_PUNCT_RE = /[\p{P}\p{S}]/u;
+
+export const AMBIGUOUS_MANDARIN_POLYPHONES = new Set([
+  '行', '乐', '重', '长', '还', '着', '地', '得', '和', '为', '弹', '调', '传', '觉', '藏',
+]);
+
+export const FALSE_FRIEND_COPY_CHARS = {
+  粤语: new Set(['食', '睇', '嘅', '唔', '冇', '啲', '咗', '喺', '佢', '畀']),
+  闽南语: new Set(['人', '看', '行', '食', '走', '驚', '惊', '聽', '听', '寫', '写', '佇', '毋', '袂']),
+};
+
+export function stripToneDigits(phonetic) {
+  return String(phonetic || '').trim().toLowerCase().replace(/[0-9]+$/, '');
+}
+
+export function loadNearMap(dataDir) {
+  const mapFile = path.join(dataDir, 'near-map.json');
+  if (!fs.existsSync(mapFile)) {
+    return { 粤语: {}, 闽南语: {} };
+  }
+  const parsed = JSON.parse(fs.readFileSync(mapFile, 'utf8'));
+  return {
+    粤语: parsed?.['粤语'] && typeof parsed['粤语'] === 'object' ? parsed['粤语'] : {},
+    闽南语: parsed?.['闽南语'] && typeof parsed['闽南语'] === 'object' ? parsed['闽南语'] : {},
+  };
+}
+
+export function derivePinyinFallback(language, phonetic) {
+  const base = stripToneDigits(phonetic);
+  if (!base) return '';
+  if (language === '粤语') {
+    return base
+      .replace(/^gw/, 'gu')
+      .replace(/^kw/, 'ku')
+      .replace(/^j/, 'y')
+      .replace(/aa/g, 'a')
+      .replace(/eo/g, 'e')
+      .replace(/oe/g, 'e')
+      .replace(/[ptk]$/, '');
+  }
+  if (language === '闽南语') {
+    return base
+      .replace(/^tsh/, 'c')
+      .replace(/^ts/, 'z')
+      .replace(/^ph/, 'p')
+      .replace(/^th/, 't')
+      .replace(/^kh/, 'k')
+      .replace(/oo/g, 'o')
+      .replace(/nn$/, 'n')
+      .replace(/[ptkh]$/, '');
+  }
+  return base;
+}
+
+export function resolveNearHint(language, phonetic, suppliedNear, nearMap) {
+  const trimmed = typeof suppliedNear === 'string' ? suppliedNear.trim() : '';
+  if (trimmed) {
+    return { near: trimmed, source: 'supplied' };
+  }
+  const base = stripToneDigits(phonetic);
+  const mapped = nearMap?.[language]?.[base];
+  if (typeof mapped === 'string' && mapped.trim()) {
+    return { near: mapped.trim(), source: 'map' };
+  }
+  return { near: derivePinyinFallback(language, phonetic), source: 'pinyin-fallback' };
+}
+
+export function checkNearQuality(language, token) {
+  const warnings = [];
+  const text = typeof token?.text === 'string' ? token.text : '';
+  const near = typeof token?.near === 'string' ? token.near.trim() : '';
+  if (!near) return warnings;
+
+  if (AMBIGUOUS_MANDARIN_POLYPHONES.has(near)) {
+    warnings.push(`"${text}" 的近音 "${near}" 为普通话高频多音字，建议改用无歧义单音字或拼音`);
+  }
+  if (text && near === text && FALSE_FRIEND_COPY_CHARS[language]?.has(text)) {
+    warnings.push(`"${text}" 在${language}与普通话读音差异大，近音不应直接照抄原字 "${near}"`);
+  }
+  return warnings;
+}
 
 export function validatePhoneticSyllable(language, phonetic) {
   if (typeof phonetic !== 'string' || !phonetic.trim()) {
