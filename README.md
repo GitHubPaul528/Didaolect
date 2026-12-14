@@ -1,51 +1,99 @@
+简体中文 | [English](./README.en.md)
+
 # VerseTongue
 
-本地粤语、闽南语歌词发音索引。每句保存原歌词、标准粤拼/台罗和普通话近音。
+粤语与闽南语歌曲逐字发音索引。每句歌词同时对照呈现**原词、标准注音（粤拼 Jyutping / 台罗 Tâi-lô）与普通话近音**，面向想快速上手跟唱方言歌曲的读者，以及共同维护曲库的协作者。
 
-## 启动
+## 核心特性
+
+- **逐字三行对齐**：歌词、标准注音、普通话近音按字词独立成组，自动换行不断字，桌面双栏、移动端单视图流畅阅读。
+- **灵活检索与阅读偏好**：支持按歌名/歌手检索（含常见繁简兼容）、按语言与歌手筛选、字号三档缩放与注音/近音显示开关。
+- **一歌一文件曲库**：每首歌独立存放于 `data/songs/<song-id>.json`，多人并行加歌或改词互不冲突。
+- **纯静态零后端架构**：构建期自动校验曲库、剥离内部审校记录，并导出完整静态站点到 `dist/`（含轻量目录索引与按需加载的单曲 JSON），可直接由 Nginx 静态目录托管，无需数据库或 Node 常驻进程。
+- **自动化质检门禁**：提供本地一键校验与 GitHub Actions CI，推送即自动检查 JSON 结构、全局 ID 唯一性、封面路径、TypeScript、ESLint、测试与静态构建。
+
+## 本地开发与校验
+
+要求 Node.js `>= 22.13.0`。
 
 ```bash
-npm install
+# 安装依赖
+npm ci
+
+# 启动本地开发预览（自动校验曲库并生成公开静态分片）
 npm run dev
+
+# 一键执行全量本地质检（曲库校验 + 类型检查 + Lint + 测试 + 纯静态构建）
+npm run check
+
+# 本地预览纯静态 dist/ 构建产物
+npm run start -- --hostname 127.0.0.1 --port 3000
 ```
 
-浏览器访问终端显示的本地地址。歌曲数据保存在 `data/songs.json`。
+## 项目与数据目录
 
-## 内容边界
+```text
+data/songs/<id>.json      # 权威曲库源码（一歌一文件）
+public/covers/            # 歌曲专辑封面图片
+public/catalog/           # 构建期生成的公开分片（Git 忽略，自动生成）
+dist/                     # 最终纯静态部署产物（含 index.html 与 catalog/）
+scripts/                  # 曲库校验、静态分片构建、本地审校 CLI 与静态预览服务
+app/                      # React / Next.js 前端页面与阅读组件
+lib/                      # 检索、选歌与偏好校验逻辑
+tests/                    # Node 自动化回归测试
+```
 
-项目不会自动复制网络上的完整受版权保护歌词。网上来源用于确认歌曲、歌手、版本和校对短片段；完整逐句标注应使用用户提供或已获授权的歌词文本。
+## 自建服务器 Nginx 纯静态部署
 
-## 2026-11-11：VT-01 手机阅读修复
+本项目构建产物为 **100% 纯静态文件**，不需要在服务器运行 Node 守护进程或配置数据库。曲库数据随构建自动生成在 `dist/catalog/` 目录中，由 Nginx 直接作为静态 JSON 提供访问。
 
-900px 及以下使用「歌单 → 歌词阅读 → 返回歌单」流程。换歌后回到阅读起点，返回时保留筛选并聚焦选中歌曲。逐字的歌词、注音和近音作为一个单元换行，不再整首按最长句无限缩小；手机正文 20px，注音和近音 14px。
+### 1. 服务器拉取并构建
 
-已检查 360 / 390 / 430px × 7 首现有歌曲，共 21 组页面尺寸；同时检查桌面双栏。`npm run build` 与 `npm run lint` 通过（现有原生 img 优化建议为 warning）。浏览器尺寸模拟不等于真实手机验收。
+```bash
+git pull --ff-only origin main && npm ci && npm run build
+```
 
-## P2：检索、阅读与维护
+构建完成后，检查 `dist/index.html` 与 `dist/catalog/index.json` 已更新即可，无需重启 Nginx。
 
-- 当前七首歌的歌名/歌手支持繁简别名检索（只转换搜索值，不改歌词）；详情从当前筛选结果选择，零结果不留旧歌曲。
-- 字号、注音/近音开关保存在当前浏览器。无法持久化时明确提示；最长句仍按字词整体换行。
-- “版本与注音说明”展示既有版本、备注、注音规则和审校状态，链接粤拼学会网站与教育部台罗说明。近音不能替代标准注音，台罗数字为本调。没有添加音频或复制网络歌词。
-- 页面底部按行/字词报告问题，保存本机待审校列表并导出 JSON。报告不会直接修改歌词。
+### 2. Nginx 参考配置
 
-### 校对与发布工作流
+```nginx
+server {
+    listen 80;
+    server_name your-domain.example.com;
 
-1. 核对歌曲、歌手、版本及来源；在该歌曲 `editorial.versionConfirmed` 记录核对结果，`textPermission` 填写用户提供或授权证据，不能仅以网页可见当作文本可用许可。
-2. 逐字注音使用 `rulesVersion` 标识方案；每行与字词有稳定 ID。既有歌词与注音原值未改，旧内容统一标为 `legacy-unreviewed`，不能据此推断已经审校。
-3. 用户报告导出 `schema:1, changes:[{songId,tokenId,before:{text,phonetic,near},after:{...},reason,source}]`。维护者先筛选确认有依据的修改，逐字预览：
+    root /path/to/VerseTongue/dist;
+    index index.html;
 
-   ```sh
-   node scripts/editorial.mjs preview 待审校.json
-   node scripts/editorial.mjs apply 待审校.json --reviewer 维护者
-   ```
+    # 入口页与曲库目录索引禁用强缓存，确保新歌发布后立刻生效
+    location = /index.html {
+        add_header Cache-Control "no-cache";
+    }
 
-   命令检查稳定 ID、原值、重复修改、理由和来源；整批校验通过才原子替换 JSON。完整旧文件存入 `data/editorial-backups/`；批次、前后值及原因保存在歌曲 `editorial.history`。应用后状态回到 `pending-review`，不会直接认证为正确。
-4. 完成完整复核后，在该曲 `editorial` 填写 `reviewer`、ISO `reviewedAt`、`reviewEvidence`（可追溯的审校记录），核对版本、文本可用依据及规则版本，然后：
+    location = /catalog/index.json {
+        add_header Cache-Control "no-cache";
+    }
 
-   ```sh
-   node scripts/editorial.mjs publish 歌曲ID
-   ```
+    # 静态资源与单曲 JSON 可按需缓存
+    location /_next/static/ {
+        expires 30d;
+        add_header Cache-Control "public, immutable";
+    }
 
-   缺任一证据即阻断，发布记录仍保留批次。此“发布”仅更新本地资料状态，不部署网站。已有未知内容维持待核实，不补造授权或专业审校结论。
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
+```
 
-验证：`node --test tests/continuity.test.mjs`（6项）、构建、lint、类型检查。2026-11-11 桌面实测繁简检索、空结果、字号/近音刷新保留和纠错保存；P1 手机布局继续保留。新增阅读开关未做实体手机验收。
+## 共创与维护
+
+如何新增歌曲、修改字词注音、使用本地审校 CLI 及遵循歌词版权边界，请参阅 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+
+## 内容与版权边界
+
+本项目不自动抓取网络上的受版权保护完整歌词。公开来源链接用于核对歌曲版本与校对片段；完整逐句标注须使用协作者提供或已获授权的文本，并在曲目元数据中如实记录版本来源与文本可用依据。
+
+## 许可证
+
+本项目基于 [MIT License](./LICENSE) 开源。

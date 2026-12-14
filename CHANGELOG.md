@@ -4,6 +4,7 @@ All notable changes to VerseTongue will be documented in this file.
 
 ## [Unreleased]
 
+- Add bilingual `README.md` / `README.en.md` with self-hosted Nginx pure static deployment guide, `CONTRIBUTING.md` co-creation handbook, GitHub Issue/PR templates, and MIT `LICENSE`. / 新增双语 README（含自建服务器 Nginx 纯静态部署指南）、`CONTRIBUTING.md` 共创手册、GitHub Issue/PR 模板及 MIT `LICENSE`。
 - Add full-catalog schema, ID uniqueness, and cover path-boundary validator (`npm run check:catalog`), unified `npm run check` gate, and GitHub Actions CI workflow. / 新增全库结构、全局 ID 唯一性与封面路径边界校验（`npm run check:catalog`）、统一 `npm run check` 门禁及 GitHub Actions CI 工作流。
 - Split monolithic `data/songs.json` into per-song files under `data/songs/<id>.json` for conflict-free multi-contributor editing. / 将单文件 `data/songs.json` 拆分为 `data/songs/<id>.json` 一歌一文件结构，避免多人共创合并冲突。
 - Add build-time public catalog projection (`scripts/build-catalog.mjs`) outputting lightweight `/catalog/index.json` and on-demand `/catalog/songs/<id>.json` while stripping internal editorial evidence and history. / 新增构建期公开曲库投影，按需加载单曲 JSON 并剥离内部审校依据与历史。
