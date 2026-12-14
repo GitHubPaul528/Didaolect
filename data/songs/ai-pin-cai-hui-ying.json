@@ -1,0 +1,1369 @@
+{
+  "id": "ai-pin-cai-hui-ying",
+  "title": "爱拼才会赢",
+  "initial": "A",
+  "artist": "叶启田",
+  "language": "闽南语",
+  "system": "台罗 Tâi-lô",
+  "version": "叶启田《百万金曲 1》收录版",
+  "album": "叶启田 百万金曲 1",
+  "cover": "/covers/ai-pin-cai-hui-ying.jpg",
+  "year": 1988,
+  "source": "Apple Music 专辑页 / 用户提供歌词",
+  "url": "https://music.apple.com/us/album/%E8%91%89%E5%95%9F%E7%94%B0-%E7%99%BE%E8%90%AC%E9%87%91%E6%9B%B2-1/1516634301",
+  "note": "台罗数字标本调。“要”按闽南语读 ai3。",
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": "用户提供",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  },
+  "lines": [
+    {
+      "id": "ai-pin-cai-hui-ying-l01",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l01-t01",
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l01-t02",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l01-t03",
+          "text": "失",
+          "phonetic": "sit4",
+          "near": "实"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l01-t04",
+          "text": "志",
+          "phonetic": "tsi3",
+          "near": "子"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l01-t05",
+          "text": "不",
+          "phonetic": "m7",
+          "near": "嗯"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l01-t06",
+          "text": "免",
+          "phonetic": "bian2",
+          "near": "边"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l01-t07",
+          "text": "怨",
+          "phonetic": "uan3",
+          "near": "完"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l01-t08",
+          "text": "叹",
+          "phonetic": "than3",
+          "near": "贪"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l02",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l02-t01",
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l02-t02",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l02-t03",
+          "text": "落",
+          "phonetic": "lok8",
+          "near": "洛"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l02-t04",
+          "text": "魄",
+          "phonetic": "phik4",
+          "near": "匹"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l02-t05",
+          "text": "不",
+          "phonetic": "m7",
+          "near": "嗯"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l02-t06",
+          "text": "免",
+          "phonetic": "bian2",
+          "near": "边"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l02-t07",
+          "text": "胆",
+          "phonetic": "tam2",
+          "near": "贪"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l02-t08",
+          "text": "寒",
+          "phonetic": "han5",
+          "near": "憨"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l03",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t01",
+          "text": "哪",
+          "phonetic": "na2",
+          "near": "那"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t02",
+          "text": "通",
+          "phonetic": "thang1",
+          "near": "汤"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t03",
+          "text": "失",
+          "phonetic": "sit4",
+          "near": "实"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t04",
+          "text": "去",
+          "phonetic": "khi3",
+          "near": "气"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t05",
+          "text": "希",
+          "phonetic": "hi1",
+          "near": "喜"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t06",
+          "text": "望",
+          "phonetic": "bang7",
+          "near": "邦"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t07",
+          "text": "每",
+          "phonetic": "mui2",
+          "near": "梅"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t08",
+          "text": "日",
+          "phonetic": "lit8",
+          "near": "利"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t09",
+          "text": "醉",
+          "phonetic": "tsui3",
+          "near": "嘴"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t10",
+          "text": "茫",
+          "phonetic": "bang5",
+          "near": "邦"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l03-t11",
+          "text": "茫",
+          "phonetic": "bang5",
+          "near": "邦"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l04",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t01",
+          "text": "无",
+          "phonetic": "bo5",
+          "near": "波"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t02",
+          "text": "魂",
+          "phonetic": "hun5",
+          "near": "昏"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t03",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t04",
+          "text": "体",
+          "phonetic": "the2",
+          "near": "tei"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t05",
+          "text": "亲",
+          "phonetic": "tshin1",
+          "near": "亲"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t06",
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t07",
+          "text": "稻",
+          "phonetic": "tiu7",
+          "near": "丢"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t08",
+          "text": "草",
+          "phonetic": "tshau2",
+          "near": "操"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l04-t09",
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l05",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t01",
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t02",
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t03",
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t04",
+          "text": "比",
+          "phonetic": "pi2",
+          "near": "比"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t05",
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t06",
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t07",
+          "text": "上",
+          "phonetic": "siong7",
+          "near": "雄"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t08",
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t09",
+          "text": "波",
+          "phonetic": "pho1",
+          "near": "坡"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l05-t10",
+          "text": "浪",
+          "phonetic": "long7",
+          "near": "隆"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l06",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l06-t01",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l06-t02",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l06-t03",
+          "text": "起",
+          "phonetic": "khi2",
+          "near": "气"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l06-t04",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l06-t05",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l06-t06",
+          "text": "落",
+          "phonetic": "loh8",
+          "near": "罗"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l07",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l07-t01",
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l07-t02",
+          "text": "运",
+          "phonetic": "un7",
+          "near": "温"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l07-t03",
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l07-t04",
+          "text": "运",
+          "phonetic": "un7",
+          "near": "温"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l08",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l08-t01",
+          "text": "总",
+          "phonetic": "tsong2",
+          "near": "总"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l08-t02",
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l08-t03",
+          "text": "要",
+          "phonetic": "ai3",
+          "near": "爱"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l08-t04",
+          "text": "照",
+          "phonetic": "tsiau3",
+          "near": "照"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l08-t05",
+          "text": "起",
+          "phonetic": "khi2",
+          "near": "气"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l08-t06",
+          "text": "工",
+          "phonetic": "kang1",
+          "near": "工"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l08-t07",
+          "text": "来",
+          "phonetic": "lai5",
+          "near": "来"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l08-t08",
+          "text": "行",
+          "phonetic": "kiann5",
+          "near": "姜"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l09",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t01",
+          "text": "三",
+          "phonetic": "sann1",
+          "near": "三"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t02",
+          "text": "分",
+          "phonetic": "hun1",
+          "near": "昏"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t03",
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "添"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t04",
+          "text": "注",
+          "phonetic": "tsu3",
+          "near": "资"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t05",
+          "text": "定",
+          "phonetic": "tiann7",
+          "near": "嗲"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t06",
+          "text": "七",
+          "phonetic": "tshit4",
+          "near": "七"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t07",
+          "text": "分",
+          "phonetic": "hun1",
+          "near": "昏"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t08",
+          "text": "靠",
+          "phonetic": "kho3",
+          "near": "可"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t09",
+          "text": "打",
+          "phonetic": "phah4",
+          "near": "怕"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l09-t10",
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "边"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l10",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l10-t01",
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l10-t02",
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "边"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l10-t03",
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l10-t04",
+          "text": "会",
+          "phonetic": "e7",
+          "near": "诶"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l10-t05",
+          "text": "赢",
+          "phonetic": "iann5",
+          "near": "呀"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l11",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l11-t01",
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l11-t02",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l11-t03",
+          "text": "失",
+          "phonetic": "sit4",
+          "near": "实"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l11-t04",
+          "text": "志",
+          "phonetic": "tsi3",
+          "near": "子"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l11-t05",
+          "text": "不",
+          "phonetic": "m7",
+          "near": "嗯"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l11-t06",
+          "text": "免",
+          "phonetic": "bian2",
+          "near": "边"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l11-t07",
+          "text": "怨",
+          "phonetic": "uan3",
+          "near": "完"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l11-t08",
+          "text": "叹",
+          "phonetic": "than3",
+          "near": "贪"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l12",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l12-t01",
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "七"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l12-t02",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l12-t03",
+          "text": "落",
+          "phonetic": "lok8",
+          "near": "洛"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l12-t04",
+          "text": "魄",
+          "phonetic": "phik4",
+          "near": "匹"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l12-t05",
+          "text": "不",
+          "phonetic": "m7",
+          "near": "嗯"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l12-t06",
+          "text": "免",
+          "phonetic": "bian2",
+          "near": "边"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l12-t07",
+          "text": "胆",
+          "phonetic": "tam2",
+          "near": "贪"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l12-t08",
+          "text": "寒",
+          "phonetic": "han5",
+          "near": "憨"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l13",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t01",
+          "text": "哪",
+          "phonetic": "na2",
+          "near": "那"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t02",
+          "text": "通",
+          "phonetic": "thang1",
+          "near": "汤"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t03",
+          "text": "失",
+          "phonetic": "sit4",
+          "near": "实"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t04",
+          "text": "去",
+          "phonetic": "khi3",
+          "near": "气"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t05",
+          "text": "希",
+          "phonetic": "hi1",
+          "near": "喜"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t06",
+          "text": "望",
+          "phonetic": "bang7",
+          "near": "邦"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t07",
+          "text": "每",
+          "phonetic": "mui2",
+          "near": "梅"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t08",
+          "text": "日",
+          "phonetic": "lit8",
+          "near": "利"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t09",
+          "text": "醉",
+          "phonetic": "tsui3",
+          "near": "嘴"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t10",
+          "text": "茫",
+          "phonetic": "bang5",
+          "near": "邦"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l13-t11",
+          "text": "茫",
+          "phonetic": "bang5",
+          "near": "邦"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l14",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t01",
+          "text": "无",
+          "phonetic": "bo5",
+          "near": "波"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t02",
+          "text": "魂",
+          "phonetic": "hun5",
+          "near": "昏"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t03",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t04",
+          "text": "体",
+          "phonetic": "the2",
+          "near": "tei"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t05",
+          "text": "亲",
+          "phonetic": "tshin1",
+          "near": "亲"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t06",
+          "text": "像",
+          "phonetic": "tshiunn7",
+          "near": "腔"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t07",
+          "text": "稻",
+          "phonetic": "tiu7",
+          "near": "丢"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t08",
+          "text": "草",
+          "phonetic": "tshau2",
+          "near": "操"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l14-t09",
+          "text": "人",
+          "phonetic": "lang5",
+          "near": "郎"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l15",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t01",
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t02",
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t03",
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t04",
+          "text": "比",
+          "phonetic": "pi2",
+          "near": "比"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t05",
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t06",
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t07",
+          "text": "上",
+          "phonetic": "siong7",
+          "near": "雄"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t08",
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t09",
+          "text": "波",
+          "phonetic": "pho1",
+          "near": "坡"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l15-t10",
+          "text": "浪",
+          "phonetic": "long7",
+          "near": "隆"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l16",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l16-t01",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l16-t02",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l16-t03",
+          "text": "起",
+          "phonetic": "khi2",
+          "near": "气"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l16-t04",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l16-t05",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l16-t06",
+          "text": "落",
+          "phonetic": "loh8",
+          "near": "罗"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l17",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l17-t01",
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l17-t02",
+          "text": "运",
+          "phonetic": "un7",
+          "near": "温"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l17-t03",
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l17-t04",
+          "text": "运",
+          "phonetic": "un7",
+          "near": "温"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l18",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l18-t01",
+          "text": "总",
+          "phonetic": "tsong2",
+          "near": "总"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l18-t02",
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l18-t03",
+          "text": "要",
+          "phonetic": "ai3",
+          "near": "爱"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l18-t04",
+          "text": "照",
+          "phonetic": "tsiau3",
+          "near": "照"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l18-t05",
+          "text": "起",
+          "phonetic": "khi2",
+          "near": "气"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l18-t06",
+          "text": "工",
+          "phonetic": "kang1",
+          "near": "工"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l18-t07",
+          "text": "来",
+          "phonetic": "lai5",
+          "near": "来"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l18-t08",
+          "text": "行",
+          "phonetic": "kiann5",
+          "near": "姜"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l19",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t01",
+          "text": "三",
+          "phonetic": "sann1",
+          "near": "三"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t02",
+          "text": "分",
+          "phonetic": "hun1",
+          "near": "昏"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t03",
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "添"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t04",
+          "text": "注",
+          "phonetic": "tsu3",
+          "near": "资"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t05",
+          "text": "定",
+          "phonetic": "tiann7",
+          "near": "嗲"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t06",
+          "text": "七",
+          "phonetic": "tshit4",
+          "near": "七"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t07",
+          "text": "分",
+          "phonetic": "hun1",
+          "near": "昏"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t08",
+          "text": "靠",
+          "phonetic": "kho3",
+          "near": "可"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t09",
+          "text": "打",
+          "phonetic": "phah4",
+          "near": "怕"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l19-t10",
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "边"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l20",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l20-t01",
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l20-t02",
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "边"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l20-t03",
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l20-t04",
+          "text": "会",
+          "phonetic": "e7",
+          "near": "诶"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l20-t05",
+          "text": "赢",
+          "phonetic": "iann5",
+          "near": "呀"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l21",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t01",
+          "text": "人",
+          "phonetic": "lin5",
+          "near": "林"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t02",
+          "text": "生",
+          "phonetic": "sing1",
+          "near": "星"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t03",
+          "text": "可",
+          "phonetic": "kho2",
+          "near": "可"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t04",
+          "text": "比",
+          "phonetic": "pi2",
+          "near": "比"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t05",
+          "text": "是",
+          "phonetic": "si7",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t06",
+          "text": "海",
+          "phonetic": "hai2",
+          "near": "海"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t07",
+          "text": "上",
+          "phonetic": "siong7",
+          "near": "雄"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t08",
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t09",
+          "text": "波",
+          "phonetic": "pho1",
+          "near": "坡"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l21-t10",
+          "text": "浪",
+          "phonetic": "long7",
+          "near": "隆"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l22",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l22-t01",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l22-t02",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l22-t03",
+          "text": "起",
+          "phonetic": "khi2",
+          "near": "气"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l22-t04",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l22-t05",
+          "text": "时",
+          "phonetic": "si5",
+          "near": "时"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l22-t06",
+          "text": "落",
+          "phonetic": "loh8",
+          "near": "罗"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l23",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l23-t01",
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "好"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l23-t02",
+          "text": "运",
+          "phonetic": "un7",
+          "near": "温"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l23-t03",
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l23-t04",
+          "text": "运",
+          "phonetic": "un7",
+          "near": "温"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l24",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l24-t01",
+          "text": "总",
+          "phonetic": "tsong2",
+          "near": "总"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l24-t02",
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l24-t03",
+          "text": "要",
+          "phonetic": "ai3",
+          "near": "爱"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l24-t04",
+          "text": "照",
+          "phonetic": "tsiau3",
+          "near": "照"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l24-t05",
+          "text": "起",
+          "phonetic": "khi2",
+          "near": "气"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l24-t06",
+          "text": "工",
+          "phonetic": "kang1",
+          "near": "工"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l24-t07",
+          "text": "来",
+          "phonetic": "lai5",
+          "near": "来"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l24-t08",
+          "text": "行",
+          "phonetic": "kiann5",
+          "near": "姜"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l25",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t01",
+          "text": "三",
+          "phonetic": "sann1",
+          "near": "三"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t02",
+          "text": "分",
+          "phonetic": "hun1",
+          "near": "昏"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t03",
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "添"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t04",
+          "text": "注",
+          "phonetic": "tsu3",
+          "near": "资"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t05",
+          "text": "定",
+          "phonetic": "tiann7",
+          "near": "嗲"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t06",
+          "text": "七",
+          "phonetic": "tshit4",
+          "near": "七"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t07",
+          "text": "分",
+          "phonetic": "hun1",
+          "near": "昏"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t08",
+          "text": "靠",
+          "phonetic": "kho3",
+          "near": "可"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t09",
+          "text": "打",
+          "phonetic": "phah4",
+          "near": "怕"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l25-t10",
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "边"
+        }
+      ]
+    },
+    {
+      "id": "ai-pin-cai-hui-ying-l26",
+      "tokens": [
+        {
+          "id": "ai-pin-cai-hui-ying-l26-t01",
+          "text": "爱",
+          "phonetic": "ai3",
+          "near": "爱"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l26-t02",
+          "text": "拼",
+          "phonetic": "piann3",
+          "near": "边"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l26-t03",
+          "text": "才",
+          "phonetic": "tsiah4",
+          "near": "家"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l26-t04",
+          "text": "会",
+          "phonetic": "e7",
+          "near": "诶"
+        },
+        {
+          "id": "ai-pin-cai-hui-ying-l26-t05",
+          "text": "赢",
+          "phonetic": "iann5",
+          "near": "呀"
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "愛拼才會贏",
+    "愛拚才會贏",
+    "爱拚才会赢",
+    "葉啟田"
+  ]
+}

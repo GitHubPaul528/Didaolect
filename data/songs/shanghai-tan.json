@@ -1,0 +1,1235 @@
+{
+  "id": "shanghai-tan",
+  "title": "上海滩",
+  "initial": "S",
+  "artist": "叶丽仪",
+  "language": "粤语",
+  "system": "粤拼 Jyutping",
+  "version": "叶丽仪电视剧主题曲版",
+  "album": "上海滩",
+  "cover": "/covers/shanghai-tan.jpg",
+  "year": 1980,
+  "source": "Apple Music 专辑页 / 用户提供歌词",
+  "url": "https://music.apple.com/us/album/%E4%B8%8A%E6%B5%B7%E7%81%98/1442451278",
+  "note": "“万里”读 maan6 lei5，“浪里”读 long6 leoi5。",
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": "用户提供",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  },
+  "lines": [
+    {
+      "id": "shanghai-tan-l01",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l01-t01",
+          "text": "浪",
+          "phonetic": "long6",
+          "near": "郎"
+        },
+        {
+          "id": "shanghai-tan-l01-t02",
+          "text": "奔",
+          "phonetic": "ban1",
+          "near": "奔"
+        },
+        {
+          "id": "shanghai-tan-l01-t03",
+          "text": "浪",
+          "phonetic": "long6",
+          "near": "郎"
+        },
+        {
+          "id": "shanghai-tan-l01-t04",
+          "text": "流",
+          "phonetic": "lau4",
+          "near": "流"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l02",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l02-t01",
+          "text": "万",
+          "phonetic": "maan6",
+          "near": "万"
+        },
+        {
+          "id": "shanghai-tan-l02-t02",
+          "text": "里",
+          "phonetic": "lei5",
+          "near": "离"
+        },
+        {
+          "id": "shanghai-tan-l02-t03",
+          "text": "滔",
+          "phonetic": "tou1",
+          "near": "桃"
+        },
+        {
+          "id": "shanghai-tan-l02-t04",
+          "text": "滔",
+          "phonetic": "tou1",
+          "near": "桃"
+        },
+        {
+          "id": "shanghai-tan-l02-t05",
+          "text": "江",
+          "phonetic": "gong1",
+          "near": "讲"
+        },
+        {
+          "id": "shanghai-tan-l02-t06",
+          "text": "水",
+          "phonetic": "seoi2",
+          "near": "虽"
+        },
+        {
+          "id": "shanghai-tan-l02-t07",
+          "text": "永",
+          "phonetic": "wing5",
+          "near": "翁"
+        },
+        {
+          "id": "shanghai-tan-l02-t08",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "shanghai-tan-l02-t09",
+          "text": "休",
+          "phonetic": "jau1",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l03",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l03-t01",
+          "text": "淘",
+          "phonetic": "tou4",
+          "near": "桃"
+        },
+        {
+          "id": "shanghai-tan-l03-t02",
+          "text": "尽",
+          "phonetic": "zeon6",
+          "near": "准"
+        },
+        {
+          "id": "shanghai-tan-l03-t03",
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了"
+        },
+        {
+          "id": "shanghai-tan-l03-t04",
+          "text": "世",
+          "phonetic": "sai3",
+          "near": "塞"
+        },
+        {
+          "id": "shanghai-tan-l03-t05",
+          "text": "间",
+          "phonetic": "gaan1",
+          "near": "间"
+        },
+        {
+          "id": "shanghai-tan-l03-t06",
+          "text": "事",
+          "phonetic": "si6",
+          "near": "时"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l04",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l04-t01",
+          "text": "混",
+          "phonetic": "wan6",
+          "near": "运"
+        },
+        {
+          "id": "shanghai-tan-l04-t02",
+          "text": "作",
+          "phonetic": "zok3",
+          "near": "昨"
+        },
+        {
+          "id": "shanghai-tan-l04-t03",
+          "text": "滔",
+          "phonetic": "tou1",
+          "near": "桃"
+        },
+        {
+          "id": "shanghai-tan-l04-t04",
+          "text": "滔",
+          "phonetic": "tou1",
+          "near": "桃"
+        },
+        {
+          "id": "shanghai-tan-l04-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "shanghai-tan-l04-t06",
+          "text": "片",
+          "phonetic": "pin3",
+          "near": "偏"
+        },
+        {
+          "id": "shanghai-tan-l04-t07",
+          "text": "潮",
+          "phonetic": "ciu4",
+          "near": "超"
+        },
+        {
+          "id": "shanghai-tan-l04-t08",
+          "text": "流",
+          "phonetic": "lau4",
+          "near": "流"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l05",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l05-t01",
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时"
+        },
+        {
+          "id": "shanghai-tan-l05-t02",
+          "text": "喜",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "shanghai-tan-l05-t03",
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时"
+        },
+        {
+          "id": "shanghai-tan-l05-t04",
+          "text": "愁",
+          "phonetic": "sau4",
+          "near": "手"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l06",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l06-t01",
+          "text": "浪",
+          "phonetic": "long6",
+          "near": "郎"
+        },
+        {
+          "id": "shanghai-tan-l06-t02",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "shanghai-tan-l06-t03",
+          "text": "分",
+          "phonetic": "fan1",
+          "near": "分"
+        },
+        {
+          "id": "shanghai-tan-l06-t04",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "shanghai-tan-l06-t05",
+          "text": "清",
+          "phonetic": "cing1",
+          "near": "情"
+        },
+        {
+          "id": "shanghai-tan-l06-t06",
+          "text": "欢",
+          "phonetic": "fun1",
+          "near": "欢"
+        },
+        {
+          "id": "shanghai-tan-l06-t07",
+          "text": "笑",
+          "phonetic": "siu3",
+          "near": "宵"
+        },
+        {
+          "id": "shanghai-tan-l06-t08",
+          "text": "悲",
+          "phonetic": "bei1",
+          "near": "贝"
+        },
+        {
+          "id": "shanghai-tan-l06-t09",
+          "text": "忧",
+          "phonetic": "jau1",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l07",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l07-t01",
+          "text": "成",
+          "phonetic": "sing4",
+          "near": "星"
+        },
+        {
+          "id": "shanghai-tan-l07-t02",
+          "text": "功",
+          "phonetic": "gung1",
+          "near": "共"
+        },
+        {
+          "id": "shanghai-tan-l07-t03",
+          "text": "失",
+          "phonetic": "sat1",
+          "near": "实"
+        },
+        {
+          "id": "shanghai-tan-l07-t04",
+          "text": "败",
+          "phonetic": "baai6",
+          "near": "拜"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l08",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l08-t01",
+          "text": "浪",
+          "phonetic": "long6",
+          "near": "郎"
+        },
+        {
+          "id": "shanghai-tan-l08-t02",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "shanghai-tan-l08-t03",
+          "text": "看",
+          "phonetic": "hon3",
+          "near": "罕"
+        },
+        {
+          "id": "shanghai-tan-l08-t04",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "shanghai-tan-l08-t05",
+          "text": "出",
+          "phonetic": "ceot1",
+          "near": "出"
+        },
+        {
+          "id": "shanghai-tan-l08-t06",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l08-t07",
+          "text": "未",
+          "phonetic": "mei6",
+          "near": "未"
+        },
+        {
+          "id": "shanghai-tan-l08-t08",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l09",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l09-t01",
+          "text": "爱",
+          "phonetic": "oi3",
+          "near": "爱"
+        },
+        {
+          "id": "shanghai-tan-l09-t02",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "shanghai-tan-l09-t03",
+          "text": "恨",
+          "phonetic": "han6",
+          "near": "很"
+        },
+        {
+          "id": "shanghai-tan-l09-t04",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "shanghai-tan-l09-t05",
+          "text": "问",
+          "phonetic": "man6",
+          "near": "问"
+        },
+        {
+          "id": "shanghai-tan-l09-t06",
+          "text": "君",
+          "phonetic": "gwan1",
+          "near": "滚"
+        },
+        {
+          "id": "shanghai-tan-l09-t07",
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋"
+        },
+        {
+          "id": "shanghai-tan-l09-t08",
+          "text": "否",
+          "phonetic": "fau2",
+          "near": "否"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l10",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l10-t01",
+          "text": "似",
+          "phonetic": "ci5",
+          "near": "次"
+        },
+        {
+          "id": "shanghai-tan-l10-t02",
+          "text": "大",
+          "phonetic": "daai6",
+          "near": "大"
+        },
+        {
+          "id": "shanghai-tan-l10-t03",
+          "text": "江",
+          "phonetic": "gong1",
+          "near": "讲"
+        },
+        {
+          "id": "shanghai-tan-l10-t04",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "shanghai-tan-l10-t05",
+          "text": "发",
+          "phonetic": "faat3",
+          "near": "发"
+        },
+        {
+          "id": "shanghai-tan-l10-t06",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "shanghai-tan-l10-t07",
+          "text": "收",
+          "phonetic": "sau1",
+          "near": "手"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l11",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l11-t01",
+          "text": "转",
+          "phonetic": "zyun2",
+          "near": "专"
+        },
+        {
+          "id": "shanghai-tan-l11-t02",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "shanghai-tan-l11-t03",
+          "text": "弯",
+          "phonetic": "waan1",
+          "near": "完"
+        },
+        {
+          "id": "shanghai-tan-l11-t04",
+          "text": "转",
+          "phonetic": "zyun2",
+          "near": "专"
+        },
+        {
+          "id": "shanghai-tan-l11-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "shanghai-tan-l11-t06",
+          "text": "滩",
+          "phonetic": "taan1",
+          "near": "滩"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l12",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l12-t01",
+          "text": "亦",
+          "phonetic": "jik6",
+          "near": "亿"
+        },
+        {
+          "id": "shanghai-tan-l12-t02",
+          "text": "未",
+          "phonetic": "mei6",
+          "near": "未"
+        },
+        {
+          "id": "shanghai-tan-l12-t03",
+          "text": "平",
+          "phonetic": "ping4",
+          "near": "平"
+        },
+        {
+          "id": "shanghai-tan-l12-t04",
+          "text": "复",
+          "phonetic": "fuk6",
+          "near": "福"
+        },
+        {
+          "id": "shanghai-tan-l12-t05",
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次"
+        },
+        {
+          "id": "shanghai-tan-l12-t06",
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中"
+        },
+        {
+          "id": "shanghai-tan-l12-t07",
+          "text": "争",
+          "phonetic": "zang1",
+          "near": "增"
+        },
+        {
+          "id": "shanghai-tan-l12-t08",
+          "text": "斗",
+          "phonetic": "dau3",
+          "near": "豆"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l13",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l13-t01",
+          "text": "又",
+          "phonetic": "jau6",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l13-t02",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l13-t03",
+          "text": "喜",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "shanghai-tan-l13-t04",
+          "text": "又",
+          "phonetic": "jau6",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l13-t05",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l13-t06",
+          "text": "愁",
+          "phonetic": "sau4",
+          "near": "手"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l14",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l14-t01",
+          "text": "就",
+          "phonetic": "zau6",
+          "near": "走"
+        },
+        {
+          "id": "shanghai-tan-l14-t02",
+          "text": "算",
+          "phonetic": "syun3",
+          "near": "孙"
+        },
+        {
+          "id": "shanghai-tan-l14-t03",
+          "text": "分",
+          "phonetic": "fan1",
+          "near": "分"
+        },
+        {
+          "id": "shanghai-tan-l14-t04",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "shanghai-tan-l14-t05",
+          "text": "清",
+          "phonetic": "cing1",
+          "near": "情"
+        },
+        {
+          "id": "shanghai-tan-l14-t06",
+          "text": "欢",
+          "phonetic": "fun1",
+          "near": "欢"
+        },
+        {
+          "id": "shanghai-tan-l14-t07",
+          "text": "笑",
+          "phonetic": "siu3",
+          "near": "宵"
+        },
+        {
+          "id": "shanghai-tan-l14-t08",
+          "text": "悲",
+          "phonetic": "bei1",
+          "near": "贝"
+        },
+        {
+          "id": "shanghai-tan-l14-t09",
+          "text": "忧",
+          "phonetic": "jau1",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l15",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l15-t01",
+          "text": "仍",
+          "phonetic": "jing4",
+          "near": "英"
+        },
+        {
+          "id": "shanghai-tan-l15-t02",
+          "text": "愿",
+          "phonetic": "jyun6",
+          "near": "冤"
+        },
+        {
+          "id": "shanghai-tan-l15-t03",
+          "text": "翻",
+          "phonetic": "faan1",
+          "near": "翻"
+        },
+        {
+          "id": "shanghai-tan-l15-t04",
+          "text": "百",
+          "phonetic": "baak3",
+          "near": "白"
+        },
+        {
+          "id": "shanghai-tan-l15-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "shanghai-tan-l15-t06",
+          "text": "浪",
+          "phonetic": "long6",
+          "near": "郎"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l16",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l16-t01",
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在"
+        },
+        {
+          "id": "shanghai-tan-l16-t02",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "shanghai-tan-l16-t03",
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "shanghai-tan-l16-t04",
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中"
+        },
+        {
+          "id": "shanghai-tan-l16-t05",
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "shanghai-tan-l16-t06",
+          "text": "伏",
+          "phonetic": "fuk6",
+          "near": "福"
+        },
+        {
+          "id": "shanghai-tan-l16-t07",
+          "text": "够",
+          "phonetic": "gau3",
+          "near": "救"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l17",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l17-t01",
+          "text": "爱",
+          "phonetic": "oi3",
+          "near": "爱"
+        },
+        {
+          "id": "shanghai-tan-l17-t02",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "shanghai-tan-l17-t03",
+          "text": "恨",
+          "phonetic": "han6",
+          "near": "很"
+        },
+        {
+          "id": "shanghai-tan-l17-t04",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "shanghai-tan-l17-t05",
+          "text": "问",
+          "phonetic": "man6",
+          "near": "问"
+        },
+        {
+          "id": "shanghai-tan-l17-t06",
+          "text": "君",
+          "phonetic": "gwan1",
+          "near": "滚"
+        },
+        {
+          "id": "shanghai-tan-l17-t07",
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋"
+        },
+        {
+          "id": "shanghai-tan-l17-t08",
+          "text": "否",
+          "phonetic": "fau2",
+          "near": "否"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l18",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l18-t01",
+          "text": "似",
+          "phonetic": "ci5",
+          "near": "次"
+        },
+        {
+          "id": "shanghai-tan-l18-t02",
+          "text": "大",
+          "phonetic": "daai6",
+          "near": "大"
+        },
+        {
+          "id": "shanghai-tan-l18-t03",
+          "text": "江",
+          "phonetic": "gong1",
+          "near": "讲"
+        },
+        {
+          "id": "shanghai-tan-l18-t04",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "shanghai-tan-l18-t05",
+          "text": "发",
+          "phonetic": "faat3",
+          "near": "发"
+        },
+        {
+          "id": "shanghai-tan-l18-t06",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "shanghai-tan-l18-t07",
+          "text": "收",
+          "phonetic": "sau1",
+          "near": "手"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l19",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l19-t01",
+          "text": "转",
+          "phonetic": "zyun2",
+          "near": "专"
+        },
+        {
+          "id": "shanghai-tan-l19-t02",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "shanghai-tan-l19-t03",
+          "text": "弯",
+          "phonetic": "waan1",
+          "near": "完"
+        },
+        {
+          "id": "shanghai-tan-l19-t04",
+          "text": "转",
+          "phonetic": "zyun2",
+          "near": "专"
+        },
+        {
+          "id": "shanghai-tan-l19-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "shanghai-tan-l19-t06",
+          "text": "滩",
+          "phonetic": "taan1",
+          "near": "滩"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l20",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l20-t01",
+          "text": "亦",
+          "phonetic": "jik6",
+          "near": "亿"
+        },
+        {
+          "id": "shanghai-tan-l20-t02",
+          "text": "未",
+          "phonetic": "mei6",
+          "near": "未"
+        },
+        {
+          "id": "shanghai-tan-l20-t03",
+          "text": "平",
+          "phonetic": "ping4",
+          "near": "平"
+        },
+        {
+          "id": "shanghai-tan-l20-t04",
+          "text": "复",
+          "phonetic": "fuk6",
+          "near": "福"
+        },
+        {
+          "id": "shanghai-tan-l20-t05",
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次"
+        },
+        {
+          "id": "shanghai-tan-l20-t06",
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中"
+        },
+        {
+          "id": "shanghai-tan-l20-t07",
+          "text": "争",
+          "phonetic": "zang1",
+          "near": "增"
+        },
+        {
+          "id": "shanghai-tan-l20-t08",
+          "text": "斗",
+          "phonetic": "dau3",
+          "near": "豆"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l21",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l21-t01",
+          "text": "又",
+          "phonetic": "jau6",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l21-t02",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l21-t03",
+          "text": "喜",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "shanghai-tan-l21-t04",
+          "text": "又",
+          "phonetic": "jau6",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l21-t05",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "shanghai-tan-l21-t06",
+          "text": "愁",
+          "phonetic": "sau4",
+          "near": "手"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l22",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l22-t01",
+          "text": "就",
+          "phonetic": "zau6",
+          "near": "走"
+        },
+        {
+          "id": "shanghai-tan-l22-t02",
+          "text": "算",
+          "phonetic": "syun3",
+          "near": "孙"
+        },
+        {
+          "id": "shanghai-tan-l22-t03",
+          "text": "分",
+          "phonetic": "fan1",
+          "near": "分"
+        },
+        {
+          "id": "shanghai-tan-l22-t04",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "shanghai-tan-l22-t05",
+          "text": "清",
+          "phonetic": "cing1",
+          "near": "情"
+        },
+        {
+          "id": "shanghai-tan-l22-t06",
+          "text": "欢",
+          "phonetic": "fun1",
+          "near": "欢"
+        },
+        {
+          "id": "shanghai-tan-l22-t07",
+          "text": "笑",
+          "phonetic": "siu3",
+          "near": "宵"
+        },
+        {
+          "id": "shanghai-tan-l22-t08",
+          "text": "悲",
+          "phonetic": "bei1",
+          "near": "贝"
+        },
+        {
+          "id": "shanghai-tan-l22-t09",
+          "text": "忧",
+          "phonetic": "jau1",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l23",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l23-t01",
+          "text": "仍",
+          "phonetic": "jing4",
+          "near": "英"
+        },
+        {
+          "id": "shanghai-tan-l23-t02",
+          "text": "愿",
+          "phonetic": "jyun6",
+          "near": "冤"
+        },
+        {
+          "id": "shanghai-tan-l23-t03",
+          "text": "翻",
+          "phonetic": "faan1",
+          "near": "翻"
+        },
+        {
+          "id": "shanghai-tan-l23-t04",
+          "text": "百",
+          "phonetic": "baak3",
+          "near": "白"
+        },
+        {
+          "id": "shanghai-tan-l23-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "shanghai-tan-l23-t06",
+          "text": "浪",
+          "phonetic": "long6",
+          "near": "郎"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l24",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l24-t01",
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在"
+        },
+        {
+          "id": "shanghai-tan-l24-t02",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "shanghai-tan-l24-t03",
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "shanghai-tan-l24-t04",
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中"
+        },
+        {
+          "id": "shanghai-tan-l24-t05",
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "shanghai-tan-l24-t06",
+          "text": "伏",
+          "phonetic": "fuk6",
+          "near": "福"
+        },
+        {
+          "id": "shanghai-tan-l24-t07",
+          "text": "够",
+          "phonetic": "gau3",
+          "near": "救"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l25",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l25-t01",
+          "text": "仍",
+          "phonetic": "jing4",
+          "near": "英"
+        },
+        {
+          "id": "shanghai-tan-l25-t02",
+          "text": "愿",
+          "phonetic": "jyun6",
+          "near": "冤"
+        },
+        {
+          "id": "shanghai-tan-l25-t03",
+          "text": "翻",
+          "phonetic": "faan1",
+          "near": "翻"
+        },
+        {
+          "id": "shanghai-tan-l25-t04",
+          "text": "百",
+          "phonetic": "baak3",
+          "near": "白"
+        },
+        {
+          "id": "shanghai-tan-l25-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "shanghai-tan-l25-t06",
+          "text": "浪",
+          "phonetic": "long6",
+          "near": "郎"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tan-l26",
+      "tokens": [
+        {
+          "id": "shanghai-tan-l26-t01",
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在"
+        },
+        {
+          "id": "shanghai-tan-l26-t02",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "shanghai-tan-l26-t03",
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "shanghai-tan-l26-t04",
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中"
+        },
+        {
+          "id": "shanghai-tan-l26-t05",
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "shanghai-tan-l26-t06",
+          "text": "伏",
+          "phonetic": "fuk6",
+          "near": "福"
+        },
+        {
+          "id": "shanghai-tan-l26-t07",
+          "text": "够",
+          "phonetic": "gau3",
+          "near": "救"
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "上海灘",
+    "葉麗儀"
+  ]
+}

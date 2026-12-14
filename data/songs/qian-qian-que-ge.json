@@ -1,0 +1,2657 @@
+{
+  "id": "qian-qian-que-ge",
+  "title": "千千阕歌",
+  "initial": "Q",
+  "artist": "陈慧娴",
+  "language": "粤语",
+  "system": "粤拼 Jyutping",
+  "version": "陈慧娴粤语专辑版",
+  "album": "永远是你的朋友",
+  "cover": "/covers/qian-qian-que-ge.jpg",
+  "year": 1989,
+  "source": "Apple Music 专辑页 / 用户提供歌词",
+  "url": "https://music.apple.com/us/album/%E6%B0%B8%E9%81%A0%E6%98%AF%E4%BD%A0%E7%9A%84%E6%9C%8B%E5%8F%8B/1443008630",
+  "note": "保留原词中的 Ah 和省略号。",
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": "用户提供",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  },
+  "lines": [
+    {
+      "id": "qian-qian-que-ge-l01",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l01-t01",
+          "text": "徐",
+          "phonetic": "ceoi4",
+          "near": "崔"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t02",
+          "text": "徐",
+          "phonetic": "ceoi4",
+          "near": "崔"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t03",
+          "text": "回",
+          "phonetic": "wui4",
+          "near": "回"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t04",
+          "text": "望",
+          "phonetic": "mong6",
+          "near": "望"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t05",
+          "text": "曾",
+          "phonetic": "cang4",
+          "near": "层"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t06",
+          "text": "属",
+          "phonetic": "suk6",
+          "near": "熟"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t07",
+          "text": "于",
+          "phonetic": "jyu1",
+          "near": "于"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t08",
+          "text": "彼",
+          "phonetic": "bei2",
+          "near": "贝"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t09",
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t10",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t11",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l01-t12",
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l02",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l02-t01",
+          "text": "红",
+          "phonetic": "hung4",
+          "near": "轰"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t02",
+          "text": "红",
+          "phonetic": "hung4",
+          "near": "轰"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t03",
+          "text": "仍",
+          "phonetic": "jing4",
+          "near": "英"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t04",
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t05",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t06",
+          "text": "赠",
+          "phonetic": "zang6",
+          "near": "增"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t07",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t08",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t09",
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t10",
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t11",
+          "text": "艳",
+          "phonetic": "jim6",
+          "near": "淹"
+        },
+        {
+          "id": "qian-qian-que-ge-l02-t12",
+          "text": "阳",
+          "phonetic": "joeng4",
+          "near": "央"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l03",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l03-t01",
+          "text": "如",
+          "phonetic": "jyu4",
+          "near": "于"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t02",
+          "text": "流",
+          "phonetic": "lau4",
+          "near": "流"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t03",
+          "text": "傻",
+          "phonetic": "so4",
+          "near": "梳"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t04",
+          "text": "泪",
+          "phonetic": "leoi6",
+          "near": "雷"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t05",
+          "text": "祈",
+          "phonetic": "kei4",
+          "near": "奇"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t06",
+          "text": "望",
+          "phonetic": "mong6",
+          "near": "望"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t07",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t08",
+          "text": "体",
+          "phonetic": "tai2",
+          "near": "提"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t09",
+          "text": "恤",
+          "phonetic": "seot1",
+          "near": "摔"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t10",
+          "text": "兼",
+          "phonetic": "gim1",
+          "near": "剑"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t11",
+          "text": "见",
+          "phonetic": "gin3",
+          "near": "坚"
+        },
+        {
+          "id": "qian-qian-que-ge-l03-t12",
+          "text": "谅",
+          "phonetic": "loeng6",
+          "near": "凉"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l04",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l04-t01",
+          "text": "明",
+          "phonetic": "ming4",
+          "near": "明"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t02",
+          "text": "晨",
+          "phonetic": "san4",
+          "near": "森"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t03",
+          "text": "离",
+          "phonetic": "lei4",
+          "near": "离"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t04",
+          "text": "别",
+          "phonetic": "bit6",
+          "near": "别"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t05",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t06",
+          "text": "路",
+          "phonetic": "lou6",
+          "near": "老"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t07",
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t08",
+          "text": "许",
+          "phonetic": "heoi2",
+          "near": "灰"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t09",
+          "text": "孤",
+          "phonetic": "gu1",
+          "near": "姑"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t10",
+          "text": "单",
+          "phonetic": "daan1",
+          "near": "但"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t11",
+          "text": "得",
+          "phonetic": "dak1",
+          "near": "德"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t12",
+          "text": "漫",
+          "phonetic": "maan6",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l04-t13",
+          "text": "长",
+          "phonetic": "coeng4",
+          "near": "昌"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l05",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l05-t01",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l05-t02",
+          "text": "瞬",
+          "phonetic": "seon3",
+          "near": "信"
+        },
+        {
+          "id": "qian-qian-que-ge-l05-t03",
+          "text": "间",
+          "phonetic": "gaan1",
+          "near": "间"
+        },
+        {
+          "id": "qian-qian-que-ge-l05-t04",
+          "text": "太",
+          "phonetic": "taai3",
+          "near": "太"
+        },
+        {
+          "id": "qian-qian-que-ge-l05-t05",
+          "text": "多",
+          "phonetic": "do1",
+          "near": "多"
+        },
+        {
+          "id": "qian-qian-que-ge-l05-t06",
+          "text": "东",
+          "phonetic": "dung1",
+          "near": "东"
+        },
+        {
+          "id": "qian-qian-que-ge-l05-t07",
+          "text": "西",
+          "phonetic": "sai1",
+          "near": "塞"
+        },
+        {
+          "id": "qian-qian-que-ge-l05-t08",
+          "text": "要",
+          "phonetic": "jiu3",
+          "near": "腰"
+        },
+        {
+          "id": "qian-qian-que-ge-l05-t09",
+          "text": "讲",
+          "phonetic": "gong2",
+          "near": "讲"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l06",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l06-t01",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l06-t02",
+          "text": "惜",
+          "phonetic": "sik1",
+          "near": "西"
+        },
+        {
+          "id": "qian-qian-que-ge-l06-t03",
+          "text": "即",
+          "phonetic": "zik1",
+          "near": "直"
+        },
+        {
+          "id": "qian-qian-que-ge-l06-t04",
+          "text": "将",
+          "phonetic": "zoeng1",
+          "near": "将"
+        },
+        {
+          "id": "qian-qian-que-ge-l06-t05",
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在"
+        },
+        {
+          "id": "qian-qian-que-ge-l06-t06",
+          "text": "各",
+          "phonetic": "gok3",
+          "near": "郭"
+        },
+        {
+          "id": "qian-qian-que-ge-l06-t07",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l06-t08",
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l07",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l07-t01",
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "滋"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t02",
+          "text": "好",
+          "phonetic": "hou2",
+          "near": "好"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t03",
+          "text": "深",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t04",
+          "text": "深",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t05",
+          "text": "把",
+          "phonetic": "baa2",
+          "near": "把"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t06",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t07",
+          "text": "刻",
+          "phonetic": "hak1",
+          "near": "黑"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t08",
+          "text": "尽",
+          "phonetic": "zeon6",
+          "near": "准"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t09",
+          "text": "凝",
+          "phonetic": "jing4",
+          "near": "英"
+        },
+        {
+          "id": "qian-qian-que-ge-l07-t10",
+          "text": "望",
+          "phonetic": "mong6",
+          "near": "望"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l08",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l08-t01",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l08-t02",
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l08-t03",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l08-t04",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l08-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l08-t06",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l08-t07",
+          "text": "阕",
+          "phonetic": "kyut3",
+          "near": "决"
+        },
+        {
+          "id": "qian-qian-que-ge-l08-t08",
+          "text": "歌",
+          "phonetic": "go1",
+          "near": "哥"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l09",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l09-t01",
+          "text": "飘",
+          "phonetic": "piu1",
+          "near": "飘"
+        },
+        {
+          "id": "qian-qian-que-ge-l09-t02",
+          "text": "于",
+          "phonetic": "jyu1",
+          "near": "于"
+        },
+        {
+          "id": "qian-qian-que-ge-l09-t03",
+          "text": "远",
+          "phonetic": "jyun5",
+          "near": "冤"
+        },
+        {
+          "id": "qian-qian-que-ge-l09-t04",
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方"
+        },
+        {
+          "id": "qian-qian-que-ge-l09-t05",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l09-t06",
+          "text": "路",
+          "phonetic": "lou6",
+          "near": "老"
+        },
+        {
+          "id": "qian-qian-que-ge-l09-t07",
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l10",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l10-t01",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l10-t02",
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l10-t03",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l10-t04",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l10-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l10-t06",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l10-t07",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l10-t08",
+          "text": "星",
+          "phonetic": "sing1",
+          "near": "星"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l11",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l11-t01",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        },
+        {
+          "id": "qian-qian-que-ge-l11-t02",
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果"
+        },
+        {
+          "id": "qian-qian-que-ge-l11-t03",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l11-t04",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l11-t05",
+          "text": "月",
+          "phonetic": "jyut6",
+          "near": "月"
+        },
+        {
+          "id": "qian-qian-que-ge-l11-t06",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l12",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l12-t01",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "qian-qian-que-ge-l12-t02",
+          "text": "比",
+          "phonetic": "bei2",
+          "near": "贝"
+        },
+        {
+          "id": "qian-qian-que-ge-l12-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l12-t04",
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "qian-qian-que-ge-l12-t05",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "qian-qian-que-ge-l12-t06",
+          "text": "宵",
+          "phonetic": "siu1",
+          "near": "宵"
+        },
+        {
+          "id": "qian-qian-que-ge-l12-t07",
+          "text": "美",
+          "phonetic": "mei5",
+          "near": "未"
+        },
+        {
+          "id": "qian-qian-que-ge-l12-t08",
+          "text": "丽",
+          "phonetic": "lai6",
+          "near": "黎"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l13",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l13-t01",
+          "text": "亦",
+          "phonetic": "jik6",
+          "near": "亿"
+        },
+        {
+          "id": "qian-qian-que-ge-l13-t02",
+          "text": "绝",
+          "phonetic": "zyut6",
+          "near": "绝"
+        },
+        {
+          "id": "qian-qian-que-ge-l13-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l13-t04",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l13-t05",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l13-t06",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l13-t07",
+          "text": "更",
+          "phonetic": "gang3",
+          "near": "庚"
+        },
+        {
+          "id": "qian-qian-que-ge-l13-t08",
+          "text": "欣",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l13-t09",
+          "text": "赏",
+          "phonetic": "soeng2",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l14",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l14-t01",
+          "text": "Ah",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "qian-qian-que-ge-l14-t02",
+          "text": "因",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l14-t03",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l14-t04",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l14-t05",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l14-t06",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "qian-qian-que-ge-l14-t07",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l14-t08",
+          "text": "唱",
+          "phonetic": "coeng3",
+          "near": "昌"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l15",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l15-t01",
+          "text": "Ah",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "qian-qian-que-ge-l15-t02",
+          "text": "…",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "qian-qian-que-ge-l15-t03",
+          "text": "…",
+          "phonetic": "",
+          "near": ""
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l16",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l16-t01",
+          "text": "临",
+          "phonetic": "lam4",
+          "near": "蓝"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t02",
+          "text": "行",
+          "phonetic": "hang4",
+          "near": "恒"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t03",
+          "text": "临",
+          "phonetic": "lam4",
+          "near": "蓝"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t04",
+          "text": "别",
+          "phonetic": "bit6",
+          "near": "别"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t05",
+          "text": "才",
+          "phonetic": "coi4",
+          "near": "菜"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t06",
+          "text": "顿",
+          "phonetic": "deon6",
+          "near": "顿"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t07",
+          "text": "感",
+          "phonetic": "gam2",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t08",
+          "text": "哀",
+          "phonetic": "oi1",
+          "near": "爱"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t09",
+          "text": "伤",
+          "phonetic": "soeng1",
+          "near": "商"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t10",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t11",
+          "text": "漂",
+          "phonetic": "piu3",
+          "near": "飘"
+        },
+        {
+          "id": "qian-qian-que-ge-l16-t12",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l17",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l17-t01",
+          "text": "原",
+          "phonetic": "jyun4",
+          "near": "冤"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t02",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t03",
+          "text": "全",
+          "phonetic": "cyun4",
+          "near": "全"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t04",
+          "text": "是",
+          "phonetic": "si6",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t05",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t06",
+          "text": "令",
+          "phonetic": "ling6",
+          "near": "零"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t07",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t08",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t09",
+          "text": "思",
+          "phonetic": "si1",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t10",
+          "text": "忆",
+          "phonetic": "jik1",
+          "near": "亿"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t11",
+          "text": "漫",
+          "phonetic": "maan6",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l17-t12",
+          "text": "长",
+          "phonetic": "coeng4",
+          "near": "昌"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l18",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l18-t01",
+          "text": "何",
+          "phonetic": "ho4",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t02",
+          "text": "年",
+          "phonetic": "nin4",
+          "near": "年"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t03",
+          "text": "何",
+          "phonetic": "ho4",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t04",
+          "text": "月",
+          "phonetic": "jyut6",
+          "near": "月"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t05",
+          "text": "才",
+          "phonetic": "coi4",
+          "near": "菜"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t06",
+          "text": "又",
+          "phonetic": "jau6",
+          "near": "油"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t07",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t08",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t09",
+          "text": "宵",
+          "phonetic": "siu1",
+          "near": "宵"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t10",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l18-t11",
+          "text": "样",
+          "phonetic": "joeng6",
+          "near": "央"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l19",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l19-t01",
+          "text": "停",
+          "phonetic": "ting4",
+          "near": "亭"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t02",
+          "text": "留",
+          "phonetic": "lau4",
+          "near": "流"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t03",
+          "text": "凝",
+          "phonetic": "jing4",
+          "near": "英"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t04",
+          "text": "望",
+          "phonetic": "mong6",
+          "near": "望"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t05",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t06",
+          "text": "让",
+          "phonetic": "joeng6",
+          "near": "央"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t07",
+          "text": "眼",
+          "phonetic": "ngaan5",
+          "near": "安"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t08",
+          "text": "睛",
+          "phonetic": "zing1",
+          "near": "正"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t09",
+          "text": "讲",
+          "phonetic": "gong2",
+          "near": "讲"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t10",
+          "text": "彼",
+          "phonetic": "bei2",
+          "near": "贝"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t11",
+          "text": "此",
+          "phonetic": "ci2",
+          "near": "次"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t12",
+          "text": "立",
+          "phonetic": "lap6",
+          "near": "拉"
+        },
+        {
+          "id": "qian-qian-que-ge-l19-t13",
+          "text": "场",
+          "phonetic": "coeng4",
+          "near": "昌"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l20",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l20-t01",
+          "text": "当",
+          "phonetic": "dong1",
+          "near": "当"
+        },
+        {
+          "id": "qian-qian-que-ge-l20-t02",
+          "text": "某",
+          "phonetic": "mau5",
+          "near": "某"
+        },
+        {
+          "id": "qian-qian-que-ge-l20-t03",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "qian-qian-que-ge-l20-t04",
+          "text": "雨",
+          "phonetic": "jyu5",
+          "near": "于"
+        },
+        {
+          "id": "qian-qian-que-ge-l20-t05",
+          "text": "点",
+          "phonetic": "dim2",
+          "near": "点"
+        },
+        {
+          "id": "qian-qian-que-ge-l20-t06",
+          "text": "轻",
+          "phonetic": "hing1",
+          "near": "兴"
+        },
+        {
+          "id": "qian-qian-que-ge-l20-t07",
+          "text": "敲",
+          "phonetic": "haau1",
+          "near": "敲"
+        },
+        {
+          "id": "qian-qian-que-ge-l20-t08",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l20-t09",
+          "text": "窗",
+          "phonetic": "coeng1",
+          "near": "昌"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l21",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l21-t01",
+          "text": "当",
+          "phonetic": "dong1",
+          "near": "当"
+        },
+        {
+          "id": "qian-qian-que-ge-l21-t02",
+          "text": "风",
+          "phonetic": "fung1",
+          "near": "风"
+        },
+        {
+          "id": "qian-qian-que-ge-l21-t03",
+          "text": "声",
+          "phonetic": "seng1",
+          "near": "声"
+        },
+        {
+          "id": "qian-qian-que-ge-l21-t04",
+          "text": "吹",
+          "phonetic": "ceoi1",
+          "near": "崔"
+        },
+        {
+          "id": "qian-qian-que-ge-l21-t05",
+          "text": "乱",
+          "phonetic": "lyun6",
+          "near": "联"
+        },
+        {
+          "id": "qian-qian-que-ge-l21-t06",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l21-t07",
+          "text": "构",
+          "phonetic": "kau3",
+          "near": "扣"
+        },
+        {
+          "id": "qian-qian-que-ge-l21-t08",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l22",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l22-t01",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t02",
+          "text": "否",
+          "phonetic": "fau2",
+          "near": "否"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t03",
+          "text": "抽",
+          "phonetic": "cau1",
+          "near": "抽"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t04",
+          "text": "空",
+          "phonetic": "hung1",
+          "near": "轰"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t05",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t06",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t07",
+          "text": "张",
+          "phonetic": "zoeng1",
+          "near": "将"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t08",
+          "text": "旧",
+          "phonetic": "gau6",
+          "near": "救"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t09",
+          "text": "模",
+          "phonetic": "mou4",
+          "near": "毛"
+        },
+        {
+          "id": "qian-qian-que-ge-l22-t10",
+          "text": "样",
+          "phonetic": "joeng6",
+          "near": "央"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l23",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l23-t01",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l23-t02",
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l23-t03",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l23-t04",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l23-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l23-t06",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l23-t07",
+          "text": "阕",
+          "phonetic": "kyut3",
+          "near": "决"
+        },
+        {
+          "id": "qian-qian-que-ge-l23-t08",
+          "text": "歌",
+          "phonetic": "go1",
+          "near": "哥"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l24",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l24-t01",
+          "text": "飘",
+          "phonetic": "piu1",
+          "near": "飘"
+        },
+        {
+          "id": "qian-qian-que-ge-l24-t02",
+          "text": "于",
+          "phonetic": "jyu1",
+          "near": "于"
+        },
+        {
+          "id": "qian-qian-que-ge-l24-t03",
+          "text": "远",
+          "phonetic": "jyun5",
+          "near": "冤"
+        },
+        {
+          "id": "qian-qian-que-ge-l24-t04",
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方"
+        },
+        {
+          "id": "qian-qian-que-ge-l24-t05",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l24-t06",
+          "text": "路",
+          "phonetic": "lou6",
+          "near": "老"
+        },
+        {
+          "id": "qian-qian-que-ge-l24-t07",
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l25",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l25-t01",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l25-t02",
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l25-t03",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l25-t04",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l25-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l25-t06",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l25-t07",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l25-t08",
+          "text": "星",
+          "phonetic": "sing1",
+          "near": "星"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l26",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l26-t01",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        },
+        {
+          "id": "qian-qian-que-ge-l26-t02",
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果"
+        },
+        {
+          "id": "qian-qian-que-ge-l26-t03",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l26-t04",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l26-t05",
+          "text": "月",
+          "phonetic": "jyut6",
+          "near": "月"
+        },
+        {
+          "id": "qian-qian-que-ge-l26-t06",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l27",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l27-t01",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "qian-qian-que-ge-l27-t02",
+          "text": "比",
+          "phonetic": "bei2",
+          "near": "贝"
+        },
+        {
+          "id": "qian-qian-que-ge-l27-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l27-t04",
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "qian-qian-que-ge-l27-t05",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "qian-qian-que-ge-l27-t06",
+          "text": "宵",
+          "phonetic": "siu1",
+          "near": "宵"
+        },
+        {
+          "id": "qian-qian-que-ge-l27-t07",
+          "text": "美",
+          "phonetic": "mei5",
+          "near": "未"
+        },
+        {
+          "id": "qian-qian-que-ge-l27-t08",
+          "text": "丽",
+          "phonetic": "lai6",
+          "near": "黎"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l28",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l28-t01",
+          "text": "亦",
+          "phonetic": "jik6",
+          "near": "亿"
+        },
+        {
+          "id": "qian-qian-que-ge-l28-t02",
+          "text": "绝",
+          "phonetic": "zyut6",
+          "near": "绝"
+        },
+        {
+          "id": "qian-qian-que-ge-l28-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l28-t04",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l28-t05",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l28-t06",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l28-t07",
+          "text": "更",
+          "phonetic": "gang3",
+          "near": "庚"
+        },
+        {
+          "id": "qian-qian-que-ge-l28-t08",
+          "text": "欣",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l28-t09",
+          "text": "赏",
+          "phonetic": "soeng2",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l29",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l29-t01",
+          "text": "Ah",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "qian-qian-que-ge-l29-t02",
+          "text": "因",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l29-t03",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l29-t04",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l29-t05",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l29-t06",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "qian-qian-que-ge-l29-t07",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l29-t08",
+          "text": "唱",
+          "phonetic": "coeng3",
+          "near": "昌"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l30",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l30-t01",
+          "text": "Ah",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t02",
+          "text": "怎",
+          "phonetic": "zam2",
+          "near": "针"
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t03",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t04",
+          "text": "比",
+          "phonetic": "bei2",
+          "near": "贝"
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t05",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t06",
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t07",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t08",
+          "text": "宵",
+          "phonetic": "siu1",
+          "near": "宵"
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t09",
+          "text": "美",
+          "phonetic": "mei5",
+          "near": "未"
+        },
+        {
+          "id": "qian-qian-que-ge-l30-t10",
+          "text": "丽",
+          "phonetic": "lai6",
+          "near": "黎"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l31",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l31-t01",
+          "text": "亦",
+          "phonetic": "jik6",
+          "near": "亿"
+        },
+        {
+          "id": "qian-qian-que-ge-l31-t02",
+          "text": "绝",
+          "phonetic": "zyut6",
+          "near": "绝"
+        },
+        {
+          "id": "qian-qian-que-ge-l31-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l31-t04",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l31-t05",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l31-t06",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l31-t07",
+          "text": "更",
+          "phonetic": "gang3",
+          "near": "庚"
+        },
+        {
+          "id": "qian-qian-que-ge-l31-t08",
+          "text": "欣",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l31-t09",
+          "text": "赏",
+          "phonetic": "soeng2",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l32",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l32-t01",
+          "text": "因",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l32-t02",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l32-t03",
+          "text": "宵",
+          "phonetic": "siu1",
+          "near": "宵"
+        },
+        {
+          "id": "qian-qian-que-ge-l32-t04",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "qian-qian-que-ge-l32-t05",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l32-t06",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l32-t07",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "qian-qian-que-ge-l32-t08",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l32-t09",
+          "text": "唱",
+          "phonetic": "coeng3",
+          "near": "昌"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l33",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l33-t01",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l33-t02",
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l33-t03",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l33-t04",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l33-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l33-t06",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l33-t07",
+          "text": "阕",
+          "phonetic": "kyut3",
+          "near": "决"
+        },
+        {
+          "id": "qian-qian-que-ge-l33-t08",
+          "text": "歌",
+          "phonetic": "go1",
+          "near": "哥"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l34",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l34-t01",
+          "text": "飘",
+          "phonetic": "piu1",
+          "near": "飘"
+        },
+        {
+          "id": "qian-qian-que-ge-l34-t02",
+          "text": "于",
+          "phonetic": "jyu1",
+          "near": "于"
+        },
+        {
+          "id": "qian-qian-que-ge-l34-t03",
+          "text": "远",
+          "phonetic": "jyun5",
+          "near": "冤"
+        },
+        {
+          "id": "qian-qian-que-ge-l34-t04",
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方"
+        },
+        {
+          "id": "qian-qian-que-ge-l34-t05",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l34-t06",
+          "text": "路",
+          "phonetic": "lou6",
+          "near": "老"
+        },
+        {
+          "id": "qian-qian-que-ge-l34-t07",
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l35",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l35-t01",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l35-t02",
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l35-t03",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l35-t04",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l35-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l35-t06",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l35-t07",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l35-t08",
+          "text": "星",
+          "phonetic": "sing1",
+          "near": "星"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l36",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l36-t01",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        },
+        {
+          "id": "qian-qian-que-ge-l36-t02",
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果"
+        },
+        {
+          "id": "qian-qian-que-ge-l36-t03",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l36-t04",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l36-t05",
+          "text": "月",
+          "phonetic": "jyut6",
+          "near": "月"
+        },
+        {
+          "id": "qian-qian-que-ge-l36-t06",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l37",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l37-t01",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "qian-qian-que-ge-l37-t02",
+          "text": "比",
+          "phonetic": "bei2",
+          "near": "贝"
+        },
+        {
+          "id": "qian-qian-que-ge-l37-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l37-t04",
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "qian-qian-que-ge-l37-t05",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "qian-qian-que-ge-l37-t06",
+          "text": "宵",
+          "phonetic": "siu1",
+          "near": "宵"
+        },
+        {
+          "id": "qian-qian-que-ge-l37-t07",
+          "text": "美",
+          "phonetic": "mei5",
+          "near": "未"
+        },
+        {
+          "id": "qian-qian-que-ge-l37-t08",
+          "text": "丽",
+          "phonetic": "lai6",
+          "near": "黎"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l38",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l38-t01",
+          "text": "亦",
+          "phonetic": "jik6",
+          "near": "亿"
+        },
+        {
+          "id": "qian-qian-que-ge-l38-t02",
+          "text": "绝",
+          "phonetic": "zyut6",
+          "near": "绝"
+        },
+        {
+          "id": "qian-qian-que-ge-l38-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l38-t04",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "qian-qian-que-ge-l38-t05",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l38-t06",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l38-t07",
+          "text": "更",
+          "phonetic": "gang3",
+          "near": "庚"
+        },
+        {
+          "id": "qian-qian-que-ge-l38-t08",
+          "text": "欣",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l38-t09",
+          "text": "赏",
+          "phonetic": "soeng2",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l39",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l39-t01",
+          "text": "Ah",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "qian-qian-que-ge-l39-t02",
+          "text": "因",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l39-t03",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l39-t04",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l39-t05",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l39-t06",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "qian-qian-que-ge-l39-t07",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l39-t08",
+          "text": "唱",
+          "phonetic": "coeng3",
+          "near": "昌"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l40",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l40-t01",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l40-t02",
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l40-t03",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l40-t04",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l40-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l40-t06",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l40-t07",
+          "text": "阕",
+          "phonetic": "kyut3",
+          "near": "决"
+        },
+        {
+          "id": "qian-qian-que-ge-l40-t08",
+          "text": "歌",
+          "phonetic": "go1",
+          "near": "哥"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l41",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l41-t01",
+          "text": "飘",
+          "phonetic": "piu1",
+          "near": "飘"
+        },
+        {
+          "id": "qian-qian-que-ge-l41-t02",
+          "text": "于",
+          "phonetic": "jyu1",
+          "near": "于"
+        },
+        {
+          "id": "qian-qian-que-ge-l41-t03",
+          "text": "远",
+          "phonetic": "jyun5",
+          "near": "冤"
+        },
+        {
+          "id": "qian-qian-que-ge-l41-t04",
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方"
+        },
+        {
+          "id": "qian-qian-que-ge-l41-t05",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l41-t06",
+          "text": "路",
+          "phonetic": "lou6",
+          "near": "老"
+        },
+        {
+          "id": "qian-qian-que-ge-l41-t07",
+          "text": "上",
+          "phonetic": "soeng6",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l42",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l42-t01",
+          "text": "来",
+          "phonetic": "loi4",
+          "near": "来"
+        },
+        {
+          "id": "qian-qian-que-ge-l42-t02",
+          "text": "日",
+          "phonetic": "jat6",
+          "near": "亚"
+        },
+        {
+          "id": "qian-qian-que-ge-l42-t03",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "qian-qian-que-ge-l42-t04",
+          "text": "使",
+          "phonetic": "si2",
+          "near": "时"
+        },
+        {
+          "id": "qian-qian-que-ge-l42-t05",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l42-t06",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "qian-qian-que-ge-l42-t07",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l42-t08",
+          "text": "星",
+          "phonetic": "sing1",
+          "near": "星"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l43",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l43-t01",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        },
+        {
+          "id": "qian-qian-que-ge-l43-t02",
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果"
+        },
+        {
+          "id": "qian-qian-que-ge-l43-t03",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l43-t04",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l43-t05",
+          "text": "月",
+          "phonetic": "jyut6",
+          "near": "月"
+        },
+        {
+          "id": "qian-qian-que-ge-l43-t06",
+          "text": "亮",
+          "phonetic": "loeng6",
+          "near": "凉"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l44",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l44-t01",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "qian-qian-que-ge-l44-t02",
+          "text": "比",
+          "phonetic": "bei2",
+          "near": "贝"
+        },
+        {
+          "id": "qian-qian-que-ge-l44-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l44-t04",
+          "text": "起",
+          "phonetic": "hei2",
+          "near": "希"
+        },
+        {
+          "id": "qian-qian-que-ge-l44-t05",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "qian-qian-que-ge-l44-t06",
+          "text": "宵",
+          "phonetic": "siu1",
+          "near": "宵"
+        },
+        {
+          "id": "qian-qian-que-ge-l44-t07",
+          "text": "美",
+          "phonetic": "mei5",
+          "near": "未"
+        },
+        {
+          "id": "qian-qian-que-ge-l44-t08",
+          "text": "丽",
+          "phonetic": "lai6",
+          "near": "黎"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l45",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l45-t01",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "qian-qian-que-ge-l45-t02",
+          "text": "洗",
+          "phonetic": "sai2",
+          "near": "塞"
+        },
+        {
+          "id": "qian-qian-que-ge-l45-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l45-t04",
+          "text": "清",
+          "phonetic": "cing1",
+          "near": "情"
+        },
+        {
+          "id": "qian-qian-que-ge-l45-t05",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "qian-qian-que-ge-l45-t06",
+          "text": "晚",
+          "phonetic": "maan5",
+          "near": "万"
+        },
+        {
+          "id": "qian-qian-que-ge-l45-t07",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "qian-qian-que-ge-l45-t08",
+          "text": "所",
+          "phonetic": "so2",
+          "near": "梳"
+        },
+        {
+          "id": "qian-qian-que-ge-l45-t09",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "qian-qian-que-ge-l46",
+      "tokens": [
+        {
+          "id": "qian-qian-que-ge-l46-t01",
+          "text": "因",
+          "phonetic": "jan1",
+          "near": "人"
+        },
+        {
+          "id": "qian-qian-que-ge-l46-t02",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "qian-qian-que-ge-l46-t03",
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋"
+        },
+        {
+          "id": "qian-qian-que-ge-l46-t04",
+          "text": "哪",
+          "phonetic": "naa5",
+          "near": "那"
+        },
+        {
+          "id": "qian-qian-que-ge-l46-t05",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "qian-qian-que-ge-l46-t06",
+          "text": "再",
+          "phonetic": "zoi3",
+          "near": "在"
+        },
+        {
+          "id": "qian-qian-que-ge-l46-t07",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "qian-qian-que-ge-l46-t08",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "qian-qian-que-ge-l46-t09",
+          "text": "唱",
+          "phonetic": "coeng3",
+          "near": "昌"
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "千千闋歌",
+    "千千阙歌",
+    "千千闕歌",
+    "陳慧嫻"
+  ]
+}

@@ -1,0 +1,1093 @@
+{
+  "id": "fu-chen-de-xiong-di",
+  "title": "浮沉的兄弟",
+  "initial": "F",
+  "artist": "戎祥",
+  "language": "闽南语",
+  "system": "台罗 Tâi-lô",
+  "version": "单曲版（节选）",
+  "album": "浮沉的兄弟",
+  "cover": "/covers/fu-chen-de-xiong-di.jpg",
+  "year": 2012,
+  "source": "Apple Music（单曲资料及封面）",
+  "url": "https://music.apple.com/us/album/%E6%B5%AE%E6%B2%89%E7%9A%84%E5%85%84%E5%BC%9F-single/1829658546",
+  "note": "《疯狂的赛车》片尾曲节选。台罗标本调。两处「做」随演唱读 tsue3。第 10 行「乎阮」连唱，「次」读 pai2，「擱」读 koh4。首尾未完整核听。",
+  "editorial": {
+    "status": "pending-review",
+    "versionConfirmed": false,
+    "textPermission": "用户提供两版节选及谐音，第 10 行据用户提供的字幕截图修订",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": [
+      {
+        "batch": "ad6445dc-3582-49e4-bd7f-6c12f3af12f5",
+        "at": "2026-12-14T06:03:30.259Z",
+        "changes": [
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l01-t06",
+            "before": {
+              "text": "我",
+              "phonetic": "gua2",
+              "near": "瓜"
+            },
+            "after": {
+              "text": "阮",
+              "phonetic": "gun2",
+              "near": "滚"
+            },
+            "reason": "「棍」较像阮 gún，指我。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l02-t06",
+            "before": {
+              "text": "壞",
+              "phonetic": "phainn2",
+              "near": "派"
+            },
+            "after": {
+              "text": "歹",
+              "phonetic": "phainn2",
+              "near": "派"
+            },
+            "reason": "「啪（哥以阿）」接近歹囝，指坏孩子、坏小子。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l02-t07",
+            "before": {
+              "text": "蛋",
+              "phonetic": "tan3",
+              "near": "丹"
+            },
+            "after": {
+              "text": "囝",
+              "phonetic": "kiann2",
+              "near": "佳"
+            },
+            "reason": "「啪（哥以阿）」接近歹囝，指坏孩子、坏小子。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l04-t01",
+            "before": {
+              "text": "大",
+              "phonetic": "tak8",
+              "near": "搭"
+            },
+            "after": {
+              "text": "逐",
+              "phonetic": "tak8",
+              "near": "搭"
+            },
+            "reason": "逐工是每天，閣是又，帶按 tuà 暂拟。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l04-t02",
+            "before": {
+              "text": "家",
+              "phonetic": "ke1",
+              "near": "哥"
+            },
+            "after": {
+              "text": "工",
+              "phonetic": "kang1",
+              "near": "刚"
+            },
+            "reason": "逐工是每天，閣是又，帶按 tuà 暂拟。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l04-t05",
+            "before": {
+              "text": "又",
+              "phonetic": "koh4",
+              "near": "哥"
+            },
+            "after": {
+              "text": "閣",
+              "phonetic": "koh4",
+              "near": "哥"
+            },
+            "reason": "逐工是每天，閣是又，帶按 tuà 暂拟。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l04-t06",
+            "before": {
+              "text": "戴",
+              "phonetic": "ti3",
+              "near": "低"
+            },
+            "after": {
+              "text": "帶",
+              "phonetic": "tua3",
+              "near": "多"
+            },
+            "reason": "逐工是每天，閣是又，帶按 tuà 暂拟。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l05-t05",
+            "before": {
+              "text": "都",
+              "phonetic": "long2",
+              "near": "隆"
+            },
+            "after": {
+              "text": "鬥",
+              "phonetic": "tau3",
+              "near": "到"
+            },
+            "reason": "「都撒」推测为鬥相，表示相互帮忙，唱音待核。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l05-t06",
+            "before": {
+              "text": "相",
+              "phonetic": "sio1",
+              "near": "修"
+            },
+            "after": {
+              "text": "相",
+              "phonetic": "sann1",
+              "near": "三"
+            },
+            "reason": "「都撒」推测为鬥相，表示相互帮忙，唱音待核。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l06-t03",
+            "before": {
+              "text": "遇",
+              "phonetic": "gu7",
+              "near": "古"
+            },
+            "after": {
+              "text": "拄",
+              "phonetic": "tu2",
+              "near": "堵"
+            },
+            "reason": "「嘟」推测是拄，拄著是碰上；糞埽指垃圾。著是否唱出待核。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l06-t04",
+            "before": {
+              "text": "到",
+              "phonetic": "tioh8",
+              "near": "丢"
+            },
+            "after": {
+              "text": "著",
+              "phonetic": "tioh8",
+              "near": "丢"
+            },
+            "reason": "「嘟」推测是拄，拄著是碰上；糞埽指垃圾。著是否唱出待核。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l06-t05",
+            "before": {
+              "text": "垃",
+              "phonetic": "lah4",
+              "near": "拉"
+            },
+            "after": {
+              "text": "糞",
+              "phonetic": "pun3",
+              "near": "奔"
+            },
+            "reason": "「嘟」推测是拄，拄著是碰上；糞埽指垃圾。著是否唱出待核。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l06-t06",
+            "before": {
+              "text": "圾",
+              "phonetic": "sap4",
+              "near": "撒"
+            },
+            "after": {
+              "text": "埽",
+              "phonetic": "so3",
+              "near": "梭"
+            },
+            "reason": "「嘟」推测是拄，拄著是碰上；糞埽指垃圾。著是否唱出待核。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l07-t01",
+            "before": {
+              "text": "爛",
+              "phonetic": "lan7",
+              "near": "蓝"
+            },
+            "after": {
+              "text": "阿",
+              "phonetic": "a1",
+              "near": "阿"
+            },
+            "reason": "阿沙不魯形容不入流、乱七八糟，歸大堆即一大堆。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l07-t02",
+            "before": {
+              "text": "七",
+              "phonetic": "tshit4",
+              "near": "七"
+            },
+            "after": {
+              "text": "沙",
+              "phonetic": "sa1",
+              "near": "撒"
+            },
+            "reason": "阿沙不魯形容不入流、乱七八糟，歸大堆即一大堆。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l07-t03",
+            "before": {
+              "text": "八",
+              "phonetic": "peh4",
+              "near": "杯"
+            },
+            "after": {
+              "text": "不",
+              "phonetic": "puh4",
+              "near": "布"
+            },
+            "reason": "阿沙不魯形容不入流、乱七八糟，歸大堆即一大堆。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l07-t04",
+            "before": {
+              "text": "糟",
+              "phonetic": "tsau1",
+              "near": "早"
+            },
+            "after": {
+              "text": "魯",
+              "phonetic": "luh4",
+              "near": "鲁"
+            },
+            "reason": "阿沙不魯形容不入流、乱七八糟，歸大堆即一大堆。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l07-t05",
+            "before": {
+              "text": "一",
+              "phonetic": "tsit8",
+              "near": "几"
+            },
+            "after": {
+              "text": "歸",
+              "phonetic": "kui1",
+              "near": "归"
+            },
+            "reason": "阿沙不魯形容不入流、乱七八糟，歸大堆即一大堆。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l11-t04",
+            "before": {
+              "text": "到",
+              "phonetic": "kau3",
+              "near": "高"
+            },
+            "after": {
+              "text": "著",
+              "phonetic": "tioh8",
+              "near": "丢"
+            },
+            "reason": "「丢」更像著，表示等到出头的一天。",
+            "source": "用户提供的谐音及原词，教育部臺灣台語常用詞辭典，DATA-03",
+            "reviewer": "Codex（谐音比对初稿）"
+          }
+        ]
+      },
+      {
+        "batch": "3415f7a6-6c8e-4f70-bcbe-b2e47de088ed",
+        "at": "2026-12-14T06:08:13.393Z",
+        "changes": [
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l09-t01",
+            "before": {
+              "text": "喝",
+              "phonetic": "lim1",
+              "near": "林"
+            },
+            "after": {
+              "text": "乎",
+              "phonetic": "hoo7",
+              "near": "乎"
+            },
+            "reason": "依字幕修正误听，括注为释义，次按擺拟读。",
+            "source": "用户提供的《浮沉的兄弟》字幕截图，DATA-04",
+            "reviewer": "Codex（字幕对照）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l09-t02",
+            "before": {
+              "text": "一",
+              "phonetic": "tsit8",
+              "near": "几"
+            },
+            "after": {
+              "text": "阮",
+              "phonetic": "gun2",
+              "near": "滚"
+            },
+            "reason": "依字幕修正误听，括注为释义，次按擺拟读。",
+            "source": "用户提供的《浮沉的兄弟》字幕截图，DATA-04",
+            "reviewer": "Codex（字幕对照）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l09-t03",
+            "before": {
+              "text": "杯",
+              "phonetic": "pue1",
+              "near": "杯"
+            },
+            "after": {
+              "text": "失",
+              "phonetic": "sit4",
+              "near": "西"
+            },
+            "reason": "依字幕修正误听，括注为释义，次按擺拟读。",
+            "source": "用户提供的《浮沉的兄弟》字幕截图，DATA-04",
+            "reviewer": "Codex（字幕对照）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l09-t05",
+            "before": {
+              "text": "杯",
+              "phonetic": "pue1",
+              "near": "杯"
+            },
+            "after": {
+              "text": "次",
+              "phonetic": "pai2",
+              "near": "拜"
+            },
+            "reason": "依字幕修正误听，括注为释义，次按擺拟读。",
+            "source": "用户提供的《浮沉的兄弟》字幕截图，DATA-04",
+            "reviewer": "Codex（字幕对照）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l09-t06",
+            "before": {
+              "text": "和",
+              "phonetic": "kah4",
+              "near": "嘎"
+            },
+            "after": {
+              "text": "擱",
+              "phonetic": "koh4",
+              "near": "哥"
+            },
+            "reason": "依字幕修正误听，括注为释义，次按擺拟读。",
+            "source": "用户提供的《浮沉的兄弟》字幕截图，DATA-04",
+            "reviewer": "Codex（字幕对照）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l09-t08",
+            "before": {
+              "text": "杯",
+              "phonetic": "pue1",
+              "near": "杯"
+            },
+            "after": {
+              "text": "次",
+              "phonetic": "pai2",
+              "near": "拜"
+            },
+            "reason": "依字幕修正误听，括注为释义，次按擺拟读。",
+            "source": "用户提供的《浮沉的兄弟》字幕截图，DATA-04",
+            "reviewer": "Codex（字幕对照）"
+          }
+        ]
+      },
+      {
+        "batch": "06347484-2738-4be5-b648-22994f237fd7",
+        "at": "2026-12-14T06:14:59.725Z",
+        "changes": [
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l02-t05",
+            "before": {
+              "text": "做",
+              "phonetic": "tso3",
+              "near": "做"
+            },
+            "after": {
+              "text": "做",
+              "phonetic": "tsue3",
+              "near": "最"
+            },
+            "reason": "第 2、3 行可听到 ue 韵，采用辞典异读 tsuè，近音沿用共用表。",
+            "source": "https://www.youtube.com/watch?v=ZiPQ8fLaNKI&t=23s",
+            "reviewer": "Codex（片段核听）"
+          },
+          {
+            "songId": "fu-chen-de-xiong-di",
+            "tokenId": "fu-chen-de-xiong-di-l03-t01",
+            "before": {
+              "text": "做",
+              "phonetic": "tso3",
+              "near": "做"
+            },
+            "after": {
+              "text": "做",
+              "phonetic": "tsue3",
+              "near": "最"
+            },
+            "reason": "第 2、3 行可听到 ue 韵，采用辞典异读 tsuè，近音沿用共用表。",
+            "source": "https://www.youtube.com/watch?v=ZiPQ8fLaNKI&t=23s",
+            "reviewer": "Codex（片段核听）"
+          }
+        ]
+      }
+    ]
+  },
+  "lines": [
+    {
+      "id": "fu-chen-de-xiong-di-l01",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l01-t01",
+          "text": "踏",
+          "phonetic": "tap8",
+          "near": "搭"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l01-t02",
+          "text": "入",
+          "phonetic": "jip8",
+          "near": "吉"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l01-t03",
+          "text": "江",
+          "phonetic": "kang1",
+          "near": "刚"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l01-t04",
+          "text": "湖",
+          "phonetic": "oo5",
+          "near": "欧"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l01-t05",
+          "text": "是",
+          "phonetic": "si7",
+          "near": "西"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l01-t06",
+          "text": "阮",
+          "phonetic": "gun2",
+          "near": "滚"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l01-t07",
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l01-t08",
+          "text": "命",
+          "phonetic": "mia7",
+          "near": "咩"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l02",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l02-t01",
+          "text": "不",
+          "phonetic": "m7",
+          "near": "嗯"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l02-t02",
+          "text": "是",
+          "phonetic": "si7",
+          "near": "西"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l02-t03",
+          "text": "甘",
+          "phonetic": "kam1",
+          "near": "敢"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l02-t04",
+          "text": "願",
+          "phonetic": "guan7",
+          "near": "管"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l02-t05",
+          "text": "做",
+          "phonetic": "tsue3",
+          "near": "最"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l02-t06",
+          "text": "歹",
+          "phonetic": "phainn2",
+          "near": "派"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l02-t07",
+          "text": "囝",
+          "phonetic": "kiann2",
+          "near": "佳"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l03",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l03-t01",
+          "text": "做",
+          "phonetic": "tsue3",
+          "near": "最"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l03-t02",
+          "text": "兄",
+          "phonetic": "hiann1",
+          "near": "虾"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l03-t03",
+          "text": "弟",
+          "phonetic": "ti7",
+          "near": "低"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l03-t04",
+          "text": "好",
+          "phonetic": "ho2",
+          "near": "吼"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l03-t05",
+          "text": "過",
+          "phonetic": "kue3",
+          "near": "粿"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l03-t06",
+          "text": "時",
+          "phonetic": "si5",
+          "near": "西"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l04",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l04-t01",
+          "text": "逐",
+          "phonetic": "tak8",
+          "near": "搭"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l04-t02",
+          "text": "工",
+          "phonetic": "kang1",
+          "near": "刚"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l04-t03",
+          "text": "穿",
+          "phonetic": "tshing7",
+          "near": "清"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l04-t04",
+          "text": "金",
+          "phonetic": "kim1",
+          "near": "金"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l04-t05",
+          "text": "閣",
+          "phonetic": "koh4",
+          "near": "哥"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l04-t06",
+          "text": "帶",
+          "phonetic": "tua3",
+          "near": "多"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l04-t07",
+          "text": "銀",
+          "phonetic": "gin5",
+          "near": "银"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l12",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l12-t01",
+          "text": "有",
+          "phonetic": "u7",
+          "near": "乌"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l12-t02",
+          "text": "時",
+          "phonetic": "si5",
+          "near": "西"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l12-t03",
+          "text": "嘛",
+          "phonetic": "ma7",
+          "near": "嘛"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l12-t04",
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l12-t05",
+          "text": "手",
+          "phonetic": "tshiu2",
+          "near": "秋"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l12-t06",
+          "text": "頭",
+          "phonetic": "thau5",
+          "near": "偷"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l12-t07",
+          "text": "絚",
+          "phonetic": "an5",
+          "near": "安"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l05",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l05-t01",
+          "text": "結",
+          "phonetic": "kiat4",
+          "near": "甲"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l05-t02",
+          "text": "拜",
+          "phonetic": "pai3",
+          "near": "拜"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l05-t03",
+          "text": "兄",
+          "phonetic": "hiann1",
+          "near": "虾"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l05-t04",
+          "text": "弟",
+          "phonetic": "ti7",
+          "near": "低"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l05-t05",
+          "text": "鬥",
+          "phonetic": "tau3",
+          "near": "到"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l05-t06",
+          "text": "相",
+          "phonetic": "sann1",
+          "near": "三"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l05-t07",
+          "text": "挺",
+          "phonetic": "thing2",
+          "near": "挺"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l06",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l06-t01",
+          "text": "若",
+          "phonetic": "na7",
+          "near": "那"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l06-t02",
+          "text": "是",
+          "phonetic": "si7",
+          "near": "西"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l06-t03",
+          "text": "拄",
+          "phonetic": "tu2",
+          "near": "堵"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l06-t04",
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l06-t05",
+          "text": "糞",
+          "phonetic": "pun3",
+          "near": "奔"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l06-t06",
+          "text": "埽",
+          "phonetic": "so3",
+          "near": "梭"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l06-t07",
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l06-t08",
+          "text": "兄",
+          "phonetic": "hiann1",
+          "near": "虾"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l06-t09",
+          "text": "弟",
+          "phonetic": "ti7",
+          "near": "低"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l07",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l07-t01",
+          "text": "阿",
+          "phonetic": "a1",
+          "near": "阿"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l07-t02",
+          "text": "沙",
+          "phonetic": "sa1",
+          "near": "撒"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l07-t03",
+          "text": "不",
+          "phonetic": "puh4",
+          "near": "布"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l07-t04",
+          "text": "魯",
+          "phonetic": "luh4",
+          "near": "鲁"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l07-t05",
+          "text": "歸",
+          "phonetic": "kui1",
+          "near": "归"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l07-t06",
+          "text": "大",
+          "phonetic": "tua7",
+          "near": "多"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l07-t07",
+          "text": "堆",
+          "phonetic": "tui1",
+          "near": "堆"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l08",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l08-t01",
+          "text": "誰",
+          "phonetic": "siang2",
+          "near": "香"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l08-t02",
+          "text": "知",
+          "phonetic": "tsai1",
+          "near": "在"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l08-t03",
+          "text": "命",
+          "phonetic": "mia7",
+          "near": "咩"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l08-t04",
+          "text": "運",
+          "phonetic": "un7",
+          "near": "温"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l08-t05",
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l08-t06",
+          "text": "安",
+          "phonetic": "an1",
+          "near": "安"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l08-t07",
+          "text": "排",
+          "phonetic": "pai5",
+          "near": "拜"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l09",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l09-t01",
+          "text": "乎",
+          "phonetic": "hoo7",
+          "near": "乎"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l09-t02",
+          "text": "阮",
+          "phonetic": "gun2",
+          "near": "滚"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l09-t03",
+          "text": "失",
+          "phonetic": "sit4",
+          "near": "西"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l09-t09",
+          "text": "敗",
+          "phonetic": "pai7",
+          "near": "拜"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l09-t04",
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "几"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l09-t05",
+          "text": "次",
+          "phonetic": "pai2",
+          "near": "拜"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l09-t06",
+          "text": "擱",
+          "phonetic": "koh4",
+          "near": "哥"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l09-t07",
+          "text": "一",
+          "phonetic": "tsit8",
+          "near": "几"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l09-t08",
+          "text": "次",
+          "phonetic": "pai2",
+          "near": "拜"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l10",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l10-t01",
+          "text": "提",
+          "phonetic": "the5",
+          "near": "特"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l10-t02",
+          "text": "出",
+          "phonetic": "tshut4",
+          "near": "出"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l10-t03",
+          "text": "兄",
+          "phonetic": "hiann1",
+          "near": "虾"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l10-t04",
+          "text": "弟",
+          "phonetic": "ti7",
+          "near": "低"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l10-t05",
+          "text": "的",
+          "phonetic": "e5",
+          "near": "诶"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l10-t06",
+          "text": "勇",
+          "phonetic": "iong2",
+          "near": "勇"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l10-t07",
+          "text": "氣",
+          "phonetic": "khi3",
+          "near": "气"
+        }
+      ]
+    },
+    {
+      "id": "fu-chen-de-xiong-di-l11",
+      "tokens": [
+        {
+          "id": "fu-chen-de-xiong-di-l11-t01",
+          "text": "總",
+          "phonetic": "tsong2",
+          "near": "总"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l11-t02",
+          "text": "會",
+          "phonetic": "e7",
+          "near": "诶"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l11-t03",
+          "text": "等",
+          "phonetic": "tan2",
+          "near": "丹"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l11-t04",
+          "text": "著",
+          "phonetic": "tioh8",
+          "near": "丢"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l11-t05",
+          "text": "出",
+          "phonetic": "tshut4",
+          "near": "出"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l11-t06",
+          "text": "頭",
+          "phonetic": "thau5",
+          "near": "偷"
+        },
+        {
+          "id": "fu-chen-de-xiong-di-l11-t07",
+          "text": "天",
+          "phonetic": "thinn1",
+          "near": "踢"
+        }
+      ]
+    }
+  ]
+}

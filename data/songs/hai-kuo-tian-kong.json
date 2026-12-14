@@ -1,0 +1,2311 @@
+{
+  "id": "hai-kuo-tian-kong",
+  "title": "海阔天空",
+  "initial": "H",
+  "artist": "Beyond",
+  "language": "粤语",
+  "system": "粤拼 Jyutping",
+  "version": "Beyond 粤语专辑版",
+  "album": "乐与怒",
+  "cover": "/covers/hai-kuo-tian-kong.jpg",
+  "year": 1993,
+  "source": "Apple Music 专辑页 / 用户提供歌词",
+  "url": "https://music.apple.com/us/album/%E6%A8%82%E8%88%87%E6%80%92/1722083311",
+  "note": "括号内为应答唱词。",
+  "editorial": {
+    "status": "legacy-unreviewed",
+    "versionConfirmed": false,
+    "textPermission": "用户提供",
+    "rulesVersion": "legacy-number-tones-v1",
+    "reviewedAt": null,
+    "reviewer": null,
+    "reviewEvidence": null,
+    "history": []
+  },
+  "lines": [
+    {
+      "id": "hai-kuo-tian-kong-l01",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l01-t01",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t02",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t03",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t04",
+          "text": "寒",
+          "phonetic": "hon4",
+          "near": "罕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t05",
+          "text": "夜",
+          "phonetic": "je6",
+          "near": "夜"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t06",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t07",
+          "text": "看",
+          "phonetic": "hon3",
+          "near": "罕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t08",
+          "text": "雪",
+          "phonetic": "syut3",
+          "near": "说"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t09",
+          "text": "飘",
+          "phonetic": "piu1",
+          "near": "飘"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l01-t10",
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l02",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l02-t01",
+          "text": "怀",
+          "phonetic": "waai4",
+          "near": "歪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t02",
+          "text": "着",
+          "phonetic": "zoek6",
+          "near": "卓"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t03",
+          "text": "冷",
+          "phonetic": "laang5",
+          "near": "朗"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t04",
+          "text": "却",
+          "phonetic": "koek3",
+          "near": "阔"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t05",
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t06",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t07",
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t08",
+          "text": "窝",
+          "phonetic": "wo1",
+          "near": "窝"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t09",
+          "text": "漂",
+          "phonetic": "piu1",
+          "near": "飘"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t10",
+          "text": "远",
+          "phonetic": "jyun5",
+          "near": "冤"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l02-t11",
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l03",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l03-t01",
+          "text": "风",
+          "phonetic": "fung1",
+          "near": "风"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t02",
+          "text": "雨",
+          "phonetic": "jyu5",
+          "near": "于"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t03",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t04",
+          "text": "追",
+          "phonetic": "zeoi1",
+          "near": "追"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t05",
+          "text": "赶",
+          "phonetic": "gon2",
+          "near": "杆"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t06",
+          "text": "雾",
+          "phonetic": "mou6",
+          "near": "毛"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t07",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t08",
+          "text": "分",
+          "phonetic": "fan1",
+          "near": "分"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t09",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t10",
+          "text": "清",
+          "phonetic": "cing1",
+          "near": "情"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t11",
+          "text": "影",
+          "phonetic": "jing2",
+          "near": "英"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l03-t12",
+          "text": "踪",
+          "phonetic": "zung1",
+          "near": "中"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l04",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l04-t01",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l04-t02",
+          "text": "空",
+          "phonetic": "hung1",
+          "near": "轰"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l04-t03",
+          "text": "海",
+          "phonetic": "hoi2",
+          "near": "海"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l04-t04",
+          "text": "阔",
+          "phonetic": "fut3",
+          "near": "阔"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l04-t05",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l04-t06",
+          "text": "与",
+          "phonetic": "jyu5",
+          "near": "于"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l04-t07",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l05",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l05-t01",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l05-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l05-t03",
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l05-t04",
+          "text": "(",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "hai-kuo-tian-kong-l05-t05",
+          "text": "谁",
+          "phonetic": "seoi4",
+          "near": "虽"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l05-t06",
+          "text": "没",
+          "phonetic": "mut6",
+          "near": "末"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l05-t07",
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l05-t08",
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l05-t09",
+          "text": ")",
+          "phonetic": "",
+          "near": ""
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l06",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l06-t01",
+          "text": "多",
+          "phonetic": "do1",
+          "near": "多"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t02",
+          "text": "少",
+          "phonetic": "siu2",
+          "near": "宵"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t03",
+          "text": "次",
+          "phonetic": "ci3",
+          "near": "次"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t04",
+          "text": "迎",
+          "phonetic": "jing4",
+          "near": "英"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t05",
+          "text": "着",
+          "phonetic": "zoek6",
+          "near": "卓"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t06",
+          "text": "冷",
+          "phonetic": "laang5",
+          "near": "朗"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t07",
+          "text": "眼",
+          "phonetic": "ngaan5",
+          "near": "安"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t08",
+          "text": "与",
+          "phonetic": "jyu5",
+          "near": "于"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t09",
+          "text": "嘲",
+          "phonetic": "zaau1",
+          "near": "招"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l06-t10",
+          "text": "笑",
+          "phonetic": "siu3",
+          "near": "宵"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l07",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l07-t01",
+          "text": "从",
+          "phonetic": "cung4",
+          "near": "葱"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t02",
+          "text": "没",
+          "phonetic": "mut6",
+          "near": "末"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t03",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t04",
+          "text": "放",
+          "phonetic": "fong3",
+          "near": "方"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t05",
+          "text": "弃",
+          "phonetic": "hei3",
+          "near": "希"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t06",
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t07",
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t08",
+          "text": "中",
+          "phonetic": "zung1",
+          "near": "中"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t09",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t10",
+          "text": "理",
+          "phonetic": "lei5",
+          "near": "离"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l07-t11",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l08",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l08-t01",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t02",
+          "text": "刹",
+          "phonetic": "saat3",
+          "near": "撒"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t03",
+          "text": "那",
+          "phonetic": "naa5",
+          "near": "那"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t04",
+          "text": "恍",
+          "phonetic": "fong2",
+          "near": "方"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t05",
+          "text": "惚",
+          "phonetic": "fat1",
+          "near": "佛"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t06",
+          "text": "若",
+          "phonetic": "joek6",
+          "near": "约"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t07",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t08",
+          "text": "所",
+          "phonetic": "so2",
+          "near": "梳"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t09",
+          "text": "失",
+          "phonetic": "sat1",
+          "near": "实"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t10",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t11",
+          "text": "感",
+          "phonetic": "gam2",
+          "near": "甘"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l08-t12",
+          "text": "觉",
+          "phonetic": "gok3",
+          "near": "郭"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l09",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l09-t01",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l09-t02",
+          "text": "知",
+          "phonetic": "zi1",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l09-t03",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l09-t04",
+          "text": "觉",
+          "phonetic": "gok3",
+          "near": "郭"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l09-t05",
+          "text": "已",
+          "phonetic": "ji5",
+          "near": "衣"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l09-t06",
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l09-t07",
+          "text": "淡",
+          "phonetic": "daam6",
+          "near": "淡"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l10",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l10-t01",
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l10-t02",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l10-t03",
+          "text": "爱",
+          "phonetic": "oi3",
+          "near": "爱"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l10-t04",
+          "text": "(",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "hai-kuo-tian-kong-l10-t05",
+          "text": "谁",
+          "phonetic": "seoi4",
+          "near": "虽"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l10-t06",
+          "text": "明",
+          "phonetic": "ming4",
+          "near": "明"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l10-t07",
+          "text": "白",
+          "phonetic": "baak6",
+          "near": "白"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l10-t08",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l10-t09",
+          "text": ")",
+          "phonetic": "",
+          "near": ""
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l11",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l11-t01",
+          "text": "原",
+          "phonetic": "jyun4",
+          "near": "冤"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t02",
+          "text": "谅",
+          "phonetic": "loeng6",
+          "near": "凉"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t03",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t04",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t06",
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t07",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t08",
+          "text": "羁",
+          "phonetic": "gei1",
+          "near": "基"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t09",
+          "text": "放",
+          "phonetic": "fong3",
+          "near": "方"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t10",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t11",
+          "text": "爱",
+          "phonetic": "oi3",
+          "near": "爱"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t12",
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l11-t13",
+          "text": "由",
+          "phonetic": "jau4",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l12",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l12-t01",
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l12-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l12-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l12-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l12-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l12-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l12-t07",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l12-t08",
+          "text": "跌",
+          "phonetic": "dit3",
+          "near": "迪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l12-t09",
+          "text": "倒",
+          "phonetic": "dou2",
+          "near": "都"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l13",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l13-t01",
+          "text": "背",
+          "phonetic": "bui3",
+          "near": "杯"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t02",
+          "text": "弃",
+          "phonetic": "hei3",
+          "near": "希"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t03",
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t04",
+          "text": "理",
+          "phonetic": "lei5",
+          "near": "离"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t05",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t06",
+          "text": "谁",
+          "phonetic": "seoi4",
+          "near": "虽"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t07",
+          "text": "人",
+          "phonetic": "jan4",
+          "near": "人"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t08",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t09",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l13-t10",
+          "text": "以",
+          "phonetic": "ji5",
+          "near": "衣"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l14",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l14-t01",
+          "text": "哪",
+          "phonetic": "naa5",
+          "near": "那"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t07",
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t08",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t09",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l14-t10",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l15",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l15-t01",
+          "text": "今",
+          "phonetic": "gam1",
+          "near": "甘"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t02",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t03",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t04",
+          "text": "寒",
+          "phonetic": "hon4",
+          "near": "罕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t05",
+          "text": "夜",
+          "phonetic": "je6",
+          "near": "夜"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t06",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t07",
+          "text": "看",
+          "phonetic": "hon3",
+          "near": "罕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t08",
+          "text": "雪",
+          "phonetic": "syut3",
+          "near": "说"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t09",
+          "text": "飘",
+          "phonetic": "piu1",
+          "near": "飘"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l15-t10",
+          "text": "过",
+          "phonetic": "gwo3",
+          "near": "果"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l16",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l16-t01",
+          "text": "怀",
+          "phonetic": "waai4",
+          "near": "歪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t02",
+          "text": "着",
+          "phonetic": "zoek6",
+          "near": "卓"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t03",
+          "text": "冷",
+          "phonetic": "laang5",
+          "near": "朗"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t04",
+          "text": "却",
+          "phonetic": "koek3",
+          "near": "阔"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t05",
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t06",
+          "text": "的",
+          "phonetic": "dik1",
+          "near": "迪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t07",
+          "text": "心",
+          "phonetic": "sam1",
+          "near": "森"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t08",
+          "text": "窝",
+          "phonetic": "wo1",
+          "near": "窝"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t09",
+          "text": "漂",
+          "phonetic": "piu1",
+          "near": "飘"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t10",
+          "text": "远",
+          "phonetic": "jyun5",
+          "near": "冤"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l16-t11",
+          "text": "方",
+          "phonetic": "fong1",
+          "near": "方"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l17",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l17-t01",
+          "text": "风",
+          "phonetic": "fung1",
+          "near": "风"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t02",
+          "text": "雨",
+          "phonetic": "jyu5",
+          "near": "于"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t03",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t04",
+          "text": "追",
+          "phonetic": "zeoi1",
+          "near": "追"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t05",
+          "text": "赶",
+          "phonetic": "gon2",
+          "near": "杆"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t06",
+          "text": "雾",
+          "phonetic": "mou6",
+          "near": "毛"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t07",
+          "text": "里",
+          "phonetic": "leoi5",
+          "near": "雷"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t08",
+          "text": "分",
+          "phonetic": "fan1",
+          "near": "分"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t09",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t10",
+          "text": "清",
+          "phonetic": "cing1",
+          "near": "情"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t11",
+          "text": "影",
+          "phonetic": "jing2",
+          "near": "英"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l17-t12",
+          "text": "踪",
+          "phonetic": "zung1",
+          "near": "中"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l18",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l18-t01",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l18-t02",
+          "text": "空",
+          "phonetic": "hung1",
+          "near": "轰"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l18-t03",
+          "text": "海",
+          "phonetic": "hoi2",
+          "near": "海"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l18-t04",
+          "text": "阔",
+          "phonetic": "fut3",
+          "near": "阔"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l18-t05",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l18-t06",
+          "text": "与",
+          "phonetic": "jyu5",
+          "near": "于"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l18-t07",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l19",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l19-t01",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l19-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l19-t03",
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l19-t04",
+          "text": "(",
+          "phonetic": "",
+          "near": ""
+        },
+        {
+          "id": "hai-kuo-tian-kong-l19-t05",
+          "text": "谁",
+          "phonetic": "seoi4",
+          "near": "虽"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l19-t06",
+          "text": "没",
+          "phonetic": "mut6",
+          "near": "末"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l19-t07",
+          "text": "在",
+          "phonetic": "zoi6",
+          "near": "在"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l19-t08",
+          "text": "变",
+          "phonetic": "bin3",
+          "near": "变"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l19-t09",
+          "text": ")",
+          "phonetic": "",
+          "near": ""
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l20",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l20-t01",
+          "text": "原",
+          "phonetic": "jyun4",
+          "near": "冤"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t02",
+          "text": "谅",
+          "phonetic": "loeng6",
+          "near": "凉"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t03",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t04",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t06",
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t07",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t08",
+          "text": "羁",
+          "phonetic": "gei1",
+          "near": "基"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t09",
+          "text": "放",
+          "phonetic": "fong3",
+          "near": "方"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t10",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t11",
+          "text": "爱",
+          "phonetic": "oi3",
+          "near": "爱"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t12",
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l20-t13",
+          "text": "由",
+          "phonetic": "jau4",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l21",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l21-t01",
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l21-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l21-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l21-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l21-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l21-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l21-t07",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l21-t08",
+          "text": "跌",
+          "phonetic": "dit3",
+          "near": "迪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l21-t09",
+          "text": "倒",
+          "phonetic": "dou2",
+          "near": "都"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l22",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l22-t01",
+          "text": "背",
+          "phonetic": "bui3",
+          "near": "杯"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t02",
+          "text": "弃",
+          "phonetic": "hei3",
+          "near": "希"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t03",
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t04",
+          "text": "理",
+          "phonetic": "lei5",
+          "near": "离"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t05",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t06",
+          "text": "谁",
+          "phonetic": "seoi4",
+          "near": "虽"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t07",
+          "text": "人",
+          "phonetic": "jan4",
+          "near": "人"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t08",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t09",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l22-t10",
+          "text": "以",
+          "phonetic": "ji5",
+          "near": "衣"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l23",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l23-t01",
+          "text": "哪",
+          "phonetic": "naa5",
+          "near": "那"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t07",
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t08",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t09",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l23-t10",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l24",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l24-t01",
+          "text": "仍",
+          "phonetic": "jing4",
+          "near": "英"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t02",
+          "text": "然",
+          "phonetic": "jin4",
+          "near": "烟"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t03",
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t04",
+          "text": "由",
+          "phonetic": "jau4",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t05",
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t06",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t07",
+          "text": "永",
+          "phonetic": "wing5",
+          "near": "翁"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t08",
+          "text": "远",
+          "phonetic": "jyun5",
+          "near": "冤"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t09",
+          "text": "高",
+          "phonetic": "gou1",
+          "near": "高"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t10",
+          "text": "唱",
+          "phonetic": "coeng3",
+          "near": "昌"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t11",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l24-t12",
+          "text": "歌",
+          "phonetic": "go1",
+          "near": "哥"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l25",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l25-t01",
+          "text": "走",
+          "phonetic": "zau2",
+          "near": "走"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l25-t02",
+          "text": "遍",
+          "phonetic": "pin3",
+          "near": "偏"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l25-t03",
+          "text": "千",
+          "phonetic": "cin1",
+          "near": "千"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l25-t04",
+          "text": "里",
+          "phonetic": "lei5",
+          "near": "离"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l26",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l26-t01",
+          "text": "原",
+          "phonetic": "jyun4",
+          "near": "冤"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t02",
+          "text": "谅",
+          "phonetic": "loeng6",
+          "near": "凉"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t03",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t04",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t06",
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t07",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t08",
+          "text": "羁",
+          "phonetic": "gei1",
+          "near": "基"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t09",
+          "text": "放",
+          "phonetic": "fong3",
+          "near": "方"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t10",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t11",
+          "text": "爱",
+          "phonetic": "oi3",
+          "near": "爱"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t12",
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l26-t13",
+          "text": "由",
+          "phonetic": "jau4",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l27",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l27-t01",
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l27-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l27-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l27-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l27-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l27-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l27-t07",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l27-t08",
+          "text": "跌",
+          "phonetic": "dit3",
+          "near": "迪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l27-t09",
+          "text": "倒",
+          "phonetic": "dou2",
+          "near": "都"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l28",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l28-t01",
+          "text": "背",
+          "phonetic": "bui3",
+          "near": "杯"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t02",
+          "text": "弃",
+          "phonetic": "hei3",
+          "near": "希"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t03",
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t04",
+          "text": "理",
+          "phonetic": "lei5",
+          "near": "离"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t05",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t06",
+          "text": "谁",
+          "phonetic": "seoi4",
+          "near": "虽"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t07",
+          "text": "人",
+          "phonetic": "jan4",
+          "near": "人"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t08",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t09",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l28-t10",
+          "text": "以",
+          "phonetic": "ji5",
+          "near": "衣"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l29",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l29-t01",
+          "text": "哪",
+          "phonetic": "naa5",
+          "near": "那"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t07",
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t08",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t09",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l29-t10",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l30",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l30-t01",
+          "text": "背",
+          "phonetic": "bui3",
+          "near": "杯"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t02",
+          "text": "弃",
+          "phonetic": "hei3",
+          "near": "希"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t03",
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t04",
+          "text": "理",
+          "phonetic": "lei5",
+          "near": "离"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t05",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t06",
+          "text": "谁",
+          "phonetic": "seoi4",
+          "near": "虽"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t07",
+          "text": "人",
+          "phonetic": "jan4",
+          "near": "人"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t08",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t09",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l30-t10",
+          "text": "以",
+          "phonetic": "ji5",
+          "near": "衣"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l31",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l31-t01",
+          "text": "哪",
+          "phonetic": "naa5",
+          "near": "那"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t07",
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t08",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t09",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l31-t10",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l32",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l32-t01",
+          "text": "原",
+          "phonetic": "jyun4",
+          "near": "冤"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t02",
+          "text": "谅",
+          "phonetic": "loeng6",
+          "near": "凉"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t03",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t04",
+          "text": "这",
+          "phonetic": "ze5",
+          "near": "姐"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t06",
+          "text": "生",
+          "phonetic": "sang1",
+          "near": "生"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t07",
+          "text": "不",
+          "phonetic": "bat1",
+          "near": "不"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t08",
+          "text": "羁",
+          "phonetic": "gei1",
+          "near": "基"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t09",
+          "text": "放",
+          "phonetic": "fong3",
+          "near": "方"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t10",
+          "text": "纵",
+          "phonetic": "zung3",
+          "near": "中"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t11",
+          "text": "爱",
+          "phonetic": "oi3",
+          "near": "爱"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t12",
+          "text": "自",
+          "phonetic": "zi6",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l32-t13",
+          "text": "由",
+          "phonetic": "jau4",
+          "near": "油"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l33",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l33-t01",
+          "text": "也",
+          "phonetic": "jaa5",
+          "near": "也"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l33-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l33-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l33-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l33-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l33-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l33-t07",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l33-t08",
+          "text": "跌",
+          "phonetic": "dit3",
+          "near": "迪"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l33-t09",
+          "text": "倒",
+          "phonetic": "dou2",
+          "near": "都"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l34",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l34-t01",
+          "text": "背",
+          "phonetic": "bui3",
+          "near": "杯"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t02",
+          "text": "弃",
+          "phonetic": "hei3",
+          "near": "希"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t03",
+          "text": "了",
+          "phonetic": "liu5",
+          "near": "了"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t04",
+          "text": "理",
+          "phonetic": "lei5",
+          "near": "离"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t05",
+          "text": "想",
+          "phonetic": "soeng2",
+          "near": "商"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t06",
+          "text": "谁",
+          "phonetic": "seoi4",
+          "near": "虽"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t07",
+          "text": "人",
+          "phonetic": "jan4",
+          "near": "人"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t08",
+          "text": "都",
+          "phonetic": "dou1",
+          "near": "都"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t09",
+          "text": "可",
+          "phonetic": "ho2",
+          "near": "可"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l34-t10",
+          "text": "以",
+          "phonetic": "ji5",
+          "near": "衣"
+        }
+      ]
+    },
+    {
+      "id": "hai-kuo-tian-kong-l35",
+      "tokens": [
+        {
+          "id": "hai-kuo-tian-kong-l35-t01",
+          "text": "哪",
+          "phonetic": "naa5",
+          "near": "那"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t02",
+          "text": "会",
+          "phonetic": "wui5",
+          "near": "回"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t03",
+          "text": "怕",
+          "phonetic": "paa3",
+          "near": "怕"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t04",
+          "text": "有",
+          "phonetic": "jau5",
+          "near": "油"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t05",
+          "text": "一",
+          "phonetic": "jat1",
+          "near": "亚"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t06",
+          "text": "天",
+          "phonetic": "tin1",
+          "near": "天"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t07",
+          "text": "只",
+          "phonetic": "zi2",
+          "near": "滋"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t08",
+          "text": "你",
+          "phonetic": "nei5",
+          "near": "内"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t09",
+          "text": "共",
+          "phonetic": "gung6",
+          "near": "共"
+        },
+        {
+          "id": "hai-kuo-tian-kong-l35-t10",
+          "text": "我",
+          "phonetic": "ngo5",
+          "near": "鹅"
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "海闊天空"
+  ]
+}
